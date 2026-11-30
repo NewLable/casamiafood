@@ -222,10 +222,10 @@ textarea {
 .logo {
   display: flex;
   align-items: center;
-  flex: 0 0 auto;
+  flex: 1 1 240px;
   gap: 0.55rem;
   min-width: 0;
-  max-width: min(168px, 42vw);
+  max-width: 300px;
   font-family: var(--font-display);
   font-size: 1.45rem;
   font-weight: 600;
@@ -234,27 +234,39 @@ textarea {
 .logo-img {
   height: auto;
   width: auto;
-  max-height: 44px;
+  max-height: 58px;
   max-width: 100%;
   display: block;
 }
 
 @media (max-width: 767px) {
   .header-inner {
-    flex-wrap: wrap;
-    row-gap: 0.2rem;
-    padding-top: 0.35rem;
-    padding-bottom: 0.3rem;
+    flex-wrap: nowrap;
+    gap: 0.4rem;
   }
 
   .logo {
-    flex: 1 0 100%;
-    max-width: 100%;
+    flex: 1 1 46%;
+    max-width: 46%;
   }
 
-  .logo-img {
-    max-height: 52px;
-    max-width: min(300px, 86vw);
+  .header-actions {
+    flex: 1 1 auto;
+    justify-content: flex-end;
+    gap: 0.28rem;
+    min-width: 0;
+  }
+
+  .lang-switch button {
+    padding: 0.16rem 0.28rem;
+    font-size: 0.68rem;
+  }
+
+  .icon-link,
+  .menu-toggle {
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
   }
 }
 
@@ -1603,7 +1615,7 @@ textarea {
   }
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1100px) {
   .menu-toggle {
     display: none;
   }
@@ -1611,6 +1623,9 @@ textarea {
   .nav-desktop {
     display: flex;
   }
+}
+
+@media (min-width: 768px) {
 
   .features {
     grid-template-columns: repeat(4, 1fr);
@@ -1636,31 +1651,6 @@ textarea {
 
   .footer-grid {
     grid-template-columns: 1.2fr 1fr;
-  }
-}
-
-@media (min-width: 768px) and (max-width: 1199px) {
-  .nav-desktop {
-    gap: 0.7rem;
-    font-size: 0.84rem;
-  }
-
-  .logo {
-    max-width: 132px;
-  }
-
-  .logo-img {
-    max-height: 36px;
-  }
-}
-
-@media (min-width: 1200px) {
-  .logo {
-    max-width: 320px;
-  }
-
-  .logo-img {
-    max-height: 62px;
   }
 }
 
