@@ -2002,6 +2002,80 @@
     }
   },
   {
+    "id": "pancakes-turkey-spinach",
+    "categoryId": "pancakes",
+    "order": 240,
+    "name": {
+      "ru": "Блинчики с индейкой и шпинатом",
+      "ua": "Млинці з індичкою та шпинатом",
+      "tr": "Hindi etli ıspanaklı krep",
+      "en": "Turkey and spinach pancakes"
+    },
+    "description": {
+      "ru": "Тонкие блинчики с индейкой и шпинатом. Домашняя начинка, сворачиваем вручную.",
+      "ua": "Тонкі млинці з індичкою та шпинатом. Домашня начинка, згортаємо вручну.",
+      "tr": "Hindi eti ve ıspanaklı ince krep. Ev yapımı iç, elde sarılır.",
+      "en": "Thin pancakes with turkey and spinach. Homemade filling, rolled by hand."
+    },
+    "ingredients": {
+      "ru": "Блинное тесто, индейка, шпинат, лук, соль, специи",
+      "ua": "Млинцеве тісто, індичка, шпинат, цибуля, сіль, спеції",
+      "tr": "Krep hamuru, hindi eti, ıspanak, soğan, tuz, baharat",
+      "en": "Pancake batter, turkey, spinach, onion, salt, spices"
+    },
+    "cook": {
+      "ru": "Разогреть на сковороде 5–7 минут или в духовке.",
+      "ua": "Розігріти на сковороді 5–7 хвилин або в духовці.",
+      "tr": "Tavada 5–7 dakika ısıtın veya fırına verin.",
+      "en": "Warm in a pan 5–7 min or in the oven."
+    },
+    "serveWith": {
+      "ru": "Со сметаной",
+      "ua": "Зі сметаною",
+      "tr": "Ekşi krema ile",
+      "en": "With sour cream"
+    },
+    "price": 700,
+    "priceUnit": "kg",
+    "weight": 1000,
+    "weightUnit": "g",
+    "quantityType": "kg",
+    "step": 0.5,
+    "unit": {
+      "ru": "кг",
+      "ua": "кг",
+      "tr": "kg",
+      "en": "kg"
+    },
+    "min": 1,
+    "images": [
+      "images/cards-test/card-blini-turkey-spinach.webp",
+      "images/cards-test/card-blini-turkey-spinach-2.webp"
+    ],
+    "thumbnail": "images/cards-test/card-blini-turkey-spinach.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
+      }
+    }
+  },
+  {
     "id": "salad-olivier",
     "categoryId": "salads",
     "order": 300,
@@ -2571,6 +2645,95 @@
     }
   },
   {
+    "id": "fit-glow",
+    "categoryId": "fit",
+    "order": 410,
+    "fitShelf": "salad",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Glow & Balance",
+      "ua": "Glow & Balance",
+      "tr": "Glow & Balance",
+      "en": "Glow & Balance"
+    },
+    "description": {
+      "ru": "Сбалансированный боул с киноа, запечённым перцем и цукини, черри и петрушкой. Порция 450 г, боул 1000 мл. В комплекте заправка Citronnette.",
+      "ua": "Збалансований боул з кіноа, запеченим перцем і цукіні, чері та петрушкою. Порція 450 г, боул 1000 мл. У комплекті заправка Citronnette.",
+      "tr": "Kinoa, fırın biber ve kabak, çeri domates ve maydanozlu dengeli kase. 450 g, 1000 ml kase. Citronnette sosu dahil.",
+      "en": "A balanced bowl of quinoa, roasted pepper and zucchini, cherry tomatoes and parsley. 450 g in a 1000 ml bowl. Citronnette included."
+    },
+    "ingredients": {
+      "ru": "Киноа, запечённый болгарский перец, запечённый цукини, помидоры черри, петрушка",
+      "ua": "Кіноа, запечений болгарський перець, запечений цукіні, помідори чері, петрушка",
+      "tr": "Kinoa, fırın kırmızı biber, fırın kabak, çeri domates, maydanoz",
+      "en": "Quinoa, roasted bell pepper, roasted zucchini, cherry tomatoes, parsley"
+    },
+    "cook": {
+      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
+      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
+      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
+      "en": "Before serving, add the included sauce and mix well."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "includedDressing": {
+      "ru": "Citronnette",
+      "ua": "Citronnette",
+      "tr": "Citronnette",
+      "en": "Citronnette"
+    },
+    "price": 400,
+    "priceUnit": "pack",
+    "weight": 450,
+    "weightUnit": "g",
+    "nutrition": {
+      "kcal": 66.4,
+      "protein": 2.3,
+      "fat": 1,
+      "carbs": 12.1
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "порция",
+      "ua": "порція",
+      "tr": "porsiyon",
+      "en": "portion"
+    },
+    "images": [
+      "images/fit/fit-glow-1.webp",
+      "images/fit/fit-glow-2.webp",
+      "images/fit/fit-glow-3.webp"
+    ],
+    "thumbnail": "",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Glow & Balance — FIT салат | Casa Mia",
+        "ua": "Glow & Balance — FIT салат | Casa Mia",
+        "tr": "Glow & Balance FIT salata | Casa Mia",
+        "en": "Glow & Balance FIT salad | Casa Mia"
+      },
+      "description": {
+        "ru": "FIT-боул Glow & Balance, 450 г, киноа и запечённые овощи. Под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "FIT-боул Glow & Balance, 450 г, кіноа і запечені овочі. Під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Glow & Balance FIT kase, 450 g, kinoa ve fırın sebze. Siparişe özel. Antalya, Casa Mia.",
+        "en": "Glow & Balance FIT bowl, 450 g, quinoa and roasted vegetables. Made to order. Antalya, Casa Mia."
+      }
+    }
+  },
+  {
     "id": "sauce-tomato-basil",
     "categoryId": "pasta",
     "order": 420,
@@ -2642,6 +2805,801 @@
         "tr": "",
         "en": ""
       }
+    }
+  },
+  {
+    "id": "fit-bordo",
+    "categoryId": "fit",
+    "order": 420,
+    "fitShelf": "salad",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Beetroot & Feta",
+      "ua": "Beetroot & Feta",
+      "tr": "Beetroot & Feta",
+      "en": "Beetroot & Feta"
+    },
+    "description": {
+      "ru": "Запечённая свёкла, фета, руккола, черри и кедровые орехи. Порция 450 г, боул 1000 мл. В комплекте заправка Balsamic Light.",
+      "ua": "Запечений буряк, фета, рукола, чері та кедрові горіхи. Порція 450 г, боул 1000 мл. У комплекті заправка Balsamic Light.",
+      "tr": "Fırın pancar, beyaz peynir, roka, çeri ve çam fıstığı. 450 g, 1000 ml kase. Balsamic Light sosu dahil.",
+      "en": "Roasted beet, feta, arugula, cherry tomatoes and pine nuts. 450 g in a 1000 ml bowl. Balsamic Light included."
+    },
+    "ingredients": {
+      "ru": "Запечённая свёкла, сыр фета, руккола, кедровые орехи, помидоры черри",
+      "ua": "Запечений буряк, сир фета, рукола, кедрові горіхи, помідори чері",
+      "tr": "Fırın pancar, beyaz peynir, roka, çam fıstığı, çeri domates",
+      "en": "Roasted beet, feta, arugula, pine nuts, cherry tomatoes"
+    },
+    "cook": {
+      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
+      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
+      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
+      "en": "Before serving, add the included sauce and mix well."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "includedDressing": {
+      "ru": "Balsamic Light",
+      "ua": "Balsamic Light",
+      "tr": "Balsamic Light",
+      "en": "Balsamic Light"
+    },
+    "price": 450,
+    "priceUnit": "pack",
+    "weight": 450,
+    "weightUnit": "g",
+    "nutrition": {
+      "kcal": 91.6,
+      "protein": 3.4,
+      "fat": 6.1,
+      "carbs": 6
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "порция",
+      "ua": "порція",
+      "tr": "porsiyon",
+      "en": "portion"
+    },
+    "images": [
+      "images/fit/fit-bordo-1.webp",
+      "images/fit/fit-bordo-2.webp",
+      "images/fit/fit-bordo-3.webp"
+    ],
+    "thumbnail": "",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Beetroot & Feta — FIT салат | Casa Mia",
+        "ua": "Beetroot & Feta — FIT салат | Casa Mia",
+        "tr": "Beetroot & Feta FIT salata | Casa Mia",
+        "en": "Beetroot & Feta FIT salad | Casa Mia"
+      },
+      "description": {
+        "ru": "FIT-боул со свёклой и фетой, 450 г, под заказ. Доставка в Анталии от Casa Mia.",
+        "ua": "FIT-боул з буряком і фетою, 450 г, під замовлення. Доставка в Анталії від Casa Mia.",
+        "tr": "Pancar ve beyaz peynirli FIT kase, 450 g, siparişe özel. Antalya, Casa Mia.",
+        "en": "Beet and feta FIT bowl, 450 g, made to order. Delivery in Antalya from Casa Mia."
+      }
+    }
+  },
+  {
+    "id": "fit-tuna",
+    "categoryId": "fit",
+    "order": 430,
+    "fitShelf": "salad",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Tuna Fit",
+      "ua": "Tuna Fit",
+      "tr": "Tuna Fit",
+      "en": "Tuna Fit"
+    },
+    "description": {
+      "ru": "Тунец в собственном соку, перепелиные яйца, огурец, черри, салат и красный лук. Порция 500 г, боул 1000 мл. В комплекте заправка Dijon & Lemon.",
+      "ua": "Тунець у власному соку, перепелині яйця, огірок, чері, салат і червона цибуля. Порція 500 г, боул 1000 мл. У комплекті заправка Dijon & Lemon.",
+      "tr": "Kendi suyunda ton balığı, bıldırcın yumurtası, salatalık, çeri, marul ve kırmızı soğan. 500 g, 1000 ml kase. Dijon & Lemon sosu dahil.",
+      "en": "Tuna in its own juice, quail eggs, cucumber, cherry tomatoes, lettuce and red onion. 500 g in a 1000 ml bowl. Dijon & Lemon included."
+    },
+    "ingredients": {
+      "ru": "Тунец в собственном соку, перепелиные яйца, свежий огурец, помидоры черри, листья салата, красный лук",
+      "ua": "Тунець у власному соку, перепелині яйця, свіжий огірок, помідори чері, листя салату, червона цибуля",
+      "tr": "Kendi suyunda ton balığı, bıldırcın yumurtası, salatalık, çeri domates, marul, kırmızı soğan",
+      "en": "Tuna in its own juice, quail eggs, cucumber, cherry tomatoes, lettuce, red onion"
+    },
+    "cook": {
+      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
+      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
+      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
+      "en": "Before serving, add the included sauce and mix well."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "includedDressing": {
+      "ru": "Dijon & Lemon",
+      "ua": "Dijon & Lemon",
+      "tr": "Dijon & Lemon",
+      "en": "Dijon & Lemon"
+    },
+    "price": 500,
+    "priceUnit": "pack",
+    "weight": 500,
+    "weightUnit": "g",
+    "nutrition": {
+      "kcal": 58.1,
+      "protein": 8.9,
+      "fat": 1.5,
+      "carbs": 2.3
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "порция",
+      "ua": "порція",
+      "tr": "porsiyon",
+      "en": "portion"
+    },
+    "images": [
+      "images/fit/fit-tuna-1.webp",
+      "images/fit/fit-tuna-2.webp",
+      "images/fit/fit-tuna-3.webp"
+    ],
+    "thumbnail": "",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Tuna Fit — FIT салат | Casa Mia",
+        "ua": "Tuna Fit — FIT салат | Casa Mia",
+        "tr": "Tuna Fit salata | Casa Mia",
+        "en": "Tuna Fit salad | Casa Mia"
+      },
+      "description": {
+        "ru": "FIT-боул с тунцом, 500 г, около 279 ккал без соуса. Только под заказ. Доставка в Анталии.",
+        "ua": "FIT-боул з тунцем, 500 г, близько 279 ккал без соусу. Тільки під замовлення. Доставка в Анталії.",
+        "tr": "Ton balıklı FIT kase, 500 g, sostan yaklaşık 279 kcal. Siparişe özel. Antalya.",
+        "en": "Tuna FIT bowl, 500 g, about 279 kcal without dressing. Made to order. Antalya."
+      }
+    }
+  },
+  {
+    "id": "fit-power",
+    "categoryId": "fit",
+    "order": 440,
+    "fitShelf": "salad",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Power & Fresh",
+      "ua": "Power & Fresh",
+      "tr": "Power & Fresh",
+      "en": "Power & Fresh"
+    },
+    "description": {
+      "ru": "Филе индейки на гриле, авокадо, огурец, черри и микс салата. Порция 550 г, боул 1000 мл. В комплекте заправка Citronnette.",
+      "ua": "Філе індички на грилі, авокадо, огірок, чері та мікс салату. Порція 550 г, боул 1000 мл. У комплекті заправка Citronnette.",
+      "tr": "Izgara hindi fileto, avokado, salatalık, çeri ve salata karışımı. 550 g, 1000 ml kase. Citronnette sosu dahil.",
+      "en": "Grilled turkey fillet, avocado, cucumber, cherry tomatoes and mixed leaves. 550 g in a 1000 ml bowl. Citronnette included."
+    },
+    "ingredients": {
+      "ru": "Филе индейки на гриле, авокадо, свежий огурец, помидоры черри, микс салатных листьев",
+      "ua": "Філе індички на грилі, авокадо, свіжий огірок, помідори чері, мікс салатного листя",
+      "tr": "Izgara hindi fileto, avokado, salatalık, çeri domates, salata karışımı",
+      "en": "Grilled turkey fillet, avocado, cucumber, cherry tomatoes, mixed leaves"
+    },
+    "cook": {
+      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
+      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
+      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
+      "en": "Before serving, add the included sauce and mix well."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "includedDressing": {
+      "ru": "Citronnette",
+      "ua": "Citronnette",
+      "tr": "Citronnette",
+      "en": "Citronnette"
+    },
+    "price": 550,
+    "priceUnit": "pack",
+    "weight": 550,
+    "weightUnit": "g",
+    "nutrition": {
+      "kcal": 74.9,
+      "protein": 8.1,
+      "fat": 3.7,
+      "carbs": 2.3
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "порция",
+      "ua": "порція",
+      "tr": "porsiyon",
+      "en": "portion"
+    },
+    "images": [
+      "images/fit/fit-power-1.webp",
+      "images/fit/fit-power-2.webp",
+      "images/fit/fit-power-3.webp"
+    ],
+    "thumbnail": "",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Power & Fresh — FIT салат | Casa Mia",
+        "ua": "Power & Fresh — FIT салат | Casa Mia",
+        "tr": "Power & Fresh FIT salata | Casa Mia",
+        "en": "Power & Fresh FIT salad | Casa Mia"
+      },
+      "description": {
+        "ru": "FIT-боул с индейкой и авокадо, 550 г, под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "FIT-боул з індичкою і авокадо, 550 г, під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Hindi ve avokadolu FIT kase, 550 g, siparişe özel. Antalya, Casa Mia.",
+        "en": "Turkey and avocado FIT bowl, 550 g, made to order. Antalya, Casa Mia."
+      }
+    }
+  },
+  {
+    "id": "fit-caesar",
+    "categoryId": "fit",
+    "order": 450,
+    "fitShelf": "salad",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Classic Caesar",
+      "ua": "Класичний Цезар",
+      "tr": "Klasik Sezar",
+      "en": "Classic Caesar"
+    },
+    "description": {
+      "ru": "Айсберг, куриная грудка, черри, пармезан и крутоны из французского багета. Порция 500 г, боул 1000 мл. В комплекте заправка Light Caesar.",
+      "ua": "Айсберг, куряча грудка, чері, пармезан і крутони з французького багета. Порція 500 г, боул 1000 мл. У комплекті заправка Light Caesar.",
+      "tr": "Göbek salata, tavuk göğsü, çeri, parmesan ve Fransız bageti krutonları. 500 g, 1000 ml kase. Light Caesar sosu dahil.",
+      "en": "Iceberg, chicken breast, cherry tomatoes, parmesan and French baguette croutons. 500 g in a 1000 ml bowl. Light Caesar included."
+    },
+    "ingredients": {
+      "ru": "Салат айсберг, куриная грудка, помидоры черри, пармезан, французский багет (крутоны)",
+      "ua": "Салат айсберг, куряча грудка, помідори чері, пармезан, французький багет (крутони)",
+      "tr": "Göbek salata, tavuk göğsü, çeri domates, parmesan, Fransız bageti (kruton)",
+      "en": "Iceberg lettuce, chicken breast, cherry tomatoes, parmesan, French baguette croutons"
+    },
+    "cook": {
+      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
+      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
+      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
+      "en": "Before serving, add the included sauce and mix well."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "includedDressing": {
+      "ru": "Light Caesar",
+      "ua": "Light Caesar",
+      "tr": "Light Caesar",
+      "en": "Light Caesar"
+    },
+    "price": 500,
+    "priceUnit": "pack",
+    "weight": 500,
+    "weightUnit": "g",
+    "nutrition": {
+      "kcal": 106.7,
+      "protein": 12.1,
+      "fat": 3.5,
+      "carbs": 6.7
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "порция",
+      "ua": "порція",
+      "tr": "porsiyon",
+      "en": "portion"
+    },
+    "images": [
+      "images/fit/fit-caesar-1.webp",
+      "images/fit/fit-caesar-2.webp",
+      "images/fit/fit-caesar-3.webp"
+    ],
+    "thumbnail": "",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Classic Caesar — FIT салат | Casa Mia",
+        "ua": "Classic Caesar — FIT салат | Casa Mia",
+        "tr": "Classic Caesar FIT salata | Casa Mia",
+        "en": "Classic Caesar FIT salad | Casa Mia"
+      },
+      "description": {
+        "ru": "Лёгкий цезарь с курицей, 500 г, только под заказ. Доставка в Анталии от Casa Mia.",
+        "ua": "Легкий цезар з куркою, 500 г, тільки під замовлення. Доставка в Анталії від Casa Mia.",
+        "tr": "Tavuklu hafif Sezar, 500 g, siparişe özel. Antalya, Casa Mia.",
+        "en": "Light chicken Caesar, 500 g, made to order. Delivery in Antalya from Casa Mia."
+      }
+    }
+  },
+  {
+    "id": "fit-citrus-shrimp",
+    "categoryId": "fit",
+    "order": 460,
+    "fitShelf": "salad",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Citrus Shrimp",
+      "ua": "Citrus Shrimp",
+      "tr": "Citrus Shrimp",
+      "en": "Citrus Shrimp"
+    },
+    "description": {
+      "ru": "Креветки, дольки апельсина, микс зелени и черри. Порция 450 г, боул 1000 мл. В комплекте заправка Citrus Honey.",
+      "ua": "Креветки, часточки апельсина, мікс зелені та чері. Порція 450 г, боул 1000 мл. У комплекті заправка Citrus Honey.",
+      "tr": "Karides, portakal dilimleri, yeşillik karışımı ve çeri. 450 g, 1000 ml kase. Citrus Honey sosu dahil.",
+      "en": "Shrimp, orange segments, mixed leaves and cherry tomatoes. 450 g in a 1000 ml bowl. Citrus Honey included."
+    },
+    "ingredients": {
+      "ru": "Креветки, апельсин, микс салатных листьев, помидоры черри",
+      "ua": "Креветки, апельсин, мікс салатного листя, помідори чері",
+      "tr": "Karides, portakal, salata karışımı, çeri domates",
+      "en": "Shrimp, orange, mixed leaves, cherry tomatoes"
+    },
+    "cook": {
+      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
+      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
+      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
+      "en": "Before serving, add the included sauce and mix well."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "includedDressing": {
+      "ru": "Citrus Honey",
+      "ua": "Citrus Honey",
+      "tr": "Citrus Honey",
+      "en": "Citrus Honey"
+    },
+    "price": 550,
+    "priceUnit": "pack",
+    "weight": 450,
+    "weightUnit": "g",
+    "nutrition": {
+      "kcal": 47.3,
+      "protein": 6.4,
+      "fat": 0.6,
+      "carbs": 4.1
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "порция",
+      "ua": "порція",
+      "tr": "porsiyon",
+      "en": "portion"
+    },
+    "images": [
+      "images/fit/fit-citrus-shrimp-1.webp",
+      "images/fit/fit-citrus-shrimp-2.webp",
+      "images/fit/fit-citrus-shrimp-3.webp"
+    ],
+    "thumbnail": "images/fit/fit-citrus-shrimp-1.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Citrus Shrimp — FIT салат | Casa Mia",
+        "ua": "Citrus Shrimp — FIT салат | Casa Mia",
+        "tr": "Citrus Shrimp FIT salata | Casa Mia",
+        "en": "Citrus Shrimp FIT salad | Casa Mia"
+      },
+      "description": {
+        "ru": "FIT-салат с креветкой и апельсином, 450 г, под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "FIT-салат з креветкою і апельсином, 450 г, під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Karides ve portakallı FIT salata, 450 g, siparişe özel. Antalya, Casa Mia.",
+        "en": "Shrimp and orange FIT salad, 450 g, made to order. Antalya, Casa Mia."
+      }
+    }
+  },
+  {
+    "id": "fit-pumpkin",
+    "categoryId": "fit",
+    "order": 470,
+    "fitShelf": "salad",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Pumpkin & Feta",
+      "ua": "Pumpkin & Feta",
+      "tr": "Pumpkin & Feta",
+      "en": "Pumpkin & Feta"
+    },
+    "description": {
+      "ru": "Запечённая тыква и фиолетовая морковь, фета, руккола, грецкий и кедровый орех. Порция 450 г, боул 1000 мл. В комплекте заправка Basil & Lemon.",
+      "ua": "Запечений гарбуз і фіолетова морква, фета, рукола, волоський і кедровий горіх. Порція 450 г, боул 1000 мл. У комплекті заправка Basil & Lemon.",
+      "tr": "Fırın balkabağı ve mor havuç, beyaz peynir, roka, ceviz ve çam fıstığı. 450 g, 1000 ml kase. Basil & Lemon sosu dahil.",
+      "en": "Roasted pumpkin and purple carrot, feta, arugula, walnut and pine nuts. 450 g in a 1000 ml bowl. Basil & Lemon included."
+    },
+    "ingredients": {
+      "ru": "Запечённая тыква, запечённая фиолетовая морковь, сыр фета, руккола, грецкий орех, кедровый орех",
+      "ua": "Запечений гарбуз, запечена фіолетова морква, сир фета, рукола, волоський горіх, кедровий горіх",
+      "tr": "Fırın balkabağı, fırın mor havuç, beyaz peynir, roka, ceviz, çam fıstığı",
+      "en": "Roasted pumpkin, roasted purple carrot, feta, arugula, walnut, pine nuts"
+    },
+    "cook": {
+      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
+      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
+      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
+      "en": "Before serving, add the included sauce and mix well."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "price": 500,
+    "priceUnit": "pack",
+    "weight": 450,
+    "weightUnit": "g",
+    "nutrition": {
+      "kcal": 91.8,
+      "protein": 3.6,
+      "fat": 5.5,
+      "carbs": 7
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "порция",
+      "ua": "порція",
+      "tr": "porsiyon",
+      "en": "portion"
+    },
+    "images": [
+      "images/fit/fit-pumpkin-1.webp",
+      "images/fit/fit-pumpkin-2.webp",
+      "images/fit/fit-pumpkin-3.webp"
+    ],
+    "thumbnail": "",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Pumpkin & Feta — FIT салат | Casa Mia",
+        "ua": "Pumpkin & Feta — FIT салат | Casa Mia",
+        "tr": "Pumpkin & Feta FIT salata | Casa Mia",
+        "en": "Pumpkin & Feta FIT salad | Casa Mia"
+      },
+      "description": {
+        "ru": "FIT-боул с запечённой тыквой и фетой, 450 г, под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "FIT-боул із запеченим гарбузом і фетою, 450 г, під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Fırın balkabağı ve beyaz peynirli FIT kase, 450 g, siparişe özel. Antalya, Casa Mia.",
+        "en": "Roasted pumpkin and feta FIT bowl, 450 g, made to order. Antalya, Casa Mia."
+      }
+    },
+    "includedDressing": {
+      "ru": "Basil & Lemon",
+      "ua": "Basil & Lemon",
+      "tr": "Basil & Lemon",
+      "en": "Basil & Lemon"
+    }
+  },
+  {
+    "id": "fit-broccoli",
+    "categoryId": "fit",
+    "order": 480,
+    "fitShelf": "salad",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Green Mediterranean",
+      "ua": "Green Mediterranean",
+      "tr": "Green Mediterranean",
+      "en": "Green Mediterranean"
+    },
+    "description": {
+      "ru": "Брокколи, авокадо, запечённые перец, морковь и цукини, фета и тыквенные семечки. Порция 600 г, боул 1000 мл. В комплекте заправка Basil & Lemon.",
+      "ua": "Броколі, авокадо, запечені перець, морква і цукіні, фета та гарбузове насіння. Порція 600 г, боул 1000 мл. У комплекті заправка Basil & Lemon.",
+      "tr": "Brokoli, avokado, fırın biber, havuç ve kabak, beyaz peynir ve kabak çekirdeği. 600 g, 1000 ml kase. Basil & Lemon sosu dahil.",
+      "en": "Broccoli, avocado, roasted pepper, carrot and zucchini, feta and pumpkin seeds. 600 g in a 1000 ml bowl. Basil & Lemon included."
+    },
+    "ingredients": {
+      "ru": "Брокколи, авокадо, запечённый сладкий перец, запечённая морковь, запечённый цукини, сыр фета, тыквенные семечки",
+      "ua": "Броколі, авокадо, запечений солодкий перець, запечена морква, запечений цукіні, сир фета, гарбузове насіння",
+      "tr": "Brokoli, avokado, fırın biber, fırın havuç, fırın kabak, beyaz peynir, kabak çekirdeği",
+      "en": "Broccoli, avocado, roasted bell pepper, roasted carrot, roasted zucchini, feta, pumpkin seeds"
+    },
+    "cook": {
+      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
+      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
+      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
+      "en": "Before serving, add the included sauce and mix well."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "price": 550,
+    "priceUnit": "pack",
+    "weight": 600,
+    "weightUnit": "g",
+    "nutrition": {
+      "kcal": 66.6,
+      "protein": 3.1,
+      "fat": 3.7,
+      "carbs": 5.3
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "порция",
+      "ua": "порція",
+      "tr": "porsiyon",
+      "en": "portion"
+    },
+    "images": [
+      "images/fit/fit-broccoli-1.webp",
+      "images/fit/fit-broccoli-2.webp",
+      "images/fit/fit-broccoli-3.webp"
+    ],
+    "thumbnail": "",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Green Mediterranean — FIT | Casa Mia",
+        "ua": "Green Mediterranean — FIT | Casa Mia",
+        "tr": "Green Mediterranean FIT | Casa Mia",
+        "en": "Green Mediterranean FIT | Casa Mia"
+      },
+      "description": {
+        "ru": "FIT-боул с брокколи и авокадо, 600 г, под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "FIT-боул з броколі і авокадо, 600 г, під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Brokoli ve avokadolu FIT kase, 600 g, siparişe özel. Antalya, Casa Mia.",
+        "en": "Broccoli and avocado FIT bowl, 600 g, made to order. Antalya, Casa Mia."
+      }
+    },
+    "includedDressing": {
+      "ru": "Basil & Lemon",
+      "ua": "Basil & Lemon",
+      "tr": "Basil & Lemon",
+      "en": "Basil & Lemon"
+    }
+  },
+  {
+    "id": "fit-smoothie",
+    "categoryId": "fit",
+    "order": 490,
+    "fitShelf": "smoothie",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Стакан смузи",
+      "ua": "Склянка смузі",
+      "tr": "Smoothie bardağı",
+      "en": "Smoothie glass"
+    },
+    "description": {
+      "ru": "Под заказ, стакан 350 г. Пример вкуса: манго, шпинат, банан и лимон.",
+      "ua": "Під замовлення, склянка 350 г. Приклад смаку: манго, шпинат, банан і лимон.",
+      "tr": "Siparişe özel, 350 g bardak. Örnek tat: mango, ıspanak, muz ve limon.",
+      "en": "Made to order, 350 g glass. Sample flavor: mango, spinach, banana and lemon."
+    },
+    "ingredients": {
+      "ru": "Манго, шпинат, банан, лимон",
+      "ua": "Манго, шпинат, банан, лимон",
+      "tr": "Mango, ıspanak, muz, limon",
+      "en": "Mango, spinach, banana, lemon"
+    },
+    "cook": {
+      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
+      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
+      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
+      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "price": 250,
+    "priceUnit": "pack",
+    "weight": 350,
+    "weightUnit": "g",
+    "nutrition": {
+      "kcal": 60,
+      "protein": 1,
+      "fat": 1,
+      "carbs": 12
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "стакан",
+      "ua": "склянка",
+      "tr": "bardak",
+      "en": "glass"
+    },
+    "images": [
+      "images/fit/fit-glass-1.webp",
+      "images/fit/fit-glass-2.webp",
+      "images/fit/fit-glass-3.webp"
+    ],
+    "thumbnail": "",
+    "badges": {
+      "hit": false,
+      "new": false,
+      "sale": false
+    },
+    "available": false,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Смузи под заказ — FIT | Casa Mia",
+        "ua": "Смузі під замовлення — FIT | Casa Mia",
+        "tr": "Siparişe özel smoothie | Casa Mia",
+        "en": "Made-to-order smoothie | Casa Mia"
+      },
+      "description": {
+        "ru": "Смузи Casa Mia, стакан 350 г, готовим только под заказ из свежих продуктов. Доставка в Анталии.",
+        "ua": "Смузі Casa Mia, склянка 350 г, готуємо тільки під замовлення зі свіжих продуктів. Доставка в Анталії.",
+        "tr": "Casa Mia smoothie, 350 g bardak, sadece taze ürünlerden siparişe özel. Antalya teslimatı.",
+        "en": "Casa Mia smoothie, 350 g glass, made to order from fresh ingredients. Delivery in Antalya."
+      }
+    }
+  },
+  {
+    "id": "fit-shrimp",
+    "categoryId": "fit",
+    "order": 490,
+    "fitShelf": "salad",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Shrimp Caesar",
+      "ua": "Shrimp Caesar",
+      "tr": "Shrimp Caesar",
+      "en": "Shrimp Caesar"
+    },
+    "description": {
+      "ru": "Отварные креветки, айсберг, черри, пармезан и крутоны из французского багета. Порция 450 г, боул 1000 мл. В комплекте заправка Light Caesar.",
+      "ua": "Відварені креветки, айсберг, чері, пармезан і крутони з французького багета. Порція 450 г, боул 1000 мл. У комплекті заправка Light Caesar.",
+      "tr": "Haşlanmış karides, göbek salata, çeri, parmesan ve Fransız bageti krutonları. 450 g, 1000 ml kase. Light Caesar sosu dahil.",
+      "en": "Boiled shrimp, iceberg, cherry tomatoes, parmesan and French baguette croutons. 450 g in a 1000 ml bowl. Light Caesar included."
+    },
+    "ingredients": {
+      "ru": "Салат айсберг, отварные креветки, помидоры черри, пармезан, французский багет (крутоны)",
+      "ua": "Салат айсберг, відварені креветки, помідори чері, пармезан, французький багет (крутони)",
+      "tr": "Göbek salata, haşlanmış karides, çeri domates, parmesan, Fransız bageti (kruton)",
+      "en": "Iceberg lettuce, boiled shrimp, cherry tomatoes, parmesan, French baguette croutons"
+    },
+    "cook": {
+      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
+      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
+      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
+      "en": "Before serving, add the included sauce and mix well."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "price": 550,
+    "priceUnit": "pack",
+    "weight": 450,
+    "weightUnit": "g",
+    "nutrition": {
+      "kcal": 82.4,
+      "protein": 8.6,
+      "fat": 2.3,
+      "carbs": 6.8
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "порция",
+      "ua": "порція",
+      "tr": "porsiyon",
+      "en": "portion"
+    },
+    "images": [
+      "images/fit/fit-shrimp-1.webp",
+      "images/fit/fit-shrimp-2.webp",
+      "images/fit/fit-shrimp-3.webp"
+    ],
+    "thumbnail": "",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Shrimp Caesar — FIT салат | Casa Mia",
+        "ua": "Shrimp Caesar — FIT салат | Casa Mia",
+        "tr": "Shrimp Caesar FIT salata | Casa Mia",
+        "en": "Shrimp Caesar FIT salad | Casa Mia"
+      },
+      "description": {
+        "ru": "FIT-цезарь с креветками, 450 г, только под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "FIT-цезар з креветками, 450 г, тільки під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Karidesli FIT Sezar, 450 g, siparişe özel. Antalya, Casa Mia.",
+        "en": "Shrimp FIT Caesar, 450 g, made to order. Antalya, Casa Mia."
+      }
+    },
+    "includedDressing": {
+      "ru": "Light Caesar",
+      "ua": "Light Caesar",
+      "tr": "Light Caesar",
+      "en": "Light Caesar"
     }
   },
   {
@@ -2744,6 +3702,95 @@
     "hitOrder": 100
   },
   {
+    "id": "fit-vinaigrette",
+    "categoryId": "fit",
+    "order": 500,
+    "fitShelf": "salad",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Roasted Vinaigrette",
+      "ua": "Roasted Vinaigrette",
+      "tr": "Roasted Vinaigrette",
+      "en": "Roasted Vinaigrette"
+    },
+    "description": {
+      "ru": "Запечённые картофель, свёкла и морковь, квашеная капуста, солёные огурцы и лук. Уже заправлен оливковым маслом. Порция 500 г.",
+      "ua": "Запечені картопля, буряк і морква, квашена капуста, солоні огірки та цибуля. Уже заправлений оливковою олією. Порція 500 г.",
+      "tr": "Fırın patates, pancar ve havuç, lahana turşusu, salatalık turşusu ve soğan. Zeytinyağı ile hazır. 500 g.",
+      "en": "Roasted potato, beet and carrot, sauerkraut, pickles and onion. Already dressed with olive oil. 500 g."
+    },
+    "ingredients": {
+      "ru": "Запечённый картофель, запечённая свёкла, запечённая морковь, квашеная капуста, солёные огурцы, свежий лук, оливковое масло, соль, перец",
+      "ua": "Запечена картопля, запечений буряк, запечена морква, квашена капуста, солоні огірки, свіжа цибуля, оливкова олія, сіль, перець",
+      "tr": "Fırın patates, fırın pancar, fırın havuç, lahana turşusu, salatalık turşusu, taze soğan, zeytinyağı, tuz, karabiber",
+      "en": "Roasted potato, roasted beet, roasted carrot, sauerkraut, pickles, fresh onion, olive oil, salt, pepper"
+    },
+    "cook": {
+      "ru": "Перед подачей хорошо перемешать.",
+      "ua": "Перед подачею добре перемішати.",
+      "tr": "Servis etmeden önce iyice karıştırın.",
+      "en": "Mix well before serving."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "includedDressing": {
+      "ru": "Уже заправлен оливковым маслом",
+      "ua": "Уже заправлений оливковою олією",
+      "tr": "Zeytinyağı ile hazır",
+      "en": "Already dressed with olive oil"
+    },
+    "price": 300,
+    "priceUnit": "pack",
+    "weight": 500,
+    "weightUnit": "g",
+    "nutrition": {
+      "kcal": 76.5,
+      "protein": 1.5,
+      "fat": 3.3,
+      "carbs": 10.2
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "порция",
+      "ua": "порція",
+      "tr": "porsiyon",
+      "en": "portion"
+    },
+    "images": [
+      "images/fit/fit-vinaigrette-1.webp",
+      "images/fit/fit-vinaigrette-2.webp",
+      "images/fit/fit-vinaigrette-3.webp"
+    ],
+    "thumbnail": "images/fit/fit-vinaigrette-1.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Roasted Vinaigrette — FIT | Casa Mia",
+        "ua": "Roasted Vinaigrette — FIT | Casa Mia",
+        "tr": "Roasted Vinaigrette FIT | Casa Mia",
+        "en": "Roasted Vinaigrette FIT | Casa Mia"
+      },
+      "description": {
+        "ru": "Запечённый винегрет, 500 г, уже с оливковым маслом. Под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "Запечений вінегрет, 500 г, уже з оливковою олією. Під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Fırın sebzeli vinegret, 500 g, zeytinyağlı. Siparişe özel. Antalya, Casa Mia.",
+        "en": "Roasted vinaigrette, 500 g, already dressed with olive oil. Made to order. Antalya, Casa Mia."
+      }
+    }
+  },
+  {
     "id": "tiramisu",
     "categoryId": "bakery",
     "order": 510,
@@ -2814,6 +3861,510 @@
         "ua": "",
         "tr": "",
         "en": ""
+      }
+    }
+  },
+  {
+    "id": "fit-avocado-chicken",
+    "categoryId": "fit",
+    "order": 510,
+    "fitShelf": "salad",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Avocado Chicken Bowl",
+      "ua": "Avocado Chicken Bowl",
+      "tr": "Avocado Chicken Bowl",
+      "en": "Avocado Chicken Bowl"
+    },
+    "description": {
+      "ru": "Куриная грудка, авокадо, нут, огурец, черри и микс салата. Порция 500 г, боул 1000 мл. В комплекте заправка Dijon & Lemon.",
+      "ua": "Куряча грудка, авокадо, нут, огірок, чері та мікс салату. Порція 500 г, боул 1000 мл. У комплекті заправка Dijon & Lemon.",
+      "tr": "Tavuk göğsü, avokado, nohut, salatalık, çeri ve salata karışımı. 500 g, 1000 ml kase. Dijon & Lemon sosu dahil.",
+      "en": "Chicken breast, avocado, chickpeas, cucumber, cherry tomatoes and mixed leaves. 500 g in a 1000 ml bowl. Dijon & Lemon included."
+    },
+    "ingredients": {
+      "ru": "Куриная грудка, авокадо, нут, свежий огурец, помидоры черри, микс салатных листьев",
+      "ua": "Куряча грудка, авокадо, нут, свіжий огірок, помідори чері, мікс салатного листя",
+      "tr": "Tavuk göğsü, avokado, nohut, salatalık, çeri domates, salata karışımı",
+      "en": "Chicken breast, avocado, chickpeas, cucumber, cherry tomatoes, mixed leaves"
+    },
+    "cook": {
+      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
+      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
+      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
+      "en": "Before serving, add the included sauce and mix well."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "includedDressing": {
+      "ru": "Dijon & Lemon",
+      "ua": "Dijon & Lemon",
+      "tr": "Dijon & Lemon",
+      "en": "Dijon & Lemon"
+    },
+    "price": 500,
+    "priceUnit": "pack",
+    "weight": 500,
+    "weightUnit": "g",
+    "nutrition": {
+      "kcal": 95.3,
+      "protein": 8.8,
+      "fat": 3.8,
+      "carbs": 6.5
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "порция",
+      "ua": "порція",
+      "tr": "porsiyon",
+      "en": "portion"
+    },
+    "images": [
+      "images/fit/fit-avocado-chicken-1.webp",
+      "images/fit/fit-avocado-chicken-2.webp",
+      "images/fit/fit-avocado-chicken-3.webp"
+    ],
+    "thumbnail": "images/fit/fit-avocado-chicken-1.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Avocado Chicken Bowl — FIT | Casa Mia",
+        "ua": "Avocado Chicken Bowl — FIT | Casa Mia",
+        "tr": "Avocado Chicken Bowl FIT | Casa Mia",
+        "en": "Avocado Chicken Bowl FIT | Casa Mia"
+      },
+      "description": {
+        "ru": "FIT-боул с курицей, авокадо и нутом, 500 г, под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "FIT-боул з куркою, авокадо і нутом, 500 г, під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Tavuk, avokado ve nohutlu FIT kase, 500 g, siparişe özel. Antalya, Casa Mia.",
+        "en": "Chicken, avocado and chickpea FIT bowl, 500 g, made to order. Antalya, Casa Mia."
+      }
+    }
+  },
+  {
+    "id": "syrniki",
+    "categoryId": "bakery",
+    "order": 520,
+    "name": {
+      "ru": "Сырники ванильные",
+      "ua": "Сирники ванільні",
+      "tr": "Vanilyalı lor pankeki",
+      "en": "Vanilla syrniki"
+    },
+    "description": {
+      "ru": "Домашние сырники в форме ромашки. Порция 500 г: белые лепестки, жёлтая серединка и мягкий ванильный вкус.",
+      "ua": "Домашні сирники у формі ромашки. Порція 500 г: білі пелюстки, жовта серединка і м’який ванільний смак.",
+      "tr": "Papatya şeklinde ev yapımı lor pankeki. 500 g porsiyon: beyaz yapraklar, sarı orta ve yumuşak vanilya tadı.",
+      "en": "Homemade daisy-shaped cottage-cheese cakes. A 500 g portion: white petals, a yellow centre and a soft vanilla taste."
+    },
+    "ingredients": {
+      "ru": "Творог 4%, желтки, рисовая мука, сахар, соль, ванилин",
+      "ua": "Сир 4%, жовтки, рисове борошно, цукор, сіль, ванілін",
+      "tr": "%4 lor peyniri, yumurta sarısı, pirinç unu, şeker, tuz, vanilin",
+      "en": "4% cottage cheese, egg yolks, rice flour, sugar, salt, vanillin"
+    },
+    "cook": {
+      "ru": "Разогреть на сковороде на слабом огне 4–6 минут.",
+      "ua": "Розігріти на сковороді на слабкому вогні 4–6 хвилин.",
+      "tr": "Tavada kısık ateşte 4–6 dakika ısıtın.",
+      "en": "Warm in a pan over low heat for 4–6 minutes."
+    },
+    "serveWith": {
+      "ru": "Со сметаной",
+      "ua": "Зі сметаною",
+      "tr": "Ekşi krema ile",
+      "en": "With sour cream"
+    },
+    "price": 450,
+    "priceUnit": "pack",
+    "weight": 500,
+    "weightUnit": "g",
+    "quantityType": "package",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "порция",
+      "ua": "порція",
+      "tr": "porsiyon",
+      "en": "portion"
+    },
+    "images": [
+      "images/cards-test/card-syrniki-vanilla.webp",
+      "images/cards-test/card-syrniki-vanilla-2.webp"
+    ],
+    "thumbnail": "images/cards-test/card-syrniki-vanilla.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
+      }
+    }
+  },
+  {
+    "id": "fit-greek",
+    "categoryId": "fit",
+    "order": 520,
+    "fitShelf": "salad",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Greek Fresh",
+      "ua": "Greek Fresh",
+      "tr": "Greek Fresh",
+      "en": "Greek Fresh"
+    },
+    "description": {
+      "ru": "Огурец, томаты, болгарский перец, красный лук, фета, оливки каламата и каперсы на миксе зелени. Порция 450 г, боул 1000 мл. В комплекте заправка Citronnette.",
+      "ua": "Огірок, томати, болгарський перець, червона цибуля, фета, оливки каламата і каперси на міксі зелені. Порція 450 г, боул 1000 мл. У комплекті заправка Citronnette.",
+      "tr": "Salatalık, domates, biber, kırmızı soğan, beyaz peynir, kalamata zeytin ve kapari, yeşillik üzerinde. 450 g, 1000 ml kase. Citronnette dahil.",
+      "en": "Cucumber, tomatoes, bell pepper, red onion, feta, kalamata olives and capers on mixed greens. 450 g in a 1000 ml bowl. Citronnette included."
+    },
+    "ingredients": {
+      "ru": "Огурец, помидоры, болгарский перец, сыр фета, красный лук, оливки каламата, каперсы, микс зелени",
+      "ua": "Огірок, помідори, болгарський перець, сир фета, червона цибуля, оливки каламата, каперси, мікс зелені",
+      "tr": "Salatalık, domates, biber, beyaz peynir, kırmızı soğan, kalamata zeytin, kapari, yeşillik",
+      "en": "Cucumber, tomatoes, bell pepper, feta, red onion, kalamata olives, capers, mixed greens"
+    },
+    "cook": {
+      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
+      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
+      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
+      "en": "Before serving, add the included sauce and mix well."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "includedDressing": {
+      "ru": "Citronnette",
+      "ua": "Citronnette",
+      "tr": "Citronnette",
+      "en": "Citronnette"
+    },
+    "price": 450,
+    "priceUnit": "pack",
+    "weight": 450,
+    "weightUnit": "g",
+    "nutrition": {
+      "kcal": 61.5,
+      "protein": 2.3,
+      "fat": 4.3,
+      "carbs": 3.5
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "порция",
+      "ua": "порція",
+      "tr": "porsiyon",
+      "en": "portion"
+    },
+    "images": [
+      "images/fit/fit-greek-1.webp",
+      "images/fit/fit-greek-2.webp",
+      "images/fit/fit-greek-3.webp"
+    ],
+    "thumbnail": "images/fit/fit-greek-1.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Greek Fresh — FIT салат | Casa Mia",
+        "ua": "Greek Fresh — FIT салат | Casa Mia",
+        "tr": "Greek Fresh FIT salata | Casa Mia",
+        "en": "Greek Fresh FIT salad | Casa Mia"
+      },
+      "description": {
+        "ru": "Греческий FIT-боул с фетой и оливками, 450 г, под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "Грецький FIT-боул з фетою і оливками, 450 г, під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Beyaz peynirli ve zeytinli Yunan FIT kasesi, 450 g, siparişe özel. Antalya, Casa Mia.",
+        "en": "Greek FIT bowl with feta and olives, 450 g, made to order. Antalya, Casa Mia."
+      }
+    }
+  },
+  {
+    "id": "syrniki-matcha",
+    "categoryId": "bakery",
+    "order": 530,
+    "name": {
+      "ru": "Сырники с голубой матчей",
+      "ua": "Сирники з блакитною матчею",
+      "tr": "Mavi matchalı lor pankeki",
+      "en": "Blue matcha syrniki"
+    },
+    "description": {
+      "ru": "Сырники в форме ромашки с голубой матчей. Порция 500 г: нежный голубой цвет и необычный вкус печенья — сладкий, ванильный, без травяной горечи чая.",
+      "ua": "Сирники у формі ромашки з блакитною матчею. Порція 500 г: ніжний блакитний колір і незвичний смак печива — солодкий, ванільний, без трав’яної гіркоти чаю.",
+      "tr": "Mavi matchalı, papatya şeklinde lor pankeki. 500 g porsiyon: uçuk mavi renk ve alışılmadık bisküvi tadı — tatlı, vanilyalı, çay acılığı yok.",
+      "en": "Daisy-shaped cottage-cheese cakes with blue matcha. A 500 g portion: a pale blue colour and an unusual biscuit taste — sweet and vanilla, without the grassy bitterness of tea."
+    },
+    "ingredients": {
+      "ru": "Творог 4%, желтки, рисовая мука, сахар, соль, ванилин, голубая матча",
+      "ua": "Сир 4%, жовтки, рисове борошно, цукор, сіль, ванілін, блакитна матча",
+      "tr": "%4 lor peyniri, yumurta sarısı, pirinç unu, şeker, tuz, vanilin, mavi matcha",
+      "en": "4% cottage cheese, egg yolks, rice flour, sugar, salt, vanillin, blue matcha"
+    },
+    "cook": {
+      "ru": "Разогреть на сковороде на слабом огне 4–6 минут.",
+      "ua": "Розігріти на сковороді на слабкому вогні 4–6 хвилин.",
+      "tr": "Tavada kısık ateşte 4–6 dakika ısıtın.",
+      "en": "Warm in a pan over low heat for 4–6 minutes."
+    },
+    "serveWith": {
+      "ru": "Со сметаной",
+      "ua": "Зі сметаною",
+      "tr": "Ekşi krema ile",
+      "en": "With sour cream"
+    },
+    "price": 550,
+    "priceUnit": "pack",
+    "weight": 500,
+    "weightUnit": "g",
+    "quantityType": "package",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "порция",
+      "ua": "порція",
+      "tr": "porsiyon",
+      "en": "portion"
+    },
+    "images": [
+      "images/cards-test/card-syrniki-matcha.webp",
+      "images/cards-test/card-syrniki-matcha-2.webp"
+    ],
+    "thumbnail": "images/cards-test/card-syrniki-matcha.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
+      }
+    }
+  },
+  {
+    "id": "fit-plant",
+    "categoryId": "fit",
+    "order": 530,
+    "fitShelf": "salad",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Plant Power",
+      "ua": "Plant Power",
+      "tr": "Plant Power",
+      "en": "Plant Power"
+    },
+    "description": {
+      "ru": "Нут, киноа, авокадо, огурец, черри, петрушка и микс зелени. Порция 450 г, боул 1000 мл. В комплекте заправка Basil & Lemon.",
+      "ua": "Нут, кіноа, авокадо, огірок, чері, петрушка та мікс зелені. Порція 450 г, боул 1000 мл. У комплекті заправка Basil & Lemon.",
+      "tr": "Nohut, kinoa, avokado, salatalık, çeri, maydanoz ve yeşillik. 450 g, 1000 ml kase. Basil & Lemon sosu dahil.",
+      "en": "Chickpeas, quinoa, avocado, cucumber, cherry tomatoes, parsley and mixed greens. 450 g in a 1000 ml bowl. Basil & Lemon included."
+    },
+    "ingredients": {
+      "ru": "Нут, киноа, авокадо, свежий огурец, помидоры черри, петрушка, микс зелени",
+      "ua": "Нут, кіноа, авокадо, свіжий огірок, помідори чері, петрушка, мікс зелені",
+      "tr": "Nohut, kinoa, avokado, salatalık, çeri domates, maydanoz, yeşillik",
+      "en": "Chickpeas, quinoa, avocado, cucumber, cherry tomatoes, parsley, mixed greens"
+    },
+    "cook": {
+      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
+      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
+      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
+      "en": "Before serving, add the included sauce and mix well."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "includedDressing": {
+      "ru": "Basil & Lemon",
+      "ua": "Basil & Lemon",
+      "tr": "Basil & Lemon",
+      "en": "Basil & Lemon"
+    },
+    "price": 450,
+    "priceUnit": "pack",
+    "weight": 450,
+    "weightUnit": "g",
+    "nutrition": {
+      "kcal": 86.9,
+      "protein": 3.2,
+      "fat": 3.3,
+      "carbs": 11.1
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "порция",
+      "ua": "порція",
+      "tr": "porsiyon",
+      "en": "portion"
+    },
+    "images": [
+      "images/fit/fit-plant-1.webp",
+      "images/fit/fit-plant-2.webp",
+      "images/fit/fit-plant-3.webp"
+    ],
+    "thumbnail": "images/fit/fit-plant-1.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Plant Power — FIT салат | Casa Mia",
+        "ua": "Plant Power — FIT салат | Casa Mia",
+        "tr": "Plant Power FIT salata | Casa Mia",
+        "en": "Plant Power FIT salad | Casa Mia"
+      },
+      "description": {
+        "ru": "Растительный FIT-боул с нутом и киноа, 450 г, под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "Рослинний FIT-боул з нутом і кіноа, 450 г, під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Nohut ve kinoalı bitkisel FIT kase, 450 g, siparişe özel. Antalya, Casa Mia.",
+        "en": "Plant FIT bowl with chickpeas and quinoa, 450 g, made to order. Antalya, Casa Mia."
+      }
+    }
+  },
+  {
+    "id": "fit-salmon",
+    "categoryId": "fit",
+    "order": 540,
+    "fitShelf": "salad",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Salmon & Greens",
+      "ua": "Salmon & Greens",
+      "tr": "Salmon & Greens",
+      "en": "Salmon & Greens"
+    },
+    "description": {
+      "ru": "Филе лосося, авокадо, огурец, черри, микс зелени и кунжут. Порция 500 г, боул 1000 мл. В комплекте заправка Sesame Umami.",
+      "ua": "Філе лосося, авокадо, огірок, чері, мікс зелені та кунжут. Порція 500 г, боул 1000 мл. У комплекті заправка Sesame Umami.",
+      "tr": "Somon fileto, avokado, salatalık, çeri, yeşillik ve susam. 500 g, 1000 ml kase. Sesame Umami sosu dahil.",
+      "en": "Salmon fillet, avocado, cucumber, cherry tomatoes, mixed greens and sesame. 500 g in a 1000 ml bowl. Sesame Umami included."
+    },
+    "ingredients": {
+      "ru": "Лосось на гриле, авокадо, свежий огурец, помидоры черри, микс зелени, семена кунжута",
+      "ua": "Лосось на грилі, авокадо, свіжий огірок, помідори чері, мікс зелені, насіння кунжуту",
+      "tr": "Izgara somon, avokado, salatalık, çeri domates, yeşillik, susam",
+      "en": "Grilled salmon, avocado, cucumber, cherry tomatoes, mixed greens, sesame seeds"
+    },
+    "cook": {
+      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
+      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
+      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
+      "en": "Before serving, add the included sauce and mix well."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "includedDressing": {
+      "ru": "Sesame Umami",
+      "ua": "Sesame Umami",
+      "tr": "Sesame Umami",
+      "en": "Sesame Umami"
+    },
+    "price": 550,
+    "priceUnit": "pack",
+    "weight": 500,
+    "weightUnit": "g",
+    "nutrition": {
+      "kcal": 97.4,
+      "protein": 7.3,
+      "fat": 6.5,
+      "carbs": 2.4
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "порция",
+      "ua": "порція",
+      "tr": "porsiyon",
+      "en": "portion"
+    },
+    "images": [
+      "images/fit/fit-salmon-1.webp",
+      "images/fit/fit-salmon-2.webp",
+      "images/fit/fit-salmon-3.webp"
+    ],
+    "thumbnail": "images/fit/fit-salmon-1.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Salmon & Greens — FIT салат | Casa Mia",
+        "ua": "Salmon & Greens — FIT салат | Casa Mia",
+        "tr": "Salmon & Greens FIT salata | Casa Mia",
+        "en": "Salmon & Greens FIT salad | Casa Mia"
+      },
+      "description": {
+        "ru": "FIT-боул с лососем и авокадо, 500 г, под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "FIT-боул з лососем і авокадо, 500 г, під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Somon ve avokadolu FIT kase, 500 g, siparişe özel. Antalya, Casa Mia.",
+        "en": "Salmon and avocado FIT bowl, 500 g, made to order. Antalya, Casa Mia."
       }
     }
   },
@@ -2892,6 +4443,90 @@
     }
   },
   {
+    "id": "fit-smoothie-pink",
+    "categoryId": "fit",
+    "order": 600,
+    "fitShelf": "smoothie",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Pink Glow",
+      "ua": "Pink Glow",
+      "tr": "Pink Glow",
+      "en": "Pink Glow"
+    },
+    "description": {
+      "ru": "Нежно-розовый смузи: клубника или малина, банан, греческий йогурт, растительное молоко и чиа. Стакан 350 мл, без добавленного сахара.",
+      "ua": "Ніжно-рожеве смузі: полуниця або малина, банан, грецький йогурт, рослинне молоко і чіа. Склянка 350 мл, без доданого цукру.",
+      "tr": "Açık pembe smoothie: çilek veya ahududu, muz, Yunan yoğurdu, bitkisel süt ve chia. 350 ml, ilave şekersiz.",
+      "en": "A pale pink smoothie: strawberry or raspberry, banana, Greek yogurt, plant milk and chia. 350 ml, no added sugar."
+    },
+    "ingredients": {
+      "ru": "Клубника или малина, банан, греческий йогурт, кокосовое или миндальное молоко, семена чиа",
+      "ua": "Клубника или малина, банан, греческий йогурт, кокосовое или миндальное молоко, семена чиа",
+      "tr": "Çilek veya ahududu, muz, Yunan yoğurdu, hindistan cevizi veya badem sütü, chia",
+      "en": "Strawberry or raspberry, banana, Greek yogurt, coconut or almond milk, chia seeds"
+    },
+    "cook": {
+      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
+      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
+      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
+      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "price": 200,
+    "priceUnit": "pack",
+    "weight": 350,
+    "weightUnit": "ml",
+    "nutrition": {
+      "kcal": 59.4,
+      "protein": 3.1,
+      "fat": 1.7,
+      "carbs": 7.9
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "стакан",
+      "ua": "склянка",
+      "tr": "bardak",
+      "en": "glass"
+    },
+    "images": [
+      "images/fit/fit-smoothie-pink-1.webp",
+      "images/fit/fit-smoothie-pink-2.webp",
+      "images/fit/fit-smoothie-pink-3.webp"
+    ],
+    "thumbnail": "images/fit/fit-smoothie-pink-1.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Pink Glow — смузи FIT | Casa Mia",
+        "ua": "Pink Glow — смузі FIT | Casa Mia",
+        "tr": "Pink Glow FIT smoothie | Casa Mia",
+        "en": "Pink Glow FIT smoothie | Casa Mia"
+      },
+      "description": {
+        "ru": "Pink Glow, стакан 350 мл, готовим под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "Pink Glow, склянка 350 мл, готуємо під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Pink Glow, 350 ml bardak, siparişe özel. Antalya, Casa Mia.",
+        "en": "Pink Glow, 350 ml glass, made to order. Antalya, Casa Mia."
+      }
+    },
+    "nutritionGrams": 345
+  },
+  {
     "id": "ready-cabbage-chicken",
     "categoryId": "ready",
     "order": 610,
@@ -2964,6 +4599,90 @@
         "en": ""
       }
     }
+  },
+  {
+    "id": "fit-smoothie-mango",
+    "categoryId": "fit",
+    "order": 610,
+    "fitShelf": "smoothie",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Golden Mango",
+      "ua": "Golden Mango",
+      "tr": "Golden Mango",
+      "en": "Golden Mango"
+    },
+    "description": {
+      "ru": "Манго, апельсиновый сок, кокосовое молоко, куркума и имбирь. Стакан 350 мл, без добавленного сахара.",
+      "ua": "Манго, апельсиновий сік, кокосове молоко, куркума й імбир. Склянка 350 мл, без доданого цукру.",
+      "tr": "Mango, portakal suyu, hindistan cevizi sütü, zerdeçal ve zencefil. 350 ml, ilave şekersiz.",
+      "en": "Mango, orange juice, coconut milk, turmeric and ginger. 350 ml, no added sugar."
+    },
+    "ingredients": {
+      "ru": "Манго, апельсиновый сок, кокосовое молоко, куркума, свежий имбирь, чёрный перец",
+      "ua": "Манго, апельсиновый сок, кокосовое молоко, куркума, свежий имбирь, чёрный перец",
+      "tr": "Mango, portakal suyu, hindistan cevizi sütü, zerdeçal, taze zencefil, karabiber",
+      "en": "Mango, orange juice, coconut milk, turmeric, fresh ginger, black pepper"
+    },
+    "cook": {
+      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
+      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
+      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
+      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "price": 200,
+    "priceUnit": "pack",
+    "weight": 350,
+    "weightUnit": "ml",
+    "nutrition": {
+      "kcal": 64.9,
+      "protein": 0.7,
+      "fat": 2.3,
+      "carbs": 10.3
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "стакан",
+      "ua": "склянка",
+      "tr": "bardak",
+      "en": "glass"
+    },
+    "images": [
+      "images/fit/fit-smoothie-mango-1.webp",
+      "images/fit/fit-smoothie-mango-2.webp",
+      "images/fit/fit-smoothie-mango-3.webp"
+    ],
+    "thumbnail": "images/fit/fit-smoothie-mango-1.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Golden Mango — смузи FIT | Casa Mia",
+        "ua": "Golden Mango — смузі FIT | Casa Mia",
+        "tr": "Golden Mango FIT smoothie | Casa Mia",
+        "en": "Golden Mango FIT smoothie | Casa Mia"
+      },
+      "description": {
+        "ru": "Golden Mango, стакан 350 мл, готовим под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "Golden Mango, склянка 350 мл, готуємо під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Golden Mango, 350 ml bardak, siparişe özel. Antalya, Casa Mia.",
+        "en": "Golden Mango, 350 ml glass, made to order. Antalya, Casa Mia."
+      }
+    },
+    "nutritionGrams": 305
   },
   {
     "id": "ready-cabbage-mixed",
@@ -3040,6 +4759,90 @@
     }
   },
   {
+    "id": "fit-smoothie-berry",
+    "categoryId": "fit",
+    "order": 620,
+    "fitShelf": "smoothie",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Berry Velvet",
+      "ua": "Berry Velvet",
+      "tr": "Berry Velvet",
+      "en": "Berry Velvet"
+    },
+    "description": {
+      "ru": "Черника и ежевика, банан, овсяное молоко, шпинат и миндальная паста. Стакан 350 мл, без добавленного сахара.",
+      "ua": "Чорниця й ожина, банан, вівсяне молоко, шпинат і мигдалева паста. Склянка 350 мл, без доданого цукру.",
+      "tr": "Yaban mersini ve böğürtlen, muz, yulaf sütü, ıspanak ve badem ezmesi. 350 ml, ilave şekersiz.",
+      "en": "Blueberry and blackberry, banana, oat milk, spinach and almond butter. 350 ml, no added sugar."
+    },
+    "ingredients": {
+      "ru": "Черника и ежевика, банан, овсяное молоко, шпинат, миндальная паста",
+      "ua": "Черника и ежевика, банан, овсяное молоко, шпинат, миндальная паста",
+      "tr": "Yaban mersini ve böğürtlen, muz, yulaf sütü, ıspanak, badem ezmesi",
+      "en": "Blueberry and blackberry, banana, oat milk, spinach, almond butter"
+    },
+    "cook": {
+      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
+      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
+      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
+      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "price": 200,
+    "priceUnit": "pack",
+    "weight": 350,
+    "weightUnit": "ml",
+    "nutrition": {
+      "kcal": 67.3,
+      "protein": 1.4,
+      "fat": 2,
+      "carbs": 10.9
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "стакан",
+      "ua": "склянка",
+      "tr": "bardak",
+      "en": "glass"
+    },
+    "images": [
+      "images/fit/fit-smoothie-berry-1.webp",
+      "images/fit/fit-smoothie-berry-2.webp",
+      "images/fit/fit-smoothie-berry-3.webp"
+    ],
+    "thumbnail": "images/fit/fit-smoothie-berry-1.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Berry Velvet — смузи FIT | Casa Mia",
+        "ua": "Berry Velvet — смузі FIT | Casa Mia",
+        "tr": "Berry Velvet FIT smoothie | Casa Mia",
+        "en": "Berry Velvet FIT smoothie | Casa Mia"
+      },
+      "description": {
+        "ru": "Berry Velvet, стакан 350 мл, готовим под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "Berry Velvet, склянка 350 мл, готуємо під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Berry Velvet, 350 ml bardak, siparişe özel. Antalya, Casa Mia.",
+        "en": "Berry Velvet, 350 ml glass, made to order. Antalya, Casa Mia."
+      }
+    },
+    "nutritionGrams": 315
+  },
+  {
     "id": "ready-stuffed-pepper",
     "categoryId": "ready",
     "order": 630,
@@ -3112,6 +4915,510 @@
         "en": ""
       }
     }
+  },
+  {
+    "id": "fit-smoothie-choco",
+    "categoryId": "fit",
+    "order": 630,
+    "fitShelf": "smoothie",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Choco Nut",
+      "ua": "Choco Nut",
+      "tr": "Choco Nut",
+      "en": "Choco Nut"
+    },
+    "description": {
+      "ru": "Банан, ореховое молоко, какао без сахара, финик и фундук или кешью. Стакан 350 мл.",
+      "ua": "Банан, горіхове молоко, какао без цукру, фінік і фундук або кеш'ю. Склянка 350 мл.",
+      "tr": "Muz, kuruyemiş sütü, şekersiz kakao, hurma ve fındık veya kaju. 350 ml.",
+      "en": "Banana, nut milk, unsweetened cocoa, date and hazelnut or cashew. 350 ml."
+    },
+    "ingredients": {
+      "ru": "Банан, миндальное или фундучное молоко, какао без сахара, финик, фундук или кешью",
+      "ua": "Банан, миндальное или фундучное молоко, какао без сахара, финик, фундук или кешью",
+      "tr": "Muz, badem veya fındık sütü, şekersiz kakao, hurma, fındık veya kaju",
+      "en": "Banana, almond or hazelnut milk, unsweetened cocoa, date, hazelnut or cashew"
+    },
+    "cook": {
+      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
+      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
+      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
+      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "price": 200,
+    "priceUnit": "pack",
+    "weight": 350,
+    "weightUnit": "ml",
+    "nutrition": {
+      "kcal": 88.3,
+      "protein": 2,
+      "fat": 4.2,
+      "carbs": 10.6
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "стакан",
+      "ua": "склянка",
+      "tr": "bardak",
+      "en": "glass"
+    },
+    "images": [
+      "images/fit/fit-smoothie-choco-1.webp",
+      "images/fit/fit-smoothie-choco-2.webp",
+      "images/fit/fit-smoothie-choco-3.webp"
+    ],
+    "thumbnail": "images/fit/fit-smoothie-choco-1.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Choco Nut — смузи FIT | Casa Mia",
+        "ua": "Choco Nut — смузі FIT | Casa Mia",
+        "tr": "Choco Nut FIT smoothie | Casa Mia",
+        "en": "Choco Nut FIT smoothie | Casa Mia"
+      },
+      "description": {
+        "ru": "Choco Nut, стакан 350 мл, готовим под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "Choco Nut, склянка 350 мл, готуємо під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Choco Nut, 350 ml bardak, siparişe özel. Antalya, Casa Mia.",
+        "en": "Choco Nut, 350 ml glass, made to order. Antalya, Casa Mia."
+      }
+    },
+    "nutritionGrams": 290
+  },
+  {
+    "id": "fit-smoothie-matcha",
+    "categoryId": "fit",
+    "order": 640,
+    "fitShelf": "smoothie",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Matcha Cloud",
+      "ua": "Matcha Cloud",
+      "tr": "Matcha Cloud",
+      "en": "Matcha Cloud"
+    },
+    "description": {
+      "ru": "Слоистый смузи: кокосово-банановая основа и шапка из матча. Стакан 350 мл, без добавленного сахара.",
+      "ua": "Шарувате смузі: кокосово-бананова основа і шапка з матча. Склянка 350 мл, без доданого цукру.",
+      "tr": "Katmanlı smoothie: hindistan cevizi ve muz tabanı, matcha köpüğü. 350 ml, ilave şekersiz.",
+      "en": "A layered smoothie: coconut-banana base and a matcha cap. 350 ml, no added sugar."
+    },
+    "ingredients": {
+      "ru": "Чай матча, овсяное или кокосовое молоко, банан, кокосовая стружка, ваниль",
+      "ua": "Чай матча, овсяное или кокосовое молоко, банан, кокосовая стружка, ваниль",
+      "tr": "Matcha, yulaf veya hindistan cevizi sütü, muz, hindistan cevizi, vanilya",
+      "en": "Matcha, oat or coconut milk, banana, coconut, vanilla"
+    },
+    "cook": {
+      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
+      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
+      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
+      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "price": 200,
+    "priceUnit": "pack",
+    "weight": 350,
+    "weightUnit": "ml",
+    "nutrition": {
+      "kcal": 66.5,
+      "protein": 1,
+      "fat": 2.8,
+      "carbs": 9.2
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "стакан",
+      "ua": "склянка",
+      "tr": "bardak",
+      "en": "glass"
+    },
+    "images": [
+      "images/fit/fit-smoothie-matcha-1.webp",
+      "images/fit/fit-smoothie-matcha-2.webp",
+      "images/fit/fit-smoothie-matcha-3.webp"
+    ],
+    "thumbnail": "images/fit/fit-smoothie-matcha-1.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Matcha Cloud — смузи FIT | Casa Mia",
+        "ua": "Matcha Cloud — смузі FIT | Casa Mia",
+        "tr": "Matcha Cloud FIT smoothie | Casa Mia",
+        "en": "Matcha Cloud FIT smoothie | Casa Mia"
+      },
+      "description": {
+        "ru": "Matcha Cloud, стакан 350 мл, готовим под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "Matcha Cloud, склянка 350 мл, готуємо під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Matcha Cloud, 350 ml bardak, siparişe özel. Antalya, Casa Mia.",
+        "en": "Matcha Cloud, 350 ml glass, made to order. Antalya, Casa Mia."
+      }
+    },
+    "nutritionGrams": 260
+  },
+  {
+    "id": "fit-smoothie-ruby",
+    "categoryId": "fit",
+    "order": 650,
+    "fitShelf": "smoothie",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Ruby Cacao",
+      "ua": "Ruby Cacao",
+      "tr": "Ruby Cacao",
+      "en": "Ruby Cacao"
+    },
+    "description": {
+      "ru": "Вишня, свёкла, какао без сахара, миндальное молоко и финик. Стакан 350 мл.",
+      "ua": "Вишня, буряк, какао без цукру, мигдалеве молоко і фінік. Склянка 350 мл.",
+      "tr": "Vişne, pancar, şekersiz kakao, badem sütü ve hurma. 350 ml.",
+      "en": "Cherry, beet, unsweetened cocoa, almond milk and date. 350 ml."
+    },
+    "ingredients": {
+      "ru": "Вишня без косточки, свёкла, какао без сахара, миндальное молоко, финик",
+      "ua": "Вишня без косточки, свёкла, какао без сахара, миндальное молоко, финик",
+      "tr": "Çekirdeksiz vişne, pancar, şekersiz kakao, badem sütü, hurma",
+      "en": "Pitted cherry, beet, unsweetened cocoa, almond milk, date"
+    },
+    "cook": {
+      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
+      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
+      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
+      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "price": 200,
+    "priceUnit": "pack",
+    "weight": 350,
+    "weightUnit": "ml",
+    "nutrition": {
+      "kcal": 51.9,
+      "protein": 1.2,
+      "fat": 1.1,
+      "carbs": 9.2
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "стакан",
+      "ua": "склянка",
+      "tr": "bardak",
+      "en": "glass"
+    },
+    "images": [
+      "images/fit/fit-smoothie-ruby-1.webp",
+      "images/fit/fit-smoothie-ruby-2.webp",
+      "images/fit/fit-smoothie-ruby-3.webp"
+    ],
+    "thumbnail": "images/fit/fit-smoothie-ruby-1.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Ruby Cacao — смузи FIT | Casa Mia",
+        "ua": "Ruby Cacao — смузі FIT | Casa Mia",
+        "tr": "Ruby Cacao FIT smoothie | Casa Mia",
+        "en": "Ruby Cacao FIT smoothie | Casa Mia"
+      },
+      "description": {
+        "ru": "Ruby Cacao, стакан 350 мл, готовим под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "Ruby Cacao, склянка 350 мл, готуємо під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Ruby Cacao, 350 ml bardak, siparişe özel. Antalya, Casa Mia.",
+        "en": "Ruby Cacao, 350 ml glass, made to order. Antalya, Casa Mia."
+      }
+    },
+    "nutritionGrams": 285
+  },
+  {
+    "id": "fit-smoothie-green",
+    "categoryId": "fit",
+    "order": 660,
+    "fitShelf": "smoothie",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Green Detox",
+      "ua": "Green Detox",
+      "tr": "Green Detox",
+      "en": "Green Detox"
+    },
+    "description": {
+      "ru": "Шпинат, огурец, зелёное яблоко, лайм, мята и имбирь. Стакан 350 мл, около 65 ккал.",
+      "ua": "Шпинат, огірок, зелене яблуко, лайм, м'ята й імбир. Склянка 350 мл, близько 65 ккал.",
+      "tr": "Ispanak, salatalık, yeşil elma, lime, nane ve zencefil. 350 ml, yaklaşık 65 kcal.",
+      "en": "Spinach, cucumber, green apple, lime, mint and ginger. 350 ml, about 65 kcal."
+    },
+    "ingredients": {
+      "ru": "Шпинат, свежий огурец, зелёное яблоко, сок лайма, свежая мята, имбирь, вода",
+      "ua": "Шпинат, свежий огурец, зелёное яблоко, сок лайма, свежая мята, имбирь, вода",
+      "tr": "Ispanak, salatalık, yeşil elma, lime suyu, taze nane, zencefil, su",
+      "en": "Spinach, cucumber, green apple, lime juice, fresh mint, ginger, water"
+    },
+    "cook": {
+      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
+      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
+      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
+      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "price": 200,
+    "priceUnit": "pack",
+    "weight": 350,
+    "weightUnit": "ml",
+    "nutrition": {
+      "kcal": 20.6,
+      "protein": 0.6,
+      "fat": 0.1,
+      "carbs": 4.3
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "стакан",
+      "ua": "склянка",
+      "tr": "bardak",
+      "en": "glass"
+    },
+    "images": [
+      "images/fit/fit-smoothie-green-1.webp",
+      "images/fit/fit-smoothie-green-2.webp",
+      "images/fit/fit-smoothie-green-3.webp"
+    ],
+    "thumbnail": "images/fit/fit-smoothie-green-1.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Green Detox — смузи FIT | Casa Mia",
+        "ua": "Green Detox — смузі FIT | Casa Mia",
+        "tr": "Green Detox FIT smoothie | Casa Mia",
+        "en": "Green Detox FIT smoothie | Casa Mia"
+      },
+      "description": {
+        "ru": "Green Detox, стакан 350 мл, готовим под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "Green Detox, склянка 350 мл, готуємо під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Green Detox, 350 ml bardak, siparişe özel. Antalya, Casa Mia.",
+        "en": "Green Detox, 350 ml glass, made to order. Antalya, Casa Mia."
+      }
+    },
+    "nutritionGrams": 315
+  },
+  {
+    "id": "fit-smoothie-tropical",
+    "categoryId": "fit",
+    "order": 670,
+    "fitShelf": "smoothie",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Tropical Cloud",
+      "ua": "Tropical Cloud",
+      "tr": "Tropical Cloud",
+      "en": "Tropical Cloud"
+    },
+    "description": {
+      "ru": "Ананас, манго, банан, кокосовое молоко и лайм. Стакан 350 мл, без добавленного сахара.",
+      "ua": "Ананас, манго, банан, кокосове молоко і лайм. Склянка 350 мл, без доданого цукру.",
+      "tr": "Ananas, mango, muz, hindistan cevizi sütü ve lime. 350 ml, ilave şekersiz.",
+      "en": "Pineapple, mango, banana, coconut milk and lime. 350 ml, no added sugar."
+    },
+    "ingredients": {
+      "ru": "Ананас, манго, банан, кокосовое молоко, сок лайма",
+      "ua": "Ананас, манго, банан, кокосовое молоко, сок лайма",
+      "tr": "Ananas, mango, muz, hindistan cevizi sütü, lime suyu",
+      "en": "Pineapple, mango, banana, coconut milk, lime juice"
+    },
+    "cook": {
+      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
+      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
+      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
+      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "price": 200,
+    "priceUnit": "pack",
+    "weight": 350,
+    "weightUnit": "ml",
+    "nutrition": {
+      "kcal": 62.7,
+      "protein": 0.6,
+      "fat": 2.2,
+      "carbs": 10.1
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "стакан",
+      "ua": "склянка",
+      "tr": "bardak",
+      "en": "glass"
+    },
+    "images": [
+      "images/fit/fit-smoothie-tropical-1.webp",
+      "images/fit/fit-smoothie-tropical-2.webp",
+      "images/fit/fit-smoothie-tropical-3.webp"
+    ],
+    "thumbnail": "images/fit/fit-smoothie-tropical-1.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Tropical Cloud — смузи FIT | Casa Mia",
+        "ua": "Tropical Cloud — смузі FIT | Casa Mia",
+        "tr": "Tropical Cloud FIT smoothie | Casa Mia",
+        "en": "Tropical Cloud FIT smoothie | Casa Mia"
+      },
+      "description": {
+        "ru": "Tropical Cloud, стакан 350 мл, готовим под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "Tropical Cloud, склянка 350 мл, готуємо під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Tropical Cloud, 350 ml bardak, siparişe özel. Antalya, Casa Mia.",
+        "en": "Tropical Cloud, 350 ml glass, made to order. Antalya, Casa Mia."
+      }
+    },
+    "nutritionGrams": 330
+  },
+  {
+    "id": "fit-smoothie-strawberry",
+    "categoryId": "fit",
+    "order": 680,
+    "fitShelf": "smoothie",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Strawberry Cream",
+      "ua": "Strawberry Cream",
+      "tr": "Strawberry Cream",
+      "en": "Strawberry Cream"
+    },
+    "description": {
+      "ru": "Клубника, банан, греческий йогурт, молоко и ваниль. Стакан 350 мл, без добавленного сахара.",
+      "ua": "Полуниця, банан, грецький йогурт, молоко і ваніль. Склянка 350 мл, без доданого цукру.",
+      "tr": "Çilek, muz, Yunan yoğurdu, süt ve vanilya. 350 ml, ilave şekersiz.",
+      "en": "Strawberry, banana, Greek yogurt, milk and vanilla. 350 ml, no added sugar."
+    },
+    "ingredients": {
+      "ru": "Клубника, банан, греческий йогурт, молоко, натуральная ваниль",
+      "ua": "Клубника, банан, греческий йогурт, молоко, натуральная ваниль",
+      "tr": "Çilek, muz, Yunan yoğurdu, süt, vanilya",
+      "en": "Strawberry, banana, Greek yogurt, milk, vanilla"
+    },
+    "cook": {
+      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
+      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
+      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
+      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "price": 200,
+    "priceUnit": "pack",
+    "weight": 350,
+    "weightUnit": "ml",
+    "nutrition": {
+      "kcal": 53.9,
+      "protein": 3.1,
+      "fat": 1.2,
+      "carbs": 7.7
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "стакан",
+      "ua": "склянка",
+      "tr": "bardak",
+      "en": "glass"
+    },
+    "images": [
+      "images/fit/fit-smoothie-strawberry-1.webp",
+      "images/fit/fit-smoothie-strawberry-2.webp",
+      "images/fit/fit-smoothie-strawberry-3.webp"
+    ],
+    "thumbnail": "images/fit/fit-smoothie-strawberry-1.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Strawberry Cream — смузи FIT | Casa Mia",
+        "ua": "Strawberry Cream — смузі FIT | Casa Mia",
+        "tr": "Strawberry Cream FIT smoothie | Casa Mia",
+        "en": "Strawberry Cream FIT smoothie | Casa Mia"
+      },
+      "description": {
+        "ru": "Strawberry Cream, стакан 350 мл, готовим под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "Strawberry Cream, склянка 350 мл, готуємо під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Strawberry Cream, 350 ml bardak, siparişe özel. Antalya, Casa Mia.",
+        "en": "Strawberry Cream, 350 ml glass, made to order. Antalya, Casa Mia."
+      }
+    },
+    "nutritionGrams": 360
   },
   {
     "id": "soup-kharcho",
@@ -3188,6 +5495,89 @@
     }
   },
   {
+    "id": "fit-candy",
+    "categoryId": "fit",
+    "order": 700,
+    "fitShelf": "candy",
+    "madeToOrder": false,
+    "name": {
+      "ru": "NutriBalls",
+      "ua": "NutriBalls",
+      "tr": "NutriBalls",
+      "en": "NutriBalls"
+    },
+    "description": {
+      "ru": "Одна конфета около 10 г: вяленые фрукты, белая шелковица, сырые орехи и семечки в кунжуте и кокосе. Без сахара.",
+      "ua": "Одна цукерка близько 10 г: в'ялені фрукти, біла шовковиця, сирі горіхи і насіння в кунжуті та кокосі. Без цукру.",
+      "tr": "Yaklaşık 10 g tek tatlı: kuru meyve, beyaz dut, çiğ kuruyemiş ve çekirdek; susam ve hindistan cevizi. Şekersiz.",
+      "en": "One candy, about 10 g: dried fruit, white mulberry, raw nuts and seeds, rolled in sesame and coconut. No sugar."
+    },
+    "ingredients": {
+      "ru": "Вяленая слива, финики, вяленая клюква, изюм, курага, сушёная белая шелковица, сырой кешью, сырой миндаль, грецкий орех, фундук, семена тыквы, семена подсолнечника, кунжут, кокосовая стружка",
+      "ua": "В'ялена слива, фініки, в'ялена журавлина, родзинки, курага, сушена біла шовковиця, сирий кеш'ю, сирий мигдаль, волоський горіх, фундук, насіння гарбуза, насіння соняшника, кунжут, кокосова стружка",
+      "tr": "Kuru erik, hurma, kuru kızılcık, kuru üzüm, kayısı, kuru beyaz dut, çiğ kaju, çiğ badem, ceviz, fındık, kabak çekirdeği, ayçekirdeği, susam, hindistan cevizi",
+      "en": "Dried plum, dates, dried cranberry, raisins, dried apricot, dried white mulberry, raw cashew, raw almond, walnut, hazelnut, pumpkin seeds, sunflower seeds, sesame, coconut"
+    },
+    "cook": {
+      "ru": "Можно держать готовыми. Сверху кунжут и кокосовая стружка. Без сахара и без запекания.",
+      "ua": "Можна тримати готовими. Зверху кунжут і кокосова стружка. Без цукру і без запікання.",
+      "tr": "Hazır tutulabilir. Üzeri susam ve hindistan cevizi. Şekersiz, fırınsız.",
+      "en": "Can be kept ready. Rolled in sesame and coconut. No sugar and no baking."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "price": 40,
+    "priceUnit": "pack",
+    "weight": 10,
+    "weightUnit": "g",
+    "nutrition": {
+      "kcal": 401,
+      "protein": 9.5,
+      "fat": 21.8,
+      "carbs": 45.6
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "штука",
+      "ua": "штука",
+      "tr": "adet",
+      "en": "piece"
+    },
+    "images": [
+      "images/fit/fit-candy-1.webp",
+      "images/fit/fit-candy-2.webp",
+      "images/fit/fit-candy-3.webp"
+    ],
+    "thumbnail": "",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "NutriBalls — ПП-конфета | Casa Mia",
+        "ua": "NutriBalls — ПП-цукерка | Casa Mia",
+        "tr": "NutriBalls fit tatlı | Casa Mia",
+        "en": "NutriBalls fit candy | Casa Mia"
+      },
+      "description": {
+        "ru": "ПП-конфета NutriBalls, около 10 г, без сахара. Орехи, сухофрукты, кунжут и кокос. Анталия, Casa Mia.",
+        "ua": "ПП-цукерка NutriBalls, близько 10 г, без цукру. Горіхи, сухофрукти, кунжут і кокос. Анталія, Casa Mia.",
+        "tr": "NutriBalls, yaklaşık 10 g, şekersiz. Kuruyemiş, kuru meyve, susam ve hindistan cevizi. Antalya, Casa Mia.",
+        "en": "NutriBalls candy, about 10 g, no sugar. Nuts, dried fruit, sesame and coconut. Antalya, Casa Mia."
+      }
+    }
+  },
+  {
     "id": "soup-chicken-meatballs",
     "categoryId": "soups",
     "order": 710,
@@ -3258,6 +5648,88 @@
         "ua": "",
         "tr": "",
         "en": ""
+      }
+    }
+  },
+  {
+    "id": "fit-candy-box",
+    "categoryId": "fit",
+    "order": 710,
+    "fitShelf": "candy",
+    "madeToOrder": false,
+    "name": {
+      "ru": "NutriBalls Box",
+      "ua": "NutriBalls Box",
+      "tr": "NutriBalls Box",
+      "en": "NutriBalls Box"
+    },
+    "description": {
+      "ru": "Набор из 5 конфет, около 50 г. В каждой — сухофрукты, белая шелковица, сырые орехи и семечки в кунжуте и кокосе. Без сахара.",
+      "ua": "Набір із 5 цукерок, близько 50 г. У кожній — сухофрукти, біла шовковиця, сирі горіхи і насіння в кунжуті та кокосі. Без цукру.",
+      "tr": "5 tatlılık set, yaklaşık 50 g. Her birinde kuru meyve, beyaz dut, çiğ kuruyemiş ve çekirdek; susam ve hindistan cevizi. Şekersiz.",
+      "en": "A set of 5 candies, about 50 g. Each one is dried fruit, white mulberry, raw nuts and seeds, rolled in sesame and coconut. No sugar."
+    },
+    "ingredients": {
+      "ru": "Вяленая слива, финики, вяленая клюква, изюм, курага, сушёная белая шелковица, сырой кешью, сырой миндаль, грецкий орех, фундук, семена тыквы, семена подсолнечника, кунжут, кокосовая стружка",
+      "ua": "В'ялена слива, фініки, в'ялена журавлина, родзинки, курага, сушена біла шовковиця, сирий кеш'ю, сирий мигдаль, волоський горіх, фундук, насіння гарбуза, насіння соняшника, кунжут, кокосова стружка",
+      "tr": "Kuru erik, hurma, kuru kızılcık, kuru üzüm, kayısı, kuru beyaz dut, çiğ kaju, çiğ badem, ceviz, fındık, kabak çekirdeği, ayçekirdeği, susam, hindistan cevizi",
+      "en": "Dried plum, dates, dried cranberry, raisins, dried apricot, dried white mulberry, raw cashew, raw almond, walnut, hazelnut, pumpkin seeds, sunflower seeds, sesame, coconut"
+    },
+    "cook": {
+      "ru": "Можно держать готовыми. Сверху кунжут и кокосовая стружка. Без сахара и без запекания.",
+      "ua": "Можна тримати готовими. Зверху кунжут і кокосова стружка. Без цукру і без запікання.",
+      "tr": "Hazır tutulabilir. Üzeri susam ve hindistan cevizi. Şekersiz, fırınsız.",
+      "en": "Can be kept ready. Rolled in sesame and coconut. No sugar and no baking."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "price": 180,
+    "priceUnit": "pack",
+    "weight": 50,
+    "weightUnit": "g",
+    "nutrition": {
+      "kcal": 401,
+      "protein": 9.5,
+      "fat": 21.8,
+      "carbs": 45.6
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "набор",
+      "ua": "набір",
+      "tr": "set",
+      "en": "set"
+    },
+    "images": [
+      "images/fit/fit-candy-box-6.webp",
+      "images/fit/fit-candy-box-7.webp"
+    ],
+    "thumbnail": "images/fit/fit-candy-box-6.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "NutriBalls Box — 5 конфет | Casa Mia",
+        "ua": "NutriBalls Box — 5 цукерок | Casa Mia",
+        "tr": "NutriBalls Box, 5 tatlı | Casa Mia",
+        "en": "NutriBalls Box, 5 candies | Casa Mia"
+      },
+      "description": {
+        "ru": "Набор NutriBalls из 5 ПП-конфет, около 50 г, без сахара. Доставка в Анталии, Casa Mia.",
+        "ua": "Набір NutriBalls із 5 ПП-цукерок, близько 50 г, без цукру. Доставка в Анталії, Casa Mia.",
+        "tr": "5 adet şekersiz NutriBalls seti, yaklaşık 50 g. Antalya, Casa Mia.",
+        "en": "A set of 5 sugar-free NutriBalls, about 50 g. Delivery in Antalya, Casa Mia."
       }
     }
   },
@@ -3706,72 +6178,57 @@
     }
   },
   {
-    "id": "fit-glow",
-    "categoryId": "fit",
-    "order": 410,
-    "fitShelf": "salad",
-    "madeToOrder": true,
+    "id": "salmon-norway",
+    "categoryId": "frozen",
+    "order": 790,
     "name": {
-      "ru": "Glow & Balance",
-      "ua": "Glow & Balance",
-      "tr": "Glow & Balance",
-      "en": "Glow & Balance"
+      "ru": "Сёмга норвежская слабосолёная",
+      "ua": "Сьомга норвезька слабосолена",
+      "tr": "Az tuzlu Norveç somonu",
+      "en": "Lightly salted Norwegian salmon"
     },
     "description": {
-      "ru": "Сбалансированный боул с киноа, запечённым перцем и цукини, черри и петрушкой. Порция 450 г, боул 1000 мл. В комплекте заправка Citronnette.",
-      "ua": "Збалансований боул з кіноа, запеченим перцем і цукіні, чері та петрушкою. Порція 450 г, боул 1000 мл. У комплекті заправка Citronnette.",
-      "tr": "Kinoa, fırın biber ve kabak, çeri domates ve maydanozlu dengeli kase. 450 g, 1000 ml kase. Citronnette sosu dahil.",
-      "en": "A balanced bowl of quinoa, roasted pepper and zucchini, cherry tomatoes and parsley. 450 g in a 1000 ml bowl. Citronnette included."
+      "ru": "Нежная слабосолёная норвежская сёмга. Готова к столу, без термообработки. Продаём на вес.",
+      "ua": "Ніжна слабосолена норвезька сьомга. Готова до столу, без термообробки. Продаємо на вагу.",
+      "tr": "Yumuşak, az tuzlu Norveç somonu. Pişirmeden sofraya hazır. Kilogramla satılır.",
+      "en": "Delicate lightly salted Norwegian salmon. Ready to serve, no cooking. Sold by weight."
     },
     "ingredients": {
-      "ru": "Киноа, запечённый болгарский перец, запечённый цукини, помидоры черри, петрушка",
-      "ua": "Кіноа, запечений болгарський перець, запечений цукіні, помідори чері, петрушка",
-      "tr": "Kinoa, fırın kırmızı biber, fırın kabak, çeri domates, maydanoz",
-      "en": "Quinoa, roasted bell pepper, roasted zucchini, cherry tomatoes, parsley"
+      "ru": "Сёмга норвежская, соль.",
+      "ua": "Сьомга норвезька, сіль.",
+      "tr": "Norveç somonu, tuz.",
+      "en": "Norwegian salmon, salt."
     },
     "cook": {
-      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
-      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
-      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
-      "en": "Before serving, add the included sauce and mix well."
+      "ru": "Готово к употреблению. Храните в холодильнике, разогревать не нужно.",
+      "ua": "Готово до споживання. Зберігайте в холодильнику, розігрівати не потрібно.",
+      "tr": "Tüketime hazır. Buzdolabında saklayın, ısıtmayın.",
+      "en": "Ready to eat. Keep refrigerated; no heating needed."
     },
     "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
+      "ru": "Подавайте охлаждённой, тонкими ломтиками. С лимоном, укропом, сливочным сыром или на тосте.",
+      "ua": "Подавайте охолодженою, тонкими скибочками. З лимоном, кропом, вершковим сиром або на тості.",
+      "tr": "Soğuk, ince dilimler halinde servis edin. Limon, dereotu, krem peynir veya tostla.",
+      "en": "Serve chilled, in thin slices. With lemon, dill, cream cheese or on toast."
     },
-    "includedDressing": {
-      "ru": "Citronnette",
-      "ua": "Citronnette",
-      "tr": "Citronnette",
-      "en": "Citronnette"
-    },
-    "price": 400,
-    "priceUnit": "pack",
-    "weight": 450,
+    "price": 1800,
+    "priceUnit": "kg",
+    "weight": 1000,
     "weightUnit": "g",
-    "nutrition": {
-      "kcal": 66.4,
-      "protein": 2.3,
-      "fat": 1,
-      "carbs": 12.1
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
+    "quantityType": "kg",
+    "step": 0.5,
     "unit": {
-      "ru": "порция",
-      "ua": "порція",
-      "tr": "porsiyon",
-      "en": "portion"
+      "ru": "кг",
+      "ua": "кг",
+      "tr": "kg",
+      "en": "kg"
     },
+    "min": 0.5,
     "images": [
-      "images/fit/fit-glow-1.webp",
-      "images/fit/fit-glow-2.webp",
-      "images/fit/fit-glow-3.webp"
+      "images/cards-test/card-salmon-norway-v3.webp",
+      "images/cards-test/card-salmon-norway-2-v3.webp"
     ],
-    "thumbnail": "",
+    "thumbnail": "images/cards-test/card-salmon-norway-v3.webp",
     "badges": {
       "hit": false,
       "new": true,
@@ -3781,805 +6238,16 @@
     "inStock": true,
     "seo": {
       "title": {
-        "ru": "Glow & Balance — FIT салат | Casa Mia",
-        "ua": "Glow & Balance — FIT салат | Casa Mia",
-        "tr": "Glow & Balance FIT salata | Casa Mia",
-        "en": "Glow & Balance FIT salad | Casa Mia"
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
       },
       "description": {
-        "ru": "FIT-боул Glow & Balance, 450 г, киноа и запечённые овощи. Под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "FIT-боул Glow & Balance, 450 г, кіноа і запечені овочі. Під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Glow & Balance FIT kase, 450 g, kinoa ve fırın sebze. Siparişe özel. Antalya, Casa Mia.",
-        "en": "Glow & Balance FIT bowl, 450 g, quinoa and roasted vegetables. Made to order. Antalya, Casa Mia."
-      }
-    }
-  },
-  {
-    "id": "fit-bordo",
-    "categoryId": "fit",
-    "order": 420,
-    "fitShelf": "salad",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Beetroot & Feta",
-      "ua": "Beetroot & Feta",
-      "tr": "Beetroot & Feta",
-      "en": "Beetroot & Feta"
-    },
-    "description": {
-      "ru": "Запечённая свёкла, фета, руккола, черри и кедровые орехи. Порция 450 г, боул 1000 мл. В комплекте заправка Balsamic Light.",
-      "ua": "Запечений буряк, фета, рукола, чері та кедрові горіхи. Порція 450 г, боул 1000 мл. У комплекті заправка Balsamic Light.",
-      "tr": "Fırın pancar, beyaz peynir, roka, çeri ve çam fıstığı. 450 g, 1000 ml kase. Balsamic Light sosu dahil.",
-      "en": "Roasted beet, feta, arugula, cherry tomatoes and pine nuts. 450 g in a 1000 ml bowl. Balsamic Light included."
-    },
-    "ingredients": {
-      "ru": "Запечённая свёкла, сыр фета, руккола, кедровые орехи, помидоры черри",
-      "ua": "Запечений буряк, сир фета, рукола, кедрові горіхи, помідори чері",
-      "tr": "Fırın pancar, beyaz peynir, roka, çam fıstığı, çeri domates",
-      "en": "Roasted beet, feta, arugula, pine nuts, cherry tomatoes"
-    },
-    "cook": {
-      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
-      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
-      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
-      "en": "Before serving, add the included sauce and mix well."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "includedDressing": {
-      "ru": "Balsamic Light",
-      "ua": "Balsamic Light",
-      "tr": "Balsamic Light",
-      "en": "Balsamic Light"
-    },
-    "price": 450,
-    "priceUnit": "pack",
-    "weight": 450,
-    "weightUnit": "g",
-    "nutrition": {
-      "kcal": 91.6,
-      "protein": 3.4,
-      "fat": 6.1,
-      "carbs": 6
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "порция",
-      "ua": "порція",
-      "tr": "porsiyon",
-      "en": "portion"
-    },
-    "images": [
-      "images/fit/fit-bordo-1.webp",
-      "images/fit/fit-bordo-2.webp",
-      "images/fit/fit-bordo-3.webp"
-    ],
-    "thumbnail": "",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Beetroot & Feta — FIT салат | Casa Mia",
-        "ua": "Beetroot & Feta — FIT салат | Casa Mia",
-        "tr": "Beetroot & Feta FIT salata | Casa Mia",
-        "en": "Beetroot & Feta FIT salad | Casa Mia"
-      },
-      "description": {
-        "ru": "FIT-боул со свёклой и фетой, 450 г, под заказ. Доставка в Анталии от Casa Mia.",
-        "ua": "FIT-боул з буряком і фетою, 450 г, під замовлення. Доставка в Анталії від Casa Mia.",
-        "tr": "Pancar ve beyaz peynirli FIT kase, 450 g, siparişe özel. Antalya, Casa Mia.",
-        "en": "Beet and feta FIT bowl, 450 g, made to order. Delivery in Antalya from Casa Mia."
-      }
-    }
-  },
-  {
-    "id": "fit-tuna",
-    "categoryId": "fit",
-    "order": 430,
-    "fitShelf": "salad",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Tuna Fit",
-      "ua": "Tuna Fit",
-      "tr": "Tuna Fit",
-      "en": "Tuna Fit"
-    },
-    "description": {
-      "ru": "Тунец в собственном соку, перепелиные яйца, огурец, черри, салат и красный лук. Порция 500 г, боул 1000 мл. В комплекте заправка Dijon & Lemon.",
-      "ua": "Тунець у власному соку, перепелині яйця, огірок, чері, салат і червона цибуля. Порція 500 г, боул 1000 мл. У комплекті заправка Dijon & Lemon.",
-      "tr": "Kendi suyunda ton balığı, bıldırcın yumurtası, salatalık, çeri, marul ve kırmızı soğan. 500 g, 1000 ml kase. Dijon & Lemon sosu dahil.",
-      "en": "Tuna in its own juice, quail eggs, cucumber, cherry tomatoes, lettuce and red onion. 500 g in a 1000 ml bowl. Dijon & Lemon included."
-    },
-    "ingredients": {
-      "ru": "Тунец в собственном соку, перепелиные яйца, свежий огурец, помидоры черри, листья салата, красный лук",
-      "ua": "Тунець у власному соку, перепелині яйця, свіжий огірок, помідори чері, листя салату, червона цибуля",
-      "tr": "Kendi suyunda ton balığı, bıldırcın yumurtası, salatalık, çeri domates, marul, kırmızı soğan",
-      "en": "Tuna in its own juice, quail eggs, cucumber, cherry tomatoes, lettuce, red onion"
-    },
-    "cook": {
-      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
-      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
-      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
-      "en": "Before serving, add the included sauce and mix well."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "includedDressing": {
-      "ru": "Dijon & Lemon",
-      "ua": "Dijon & Lemon",
-      "tr": "Dijon & Lemon",
-      "en": "Dijon & Lemon"
-    },
-    "price": 500,
-    "priceUnit": "pack",
-    "weight": 500,
-    "weightUnit": "g",
-    "nutrition": {
-      "kcal": 58.1,
-      "protein": 8.9,
-      "fat": 1.5,
-      "carbs": 2.3
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "порция",
-      "ua": "порція",
-      "tr": "porsiyon",
-      "en": "portion"
-    },
-    "images": [
-      "images/fit/fit-tuna-1.webp",
-      "images/fit/fit-tuna-2.webp",
-      "images/fit/fit-tuna-3.webp"
-    ],
-    "thumbnail": "",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Tuna Fit — FIT салат | Casa Mia",
-        "ua": "Tuna Fit — FIT салат | Casa Mia",
-        "tr": "Tuna Fit salata | Casa Mia",
-        "en": "Tuna Fit salad | Casa Mia"
-      },
-      "description": {
-        "ru": "FIT-боул с тунцом, 500 г, около 279 ккал без соуса. Только под заказ. Доставка в Анталии.",
-        "ua": "FIT-боул з тунцем, 500 г, близько 279 ккал без соусу. Тільки під замовлення. Доставка в Анталії.",
-        "tr": "Ton balıklı FIT kase, 500 g, sostan yaklaşık 279 kcal. Siparişe özel. Antalya.",
-        "en": "Tuna FIT bowl, 500 g, about 279 kcal without dressing. Made to order. Antalya."
-      }
-    }
-  },
-  {
-    "id": "fit-power",
-    "categoryId": "fit",
-    "order": 440,
-    "fitShelf": "salad",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Power & Fresh",
-      "ua": "Power & Fresh",
-      "tr": "Power & Fresh",
-      "en": "Power & Fresh"
-    },
-    "description": {
-      "ru": "Филе индейки на гриле, авокадо, огурец, черри и микс салата. Порция 550 г, боул 1000 мл. В комплекте заправка Citronnette.",
-      "ua": "Філе індички на грилі, авокадо, огірок, чері та мікс салату. Порція 550 г, боул 1000 мл. У комплекті заправка Citronnette.",
-      "tr": "Izgara hindi fileto, avokado, salatalık, çeri ve salata karışımı. 550 g, 1000 ml kase. Citronnette sosu dahil.",
-      "en": "Grilled turkey fillet, avocado, cucumber, cherry tomatoes and mixed leaves. 550 g in a 1000 ml bowl. Citronnette included."
-    },
-    "ingredients": {
-      "ru": "Филе индейки на гриле, авокадо, свежий огурец, помидоры черри, микс салатных листьев",
-      "ua": "Філе індички на грилі, авокадо, свіжий огірок, помідори чері, мікс салатного листя",
-      "tr": "Izgara hindi fileto, avokado, salatalık, çeri domates, salata karışımı",
-      "en": "Grilled turkey fillet, avocado, cucumber, cherry tomatoes, mixed leaves"
-    },
-    "cook": {
-      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
-      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
-      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
-      "en": "Before serving, add the included sauce and mix well."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "includedDressing": {
-      "ru": "Citronnette",
-      "ua": "Citronnette",
-      "tr": "Citronnette",
-      "en": "Citronnette"
-    },
-    "price": 550,
-    "priceUnit": "pack",
-    "weight": 550,
-    "weightUnit": "g",
-    "nutrition": {
-      "kcal": 74.9,
-      "protein": 8.1,
-      "fat": 3.7,
-      "carbs": 2.3
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "порция",
-      "ua": "порція",
-      "tr": "porsiyon",
-      "en": "portion"
-    },
-    "images": [
-      "images/fit/fit-power-1.webp",
-      "images/fit/fit-power-2.webp",
-      "images/fit/fit-power-3.webp"
-    ],
-    "thumbnail": "",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Power & Fresh — FIT салат | Casa Mia",
-        "ua": "Power & Fresh — FIT салат | Casa Mia",
-        "tr": "Power & Fresh FIT salata | Casa Mia",
-        "en": "Power & Fresh FIT salad | Casa Mia"
-      },
-      "description": {
-        "ru": "FIT-боул с индейкой и авокадо, 550 г, под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "FIT-боул з індичкою і авокадо, 550 г, під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Hindi ve avokadolu FIT kase, 550 g, siparişe özel. Antalya, Casa Mia.",
-        "en": "Turkey and avocado FIT bowl, 550 g, made to order. Antalya, Casa Mia."
-      }
-    }
-  },
-  {
-    "id": "fit-caesar",
-    "categoryId": "fit",
-    "order": 450,
-    "fitShelf": "salad",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Classic Caesar",
-      "ua": "Класичний Цезар",
-      "tr": "Klasik Sezar",
-      "en": "Classic Caesar"
-    },
-    "description": {
-      "ru": "Айсберг, куриная грудка, черри, пармезан и крутоны из французского багета. Порция 500 г, боул 1000 мл. В комплекте заправка Light Caesar.",
-      "ua": "Айсберг, куряча грудка, чері, пармезан і крутони з французького багета. Порція 500 г, боул 1000 мл. У комплекті заправка Light Caesar.",
-      "tr": "Göbek salata, tavuk göğsü, çeri, parmesan ve Fransız bageti krutonları. 500 g, 1000 ml kase. Light Caesar sosu dahil.",
-      "en": "Iceberg, chicken breast, cherry tomatoes, parmesan and French baguette croutons. 500 g in a 1000 ml bowl. Light Caesar included."
-    },
-    "ingredients": {
-      "ru": "Салат айсберг, куриная грудка, помидоры черри, пармезан, французский багет (крутоны)",
-      "ua": "Салат айсберг, куряча грудка, помідори чері, пармезан, французький багет (крутони)",
-      "tr": "Göbek salata, tavuk göğsü, çeri domates, parmesan, Fransız bageti (kruton)",
-      "en": "Iceberg lettuce, chicken breast, cherry tomatoes, parmesan, French baguette croutons"
-    },
-    "cook": {
-      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
-      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
-      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
-      "en": "Before serving, add the included sauce and mix well."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "includedDressing": {
-      "ru": "Light Caesar",
-      "ua": "Light Caesar",
-      "tr": "Light Caesar",
-      "en": "Light Caesar"
-    },
-    "price": 500,
-    "priceUnit": "pack",
-    "weight": 500,
-    "weightUnit": "g",
-    "nutrition": {
-      "kcal": 106.7,
-      "protein": 12.1,
-      "fat": 3.5,
-      "carbs": 6.7
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "порция",
-      "ua": "порція",
-      "tr": "porsiyon",
-      "en": "portion"
-    },
-    "images": [
-      "images/fit/fit-caesar-1.webp",
-      "images/fit/fit-caesar-2.webp",
-      "images/fit/fit-caesar-3.webp"
-    ],
-    "thumbnail": "",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Classic Caesar — FIT салат | Casa Mia",
-        "ua": "Classic Caesar — FIT салат | Casa Mia",
-        "tr": "Classic Caesar FIT salata | Casa Mia",
-        "en": "Classic Caesar FIT salad | Casa Mia"
-      },
-      "description": {
-        "ru": "Лёгкий цезарь с курицей, 500 г, только под заказ. Доставка в Анталии от Casa Mia.",
-        "ua": "Легкий цезар з куркою, 500 г, тільки під замовлення. Доставка в Анталії від Casa Mia.",
-        "tr": "Tavuklu hafif Sezar, 500 g, siparişe özel. Antalya, Casa Mia.",
-        "en": "Light chicken Caesar, 500 g, made to order. Delivery in Antalya from Casa Mia."
-      }
-    }
-  },
-  {
-    "id": "fit-shrimp",
-    "categoryId": "fit",
-    "order": 490,
-    "fitShelf": "salad",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Shrimp Caesar",
-      "ua": "Shrimp Caesar",
-      "tr": "Shrimp Caesar",
-      "en": "Shrimp Caesar"
-    },
-    "description": {
-      "ru": "Отварные креветки, айсберг, черри, пармезан и крутоны из французского багета. Порция 450 г, боул 1000 мл. В комплекте заправка Light Caesar.",
-      "ua": "Відварені креветки, айсберг, чері, пармезан і крутони з французького багета. Порція 450 г, боул 1000 мл. У комплекті заправка Light Caesar.",
-      "tr": "Haşlanmış karides, göbek salata, çeri, parmesan ve Fransız bageti krutonları. 450 g, 1000 ml kase. Light Caesar sosu dahil.",
-      "en": "Boiled shrimp, iceberg, cherry tomatoes, parmesan and French baguette croutons. 450 g in a 1000 ml bowl. Light Caesar included."
-    },
-    "ingredients": {
-      "ru": "Салат айсберг, отварные креветки, помидоры черри, пармезан, французский багет (крутоны)",
-      "ua": "Салат айсберг, відварені креветки, помідори чері, пармезан, французький багет (крутони)",
-      "tr": "Göbek salata, haşlanmış karides, çeri domates, parmesan, Fransız bageti (kruton)",
-      "en": "Iceberg lettuce, boiled shrimp, cherry tomatoes, parmesan, French baguette croutons"
-    },
-    "cook": {
-      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
-      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
-      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
-      "en": "Before serving, add the included sauce and mix well."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "price": 550,
-    "priceUnit": "pack",
-    "weight": 450,
-    "weightUnit": "g",
-    "nutrition": {
-      "kcal": 82.4,
-      "protein": 8.6,
-      "fat": 2.3,
-      "carbs": 6.8
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "порция",
-      "ua": "порція",
-      "tr": "porsiyon",
-      "en": "portion"
-    },
-    "images": [
-      "images/fit/fit-shrimp-1.webp",
-      "images/fit/fit-shrimp-2.webp",
-      "images/fit/fit-shrimp-3.webp"
-    ],
-    "thumbnail": "",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Shrimp Caesar — FIT салат | Casa Mia",
-        "ua": "Shrimp Caesar — FIT салат | Casa Mia",
-        "tr": "Shrimp Caesar FIT salata | Casa Mia",
-        "en": "Shrimp Caesar FIT salad | Casa Mia"
-      },
-      "description": {
-        "ru": "FIT-цезарь с креветками, 450 г, только под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "FIT-цезар з креветками, 450 г, тільки під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Karidesli FIT Sezar, 450 g, siparişe özel. Antalya, Casa Mia.",
-        "en": "Shrimp FIT Caesar, 450 g, made to order. Antalya, Casa Mia."
-      }
-    },
-    "includedDressing": {
-      "ru": "Light Caesar",
-      "ua": "Light Caesar",
-      "tr": "Light Caesar",
-      "en": "Light Caesar"
-    }
-  },
-  {
-    "id": "fit-pumpkin",
-    "categoryId": "fit",
-    "order": 470,
-    "fitShelf": "salad",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Pumpkin & Feta",
-      "ua": "Pumpkin & Feta",
-      "tr": "Pumpkin & Feta",
-      "en": "Pumpkin & Feta"
-    },
-    "description": {
-      "ru": "Запечённая тыква и фиолетовая морковь, фета, руккола, грецкий и кедровый орех. Порция 450 г, боул 1000 мл. В комплекте заправка Basil & Lemon.",
-      "ua": "Запечений гарбуз і фіолетова морква, фета, рукола, волоський і кедровий горіх. Порція 450 г, боул 1000 мл. У комплекті заправка Basil & Lemon.",
-      "tr": "Fırın balkabağı ve mor havuç, beyaz peynir, roka, ceviz ve çam fıstığı. 450 g, 1000 ml kase. Basil & Lemon sosu dahil.",
-      "en": "Roasted pumpkin and purple carrot, feta, arugula, walnut and pine nuts. 450 g in a 1000 ml bowl. Basil & Lemon included."
-    },
-    "ingredients": {
-      "ru": "Запечённая тыква, запечённая фиолетовая морковь, сыр фета, руккола, грецкий орех, кедровый орех",
-      "ua": "Запечений гарбуз, запечена фіолетова морква, сир фета, рукола, волоський горіх, кедровий горіх",
-      "tr": "Fırın balkabağı, fırın mor havuç, beyaz peynir, roka, ceviz, çam fıstığı",
-      "en": "Roasted pumpkin, roasted purple carrot, feta, arugula, walnut, pine nuts"
-    },
-    "cook": {
-      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
-      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
-      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
-      "en": "Before serving, add the included sauce and mix well."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "price": 500,
-    "priceUnit": "pack",
-    "weight": 450,
-    "weightUnit": "g",
-    "nutrition": {
-      "kcal": 91.8,
-      "protein": 3.6,
-      "fat": 5.5,
-      "carbs": 7
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "порция",
-      "ua": "порція",
-      "tr": "porsiyon",
-      "en": "portion"
-    },
-    "images": [
-      "images/fit/fit-pumpkin-1.webp",
-      "images/fit/fit-pumpkin-2.webp",
-      "images/fit/fit-pumpkin-3.webp"
-    ],
-    "thumbnail": "",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Pumpkin & Feta — FIT салат | Casa Mia",
-        "ua": "Pumpkin & Feta — FIT салат | Casa Mia",
-        "tr": "Pumpkin & Feta FIT salata | Casa Mia",
-        "en": "Pumpkin & Feta FIT salad | Casa Mia"
-      },
-      "description": {
-        "ru": "FIT-боул с запечённой тыквой и фетой, 450 г, под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "FIT-боул із запеченим гарбузом і фетою, 450 г, під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Fırın balkabağı ve beyaz peynirli FIT kase, 450 g, siparişe özel. Antalya, Casa Mia.",
-        "en": "Roasted pumpkin and feta FIT bowl, 450 g, made to order. Antalya, Casa Mia."
-      }
-    },
-    "includedDressing": {
-      "ru": "Basil & Lemon",
-      "ua": "Basil & Lemon",
-      "tr": "Basil & Lemon",
-      "en": "Basil & Lemon"
-    }
-  },
-  {
-    "id": "fit-broccoli",
-    "categoryId": "fit",
-    "order": 480,
-    "fitShelf": "salad",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Green Mediterranean",
-      "ua": "Green Mediterranean",
-      "tr": "Green Mediterranean",
-      "en": "Green Mediterranean"
-    },
-    "description": {
-      "ru": "Брокколи, авокадо, запечённые перец, морковь и цукини, фета и тыквенные семечки. Порция 600 г, боул 1000 мл. В комплекте заправка Basil & Lemon.",
-      "ua": "Броколі, авокадо, запечені перець, морква і цукіні, фета та гарбузове насіння. Порція 600 г, боул 1000 мл. У комплекті заправка Basil & Lemon.",
-      "tr": "Brokoli, avokado, fırın biber, havuç ve kabak, beyaz peynir ve kabak çekirdeği. 600 g, 1000 ml kase. Basil & Lemon sosu dahil.",
-      "en": "Broccoli, avocado, roasted pepper, carrot and zucchini, feta and pumpkin seeds. 600 g in a 1000 ml bowl. Basil & Lemon included."
-    },
-    "ingredients": {
-      "ru": "Брокколи, авокадо, запечённый сладкий перец, запечённая морковь, запечённый цукини, сыр фета, тыквенные семечки",
-      "ua": "Броколі, авокадо, запечений солодкий перець, запечена морква, запечений цукіні, сир фета, гарбузове насіння",
-      "tr": "Brokoli, avokado, fırın biber, fırın havuç, fırın kabak, beyaz peynir, kabak çekirdeği",
-      "en": "Broccoli, avocado, roasted bell pepper, roasted carrot, roasted zucchini, feta, pumpkin seeds"
-    },
-    "cook": {
-      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
-      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
-      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
-      "en": "Before serving, add the included sauce and mix well."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "price": 550,
-    "priceUnit": "pack",
-    "weight": 600,
-    "weightUnit": "g",
-    "nutrition": {
-      "kcal": 66.6,
-      "protein": 3.1,
-      "fat": 3.7,
-      "carbs": 5.3
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "порция",
-      "ua": "порція",
-      "tr": "porsiyon",
-      "en": "portion"
-    },
-    "images": [
-      "images/fit/fit-broccoli-1.webp",
-      "images/fit/fit-broccoli-2.webp",
-      "images/fit/fit-broccoli-3.webp"
-    ],
-    "thumbnail": "",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Green Mediterranean — FIT | Casa Mia",
-        "ua": "Green Mediterranean — FIT | Casa Mia",
-        "tr": "Green Mediterranean FIT | Casa Mia",
-        "en": "Green Mediterranean FIT | Casa Mia"
-      },
-      "description": {
-        "ru": "FIT-боул с брокколи и авокадо, 600 г, под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "FIT-боул з броколі і авокадо, 600 г, під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Brokoli ve avokadolu FIT kase, 600 g, siparişe özel. Antalya, Casa Mia.",
-        "en": "Broccoli and avocado FIT bowl, 600 g, made to order. Antalya, Casa Mia."
-      }
-    },
-    "includedDressing": {
-      "ru": "Basil & Lemon",
-      "ua": "Basil & Lemon",
-      "tr": "Basil & Lemon",
-      "en": "Basil & Lemon"
-    }
-  },
-  {
-    "id": "fit-smoothie",
-    "categoryId": "fit",
-    "order": 490,
-    "fitShelf": "smoothie",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Стакан смузи",
-      "ua": "Склянка смузі",
-      "tr": "Smoothie bardağı",
-      "en": "Smoothie glass"
-    },
-    "description": {
-      "ru": "Под заказ, стакан 350 г. Пример вкуса: манго, шпинат, банан и лимон.",
-      "ua": "Під замовлення, склянка 350 г. Приклад смаку: манго, шпинат, банан і лимон.",
-      "tr": "Siparişe özel, 350 g bardak. Örnek tat: mango, ıspanak, muz ve limon.",
-      "en": "Made to order, 350 g glass. Sample flavor: mango, spinach, banana and lemon."
-    },
-    "ingredients": {
-      "ru": "Манго, шпинат, банан, лимон",
-      "ua": "Манго, шпинат, банан, лимон",
-      "tr": "Mango, ıspanak, muz, limon",
-      "en": "Mango, spinach, banana, lemon"
-    },
-    "cook": {
-      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
-      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
-      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
-      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "price": 250,
-    "priceUnit": "pack",
-    "weight": 350,
-    "weightUnit": "g",
-    "nutrition": {
-      "kcal": 60,
-      "protein": 1,
-      "fat": 1,
-      "carbs": 12
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "стакан",
-      "ua": "склянка",
-      "tr": "bardak",
-      "en": "glass"
-    },
-    "images": [
-      "images/fit/fit-glass-1.webp",
-      "images/fit/fit-glass-2.webp",
-      "images/fit/fit-glass-3.webp"
-    ],
-    "thumbnail": "",
-    "badges": {
-      "hit": false,
-      "new": false,
-      "sale": false
-    },
-    "available": false,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Смузи под заказ — FIT | Casa Mia",
-        "ua": "Смузі під замовлення — FIT | Casa Mia",
-        "tr": "Siparişe özel smoothie | Casa Mia",
-        "en": "Made-to-order smoothie | Casa Mia"
-      },
-      "description": {
-        "ru": "Смузи Casa Mia, стакан 350 г, готовим только под заказ из свежих продуктов. Доставка в Анталии.",
-        "ua": "Смузі Casa Mia, склянка 350 г, готуємо тільки під замовлення зі свіжих продуктів. Доставка в Анталії.",
-        "tr": "Casa Mia smoothie, 350 g bardak, sadece taze ürünlerden siparişe özel. Antalya teslimatı.",
-        "en": "Casa Mia smoothie, 350 g glass, made to order from fresh ingredients. Delivery in Antalya."
-      }
-    }
-  },
-  {
-    "id": "fit-candy",
-    "categoryId": "fit",
-    "order": 700,
-    "fitShelf": "candy",
-    "madeToOrder": false,
-    "name": {
-      "ru": "NutriBalls",
-      "ua": "NutriBalls",
-      "tr": "NutriBalls",
-      "en": "NutriBalls"
-    },
-    "description": {
-      "ru": "Одна конфета около 10 г: вяленые фрукты, белая шелковица, сырые орехи и семечки в кунжуте и кокосе. Без сахара.",
-      "ua": "Одна цукерка близько 10 г: в'ялені фрукти, біла шовковиця, сирі горіхи і насіння в кунжуті та кокосі. Без цукру.",
-      "tr": "Yaklaşık 10 g tek tatlı: kuru meyve, beyaz dut, çiğ kuruyemiş ve çekirdek; susam ve hindistan cevizi. Şekersiz.",
-      "en": "One candy, about 10 g: dried fruit, white mulberry, raw nuts and seeds, rolled in sesame and coconut. No sugar."
-    },
-    "ingredients": {
-      "ru": "Вяленая слива, финики, вяленая клюква, изюм, курага, сушёная белая шелковица, сырой кешью, сырой миндаль, грецкий орех, фундук, семена тыквы, семена подсолнечника, кунжут, кокосовая стружка",
-      "ua": "В'ялена слива, фініки, в'ялена журавлина, родзинки, курага, сушена біла шовковиця, сирий кеш'ю, сирий мигдаль, волоський горіх, фундук, насіння гарбуза, насіння соняшника, кунжут, кокосова стружка",
-      "tr": "Kuru erik, hurma, kuru kızılcık, kuru üzüm, kayısı, kuru beyaz dut, çiğ kaju, çiğ badem, ceviz, fındık, kabak çekirdeği, ayçekirdeği, susam, hindistan cevizi",
-      "en": "Dried plum, dates, dried cranberry, raisins, dried apricot, dried white mulberry, raw cashew, raw almond, walnut, hazelnut, pumpkin seeds, sunflower seeds, sesame, coconut"
-    },
-    "cook": {
-      "ru": "Можно держать готовыми. Сверху кунжут и кокосовая стружка. Без сахара и без запекания.",
-      "ua": "Можна тримати готовими. Зверху кунжут і кокосова стружка. Без цукру і без запікання.",
-      "tr": "Hazır tutulabilir. Üzeri susam ve hindistan cevizi. Şekersiz, fırınsız.",
-      "en": "Can be kept ready. Rolled in sesame and coconut. No sugar and no baking."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "price": 40,
-    "priceUnit": "pack",
-    "weight": 10,
-    "weightUnit": "g",
-    "nutrition": {
-      "kcal": 401,
-      "protein": 9.5,
-      "fat": 21.8,
-      "carbs": 45.6
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "штука",
-      "ua": "штука",
-      "tr": "adet",
-      "en": "piece"
-    },
-    "images": [
-      "images/fit/fit-candy-1.webp",
-      "images/fit/fit-candy-2.webp",
-      "images/fit/fit-candy-3.webp"
-    ],
-    "thumbnail": "",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "NutriBalls — ПП-конфета | Casa Mia",
-        "ua": "NutriBalls — ПП-цукерка | Casa Mia",
-        "tr": "NutriBalls fit tatlı | Casa Mia",
-        "en": "NutriBalls fit candy | Casa Mia"
-      },
-      "description": {
-        "ru": "ПП-конфета NutriBalls, около 10 г, без сахара. Орехи, сухофрукты, кунжут и кокос. Анталия, Casa Mia.",
-        "ua": "ПП-цукерка NutriBalls, близько 10 г, без цукру. Горіхи, сухофрукти, кунжут і кокос. Анталія, Casa Mia.",
-        "tr": "NutriBalls, yaklaşık 10 g, şekersiz. Kuruyemiş, kuru meyve, susam ve hindistan cevizi. Antalya, Casa Mia.",
-        "en": "NutriBalls candy, about 10 g, no sugar. Nuts, dried fruit, sesame and coconut. Antalya, Casa Mia."
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
       }
     }
   },
@@ -5232,540 +6900,6 @@
     }
   },
   {
-    "id": "fit-citrus-shrimp",
-    "categoryId": "fit",
-    "order": 460,
-    "fitShelf": "salad",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Citrus Shrimp",
-      "ua": "Citrus Shrimp",
-      "tr": "Citrus Shrimp",
-      "en": "Citrus Shrimp"
-    },
-    "description": {
-      "ru": "Креветки, дольки апельсина, микс зелени и черри. Порция 450 г, боул 1000 мл. В комплекте заправка Citrus Honey.",
-      "ua": "Креветки, часточки апельсина, мікс зелені та чері. Порція 450 г, боул 1000 мл. У комплекті заправка Citrus Honey.",
-      "tr": "Karides, portakal dilimleri, yeşillik karışımı ve çeri. 450 g, 1000 ml kase. Citrus Honey sosu dahil.",
-      "en": "Shrimp, orange segments, mixed leaves and cherry tomatoes. 450 g in a 1000 ml bowl. Citrus Honey included."
-    },
-    "ingredients": {
-      "ru": "Креветки, апельсин, микс салатных листьев, помидоры черри",
-      "ua": "Креветки, апельсин, мікс салатного листя, помідори чері",
-      "tr": "Karides, portakal, salata karışımı, çeri domates",
-      "en": "Shrimp, orange, mixed leaves, cherry tomatoes"
-    },
-    "cook": {
-      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
-      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
-      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
-      "en": "Before serving, add the included sauce and mix well."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "includedDressing": {
-      "ru": "Citrus Honey",
-      "ua": "Citrus Honey",
-      "tr": "Citrus Honey",
-      "en": "Citrus Honey"
-    },
-    "price": 550,
-    "priceUnit": "pack",
-    "weight": 450,
-    "weightUnit": "g",
-    "nutrition": {
-      "kcal": 47.3,
-      "protein": 6.4,
-      "fat": 0.6,
-      "carbs": 4.1
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "порция",
-      "ua": "порція",
-      "tr": "porsiyon",
-      "en": "portion"
-    },
-    "images": [
-      "images/fit/fit-citrus-shrimp-1.webp",
-      "images/fit/fit-citrus-shrimp-2.webp",
-      "images/fit/fit-citrus-shrimp-3.webp"
-    ],
-    "thumbnail": "images/fit/fit-citrus-shrimp-1.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Citrus Shrimp — FIT салат | Casa Mia",
-        "ua": "Citrus Shrimp — FIT салат | Casa Mia",
-        "tr": "Citrus Shrimp FIT salata | Casa Mia",
-        "en": "Citrus Shrimp FIT salad | Casa Mia"
-      },
-      "description": {
-        "ru": "FIT-салат с креветкой и апельсином, 450 г, под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "FIT-салат з креветкою і апельсином, 450 г, під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Karides ve portakallı FIT salata, 450 g, siparişe özel. Antalya, Casa Mia.",
-        "en": "Shrimp and orange FIT salad, 450 g, made to order. Antalya, Casa Mia."
-      }
-    }
-  },
-  {
-    "id": "fit-vinaigrette",
-    "categoryId": "fit",
-    "order": 500,
-    "fitShelf": "salad",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Roasted Vinaigrette",
-      "ua": "Roasted Vinaigrette",
-      "tr": "Roasted Vinaigrette",
-      "en": "Roasted Vinaigrette"
-    },
-    "description": {
-      "ru": "Запечённые картофель, свёкла и морковь, квашеная капуста, солёные огурцы и лук. Уже заправлен оливковым маслом. Порция 500 г.",
-      "ua": "Запечені картопля, буряк і морква, квашена капуста, солоні огірки та цибуля. Уже заправлений оливковою олією. Порція 500 г.",
-      "tr": "Fırın patates, pancar ve havuç, lahana turşusu, salatalık turşusu ve soğan. Zeytinyağı ile hazır. 500 g.",
-      "en": "Roasted potato, beet and carrot, sauerkraut, pickles and onion. Already dressed with olive oil. 500 g."
-    },
-    "ingredients": {
-      "ru": "Запечённый картофель, запечённая свёкла, запечённая морковь, квашеная капуста, солёные огурцы, свежий лук, оливковое масло, соль, перец",
-      "ua": "Запечена картопля, запечений буряк, запечена морква, квашена капуста, солоні огірки, свіжа цибуля, оливкова олія, сіль, перець",
-      "tr": "Fırın patates, fırın pancar, fırın havuç, lahana turşusu, salatalık turşusu, taze soğan, zeytinyağı, tuz, karabiber",
-      "en": "Roasted potato, roasted beet, roasted carrot, sauerkraut, pickles, fresh onion, olive oil, salt, pepper"
-    },
-    "cook": {
-      "ru": "Перед подачей хорошо перемешать.",
-      "ua": "Перед подачею добре перемішати.",
-      "tr": "Servis etmeden önce iyice karıştırın.",
-      "en": "Mix well before serving."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "includedDressing": {
-      "ru": "Уже заправлен оливковым маслом",
-      "ua": "Уже заправлений оливковою олією",
-      "tr": "Zeytinyağı ile hazır",
-      "en": "Already dressed with olive oil"
-    },
-    "price": 300,
-    "priceUnit": "pack",
-    "weight": 500,
-    "weightUnit": "g",
-    "nutrition": {
-      "kcal": 76.5,
-      "protein": 1.5,
-      "fat": 3.3,
-      "carbs": 10.2
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "порция",
-      "ua": "порція",
-      "tr": "porsiyon",
-      "en": "portion"
-    },
-    "images": [
-      "images/fit/fit-vinaigrette-1.webp",
-      "images/fit/fit-vinaigrette-2.webp",
-      "images/fit/fit-vinaigrette-3.webp"
-    ],
-    "thumbnail": "images/fit/fit-vinaigrette-1.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Roasted Vinaigrette — FIT | Casa Mia",
-        "ua": "Roasted Vinaigrette — FIT | Casa Mia",
-        "tr": "Roasted Vinaigrette FIT | Casa Mia",
-        "en": "Roasted Vinaigrette FIT | Casa Mia"
-      },
-      "description": {
-        "ru": "Запечённый винегрет, 500 г, уже с оливковым маслом. Под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "Запечений вінегрет, 500 г, уже з оливковою олією. Під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Fırın sebzeli vinegret, 500 g, zeytinyağlı. Siparişe özel. Antalya, Casa Mia.",
-        "en": "Roasted vinaigrette, 500 g, already dressed with olive oil. Made to order. Antalya, Casa Mia."
-      }
-    }
-  },
-  {
-    "id": "fit-avocado-chicken",
-    "categoryId": "fit",
-    "order": 510,
-    "fitShelf": "salad",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Avocado Chicken Bowl",
-      "ua": "Avocado Chicken Bowl",
-      "tr": "Avocado Chicken Bowl",
-      "en": "Avocado Chicken Bowl"
-    },
-    "description": {
-      "ru": "Куриная грудка, авокадо, нут, огурец, черри и микс салата. Порция 500 г, боул 1000 мл. В комплекте заправка Dijon & Lemon.",
-      "ua": "Куряча грудка, авокадо, нут, огірок, чері та мікс салату. Порція 500 г, боул 1000 мл. У комплекті заправка Dijon & Lemon.",
-      "tr": "Tavuk göğsü, avokado, nohut, salatalık, çeri ve salata karışımı. 500 g, 1000 ml kase. Dijon & Lemon sosu dahil.",
-      "en": "Chicken breast, avocado, chickpeas, cucumber, cherry tomatoes and mixed leaves. 500 g in a 1000 ml bowl. Dijon & Lemon included."
-    },
-    "ingredients": {
-      "ru": "Куриная грудка, авокадо, нут, свежий огурец, помидоры черри, микс салатных листьев",
-      "ua": "Куряча грудка, авокадо, нут, свіжий огірок, помідори чері, мікс салатного листя",
-      "tr": "Tavuk göğsü, avokado, nohut, salatalık, çeri domates, salata karışımı",
-      "en": "Chicken breast, avocado, chickpeas, cucumber, cherry tomatoes, mixed leaves"
-    },
-    "cook": {
-      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
-      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
-      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
-      "en": "Before serving, add the included sauce and mix well."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "includedDressing": {
-      "ru": "Dijon & Lemon",
-      "ua": "Dijon & Lemon",
-      "tr": "Dijon & Lemon",
-      "en": "Dijon & Lemon"
-    },
-    "price": 500,
-    "priceUnit": "pack",
-    "weight": 500,
-    "weightUnit": "g",
-    "nutrition": {
-      "kcal": 95.3,
-      "protein": 8.8,
-      "fat": 3.8,
-      "carbs": 6.5
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "порция",
-      "ua": "порція",
-      "tr": "porsiyon",
-      "en": "portion"
-    },
-    "images": [
-      "images/fit/fit-avocado-chicken-1.webp",
-      "images/fit/fit-avocado-chicken-2.webp",
-      "images/fit/fit-avocado-chicken-3.webp"
-    ],
-    "thumbnail": "images/fit/fit-avocado-chicken-1.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Avocado Chicken Bowl — FIT | Casa Mia",
-        "ua": "Avocado Chicken Bowl — FIT | Casa Mia",
-        "tr": "Avocado Chicken Bowl FIT | Casa Mia",
-        "en": "Avocado Chicken Bowl FIT | Casa Mia"
-      },
-      "description": {
-        "ru": "FIT-боул с курицей, авокадо и нутом, 500 г, под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "FIT-боул з куркою, авокадо і нутом, 500 г, під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Tavuk, avokado ve nohutlu FIT kase, 500 g, siparişe özel. Antalya, Casa Mia.",
-        "en": "Chicken, avocado and chickpea FIT bowl, 500 g, made to order. Antalya, Casa Mia."
-      }
-    }
-  },
-  {
-    "id": "fit-greek",
-    "categoryId": "fit",
-    "order": 520,
-    "fitShelf": "salad",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Greek Fresh",
-      "ua": "Greek Fresh",
-      "tr": "Greek Fresh",
-      "en": "Greek Fresh"
-    },
-    "description": {
-      "ru": "Огурец, томаты, болгарский перец, красный лук, фета, оливки каламата и каперсы на миксе зелени. Порция 450 г, боул 1000 мл. В комплекте заправка Citronnette.",
-      "ua": "Огірок, томати, болгарський перець, червона цибуля, фета, оливки каламата і каперси на міксі зелені. Порція 450 г, боул 1000 мл. У комплекті заправка Citronnette.",
-      "tr": "Salatalık, domates, biber, kırmızı soğan, beyaz peynir, kalamata zeytin ve kapari, yeşillik üzerinde. 450 g, 1000 ml kase. Citronnette dahil.",
-      "en": "Cucumber, tomatoes, bell pepper, red onion, feta, kalamata olives and capers on mixed greens. 450 g in a 1000 ml bowl. Citronnette included."
-    },
-    "ingredients": {
-      "ru": "Огурец, помидоры, болгарский перец, сыр фета, красный лук, оливки каламата, каперсы, микс зелени",
-      "ua": "Огірок, помідори, болгарський перець, сир фета, червона цибуля, оливки каламата, каперси, мікс зелені",
-      "tr": "Salatalık, domates, biber, beyaz peynir, kırmızı soğan, kalamata zeytin, kapari, yeşillik",
-      "en": "Cucumber, tomatoes, bell pepper, feta, red onion, kalamata olives, capers, mixed greens"
-    },
-    "cook": {
-      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
-      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
-      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
-      "en": "Before serving, add the included sauce and mix well."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "includedDressing": {
-      "ru": "Citronnette",
-      "ua": "Citronnette",
-      "tr": "Citronnette",
-      "en": "Citronnette"
-    },
-    "price": 450,
-    "priceUnit": "pack",
-    "weight": 450,
-    "weightUnit": "g",
-    "nutrition": {
-      "kcal": 61.5,
-      "protein": 2.3,
-      "fat": 4.3,
-      "carbs": 3.5
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "порция",
-      "ua": "порція",
-      "tr": "porsiyon",
-      "en": "portion"
-    },
-    "images": [
-      "images/fit/fit-greek-1.webp",
-      "images/fit/fit-greek-2.webp",
-      "images/fit/fit-greek-3.webp"
-    ],
-    "thumbnail": "images/fit/fit-greek-1.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Greek Fresh — FIT салат | Casa Mia",
-        "ua": "Greek Fresh — FIT салат | Casa Mia",
-        "tr": "Greek Fresh FIT salata | Casa Mia",
-        "en": "Greek Fresh FIT salad | Casa Mia"
-      },
-      "description": {
-        "ru": "Греческий FIT-боул с фетой и оливками, 450 г, под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "Грецький FIT-боул з фетою і оливками, 450 г, під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Beyaz peynirli ve zeytinli Yunan FIT kasesi, 450 g, siparişe özel. Antalya, Casa Mia.",
-        "en": "Greek FIT bowl with feta and olives, 450 g, made to order. Antalya, Casa Mia."
-      }
-    }
-  },
-  {
-    "id": "fit-plant",
-    "categoryId": "fit",
-    "order": 530,
-    "fitShelf": "salad",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Plant Power",
-      "ua": "Plant Power",
-      "tr": "Plant Power",
-      "en": "Plant Power"
-    },
-    "description": {
-      "ru": "Нут, киноа, авокадо, огурец, черри, петрушка и микс зелени. Порция 450 г, боул 1000 мл. В комплекте заправка Basil & Lemon.",
-      "ua": "Нут, кіноа, авокадо, огірок, чері, петрушка та мікс зелені. Порція 450 г, боул 1000 мл. У комплекті заправка Basil & Lemon.",
-      "tr": "Nohut, kinoa, avokado, salatalık, çeri, maydanoz ve yeşillik. 450 g, 1000 ml kase. Basil & Lemon sosu dahil.",
-      "en": "Chickpeas, quinoa, avocado, cucumber, cherry tomatoes, parsley and mixed greens. 450 g in a 1000 ml bowl. Basil & Lemon included."
-    },
-    "ingredients": {
-      "ru": "Нут, киноа, авокадо, свежий огурец, помидоры черри, петрушка, микс зелени",
-      "ua": "Нут, кіноа, авокадо, свіжий огірок, помідори чері, петрушка, мікс зелені",
-      "tr": "Nohut, kinoa, avokado, salatalık, çeri domates, maydanoz, yeşillik",
-      "en": "Chickpeas, quinoa, avocado, cucumber, cherry tomatoes, parsley, mixed greens"
-    },
-    "cook": {
-      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
-      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
-      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
-      "en": "Before serving, add the included sauce and mix well."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "includedDressing": {
-      "ru": "Basil & Lemon",
-      "ua": "Basil & Lemon",
-      "tr": "Basil & Lemon",
-      "en": "Basil & Lemon"
-    },
-    "price": 450,
-    "priceUnit": "pack",
-    "weight": 450,
-    "weightUnit": "g",
-    "nutrition": {
-      "kcal": 86.9,
-      "protein": 3.2,
-      "fat": 3.3,
-      "carbs": 11.1
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "порция",
-      "ua": "порція",
-      "tr": "porsiyon",
-      "en": "portion"
-    },
-    "images": [
-      "images/fit/fit-plant-1.webp",
-      "images/fit/fit-plant-2.webp",
-      "images/fit/fit-plant-3.webp"
-    ],
-    "thumbnail": "images/fit/fit-plant-1.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Plant Power — FIT салат | Casa Mia",
-        "ua": "Plant Power — FIT салат | Casa Mia",
-        "tr": "Plant Power FIT salata | Casa Mia",
-        "en": "Plant Power FIT salad | Casa Mia"
-      },
-      "description": {
-        "ru": "Растительный FIT-боул с нутом и киноа, 450 г, под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "Рослинний FIT-боул з нутом і кіноа, 450 г, під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Nohut ve kinoalı bitkisel FIT kase, 450 g, siparişe özel. Antalya, Casa Mia.",
-        "en": "Plant FIT bowl with chickpeas and quinoa, 450 g, made to order. Antalya, Casa Mia."
-      }
-    }
-  },
-  {
-    "id": "fit-salmon",
-    "categoryId": "fit",
-    "order": 540,
-    "fitShelf": "salad",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Salmon & Greens",
-      "ua": "Salmon & Greens",
-      "tr": "Salmon & Greens",
-      "en": "Salmon & Greens"
-    },
-    "description": {
-      "ru": "Филе лосося, авокадо, огурец, черри, микс зелени и кунжут. Порция 500 г, боул 1000 мл. В комплекте заправка Sesame Umami.",
-      "ua": "Філе лосося, авокадо, огірок, чері, мікс зелені та кунжут. Порція 500 г, боул 1000 мл. У комплекті заправка Sesame Umami.",
-      "tr": "Somon fileto, avokado, salatalık, çeri, yeşillik ve susam. 500 g, 1000 ml kase. Sesame Umami sosu dahil.",
-      "en": "Salmon fillet, avocado, cucumber, cherry tomatoes, mixed greens and sesame. 500 g in a 1000 ml bowl. Sesame Umami included."
-    },
-    "ingredients": {
-      "ru": "Лосось на гриле, авокадо, свежий огурец, помидоры черри, микс зелени, семена кунжута",
-      "ua": "Лосось на грилі, авокадо, свіжий огірок, помідори чері, мікс зелені, насіння кунжуту",
-      "tr": "Izgara somon, avokado, salatalık, çeri domates, yeşillik, susam",
-      "en": "Grilled salmon, avocado, cucumber, cherry tomatoes, mixed greens, sesame seeds"
-    },
-    "cook": {
-      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
-      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
-      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
-      "en": "Before serving, add the included sauce and mix well."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "includedDressing": {
-      "ru": "Sesame Umami",
-      "ua": "Sesame Umami",
-      "tr": "Sesame Umami",
-      "en": "Sesame Umami"
-    },
-    "price": 550,
-    "priceUnit": "pack",
-    "weight": 500,
-    "weightUnit": "g",
-    "nutrition": {
-      "kcal": 97.4,
-      "protein": 7.3,
-      "fat": 6.5,
-      "carbs": 2.4
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "порция",
-      "ua": "порція",
-      "tr": "porsiyon",
-      "en": "portion"
-    },
-    "images": [
-      "images/fit/fit-salmon-1.webp",
-      "images/fit/fit-salmon-2.webp",
-      "images/fit/fit-salmon-3.webp"
-    ],
-    "thumbnail": "images/fit/fit-salmon-1.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Salmon & Greens — FIT салат | Casa Mia",
-        "ua": "Salmon & Greens — FIT салат | Casa Mia",
-        "tr": "Salmon & Greens FIT salata | Casa Mia",
-        "en": "Salmon & Greens FIT salad | Casa Mia"
-      },
-      "description": {
-        "ru": "FIT-боул с лососем и авокадо, 500 г, под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "FIT-боул з лососем і авокадо, 500 г, під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Somon ve avokadolu FIT kase, 500 g, siparişe özel. Antalya, Casa Mia.",
-        "en": "Salmon and avocado FIT bowl, 500 g, made to order. Antalya, Casa Mia."
-      }
-    }
-  },
-  {
     "id": "fit-sauce-herb",
     "categoryId": "fit",
     "order": 880,
@@ -6011,1140 +7145,6 @@
         "ua": "Tahini Lemon, баночка 80 г, кунжут і лимон. Доставка в Анталії, Casa Mia.",
         "tr": "Tahini Lemon, 80 g, susam ve limon. Antalya, Casa Mia.",
         "en": "Tahini Lemon, 80 g jar, sesame and lemon. Antalya, Casa Mia."
-      }
-    }
-  },
-  {
-    "id": "fit-smoothie-pink",
-    "categoryId": "fit",
-    "order": 600,
-    "fitShelf": "smoothie",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Pink Glow",
-      "ua": "Pink Glow",
-      "tr": "Pink Glow",
-      "en": "Pink Glow"
-    },
-    "description": {
-      "ru": "Нежно-розовый смузи: клубника или малина, банан, греческий йогурт, растительное молоко и чиа. Стакан 350 мл, без добавленного сахара.",
-      "ua": "Ніжно-рожеве смузі: полуниця або малина, банан, грецький йогурт, рослинне молоко і чіа. Склянка 350 мл, без доданого цукру.",
-      "tr": "Açık pembe smoothie: çilek veya ahududu, muz, Yunan yoğurdu, bitkisel süt ve chia. 350 ml, ilave şekersiz.",
-      "en": "A pale pink smoothie: strawberry or raspberry, banana, Greek yogurt, plant milk and chia. 350 ml, no added sugar."
-    },
-    "ingredients": {
-      "ru": "Клубника или малина, банан, греческий йогурт, кокосовое или миндальное молоко, семена чиа",
-      "ua": "Клубника или малина, банан, греческий йогурт, кокосовое или миндальное молоко, семена чиа",
-      "tr": "Çilek veya ahududu, muz, Yunan yoğurdu, hindistan cevizi veya badem sütü, chia",
-      "en": "Strawberry or raspberry, banana, Greek yogurt, coconut or almond milk, chia seeds"
-    },
-    "cook": {
-      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
-      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
-      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
-      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "price": 200,
-    "priceUnit": "pack",
-    "weight": 350,
-    "weightUnit": "ml",
-    "nutrition": {
-      "kcal": 59.4,
-      "protein": 3.1,
-      "fat": 1.7,
-      "carbs": 7.9
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "стакан",
-      "ua": "склянка",
-      "tr": "bardak",
-      "en": "glass"
-    },
-    "images": [
-      "images/fit/fit-smoothie-pink-1.webp",
-      "images/fit/fit-smoothie-pink-2.webp",
-      "images/fit/fit-smoothie-pink-3.webp"
-    ],
-    "thumbnail": "images/fit/fit-smoothie-pink-1.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Pink Glow — смузи FIT | Casa Mia",
-        "ua": "Pink Glow — смузі FIT | Casa Mia",
-        "tr": "Pink Glow FIT smoothie | Casa Mia",
-        "en": "Pink Glow FIT smoothie | Casa Mia"
-      },
-      "description": {
-        "ru": "Pink Glow, стакан 350 мл, готовим под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "Pink Glow, склянка 350 мл, готуємо під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Pink Glow, 350 ml bardak, siparişe özel. Antalya, Casa Mia.",
-        "en": "Pink Glow, 350 ml glass, made to order. Antalya, Casa Mia."
-      }
-    },
-    "nutritionGrams": 345
-  },
-  {
-    "id": "fit-smoothie-mango",
-    "categoryId": "fit",
-    "order": 610,
-    "fitShelf": "smoothie",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Golden Mango",
-      "ua": "Golden Mango",
-      "tr": "Golden Mango",
-      "en": "Golden Mango"
-    },
-    "description": {
-      "ru": "Манго, апельсиновый сок, кокосовое молоко, куркума и имбирь. Стакан 350 мл, без добавленного сахара.",
-      "ua": "Манго, апельсиновий сік, кокосове молоко, куркума й імбир. Склянка 350 мл, без доданого цукру.",
-      "tr": "Mango, portakal suyu, hindistan cevizi sütü, zerdeçal ve zencefil. 350 ml, ilave şekersiz.",
-      "en": "Mango, orange juice, coconut milk, turmeric and ginger. 350 ml, no added sugar."
-    },
-    "ingredients": {
-      "ru": "Манго, апельсиновый сок, кокосовое молоко, куркума, свежий имбирь, чёрный перец",
-      "ua": "Манго, апельсиновый сок, кокосовое молоко, куркума, свежий имбирь, чёрный перец",
-      "tr": "Mango, portakal suyu, hindistan cevizi sütü, zerdeçal, taze zencefil, karabiber",
-      "en": "Mango, orange juice, coconut milk, turmeric, fresh ginger, black pepper"
-    },
-    "cook": {
-      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
-      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
-      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
-      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "price": 200,
-    "priceUnit": "pack",
-    "weight": 350,
-    "weightUnit": "ml",
-    "nutrition": {
-      "kcal": 64.9,
-      "protein": 0.7,
-      "fat": 2.3,
-      "carbs": 10.3
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "стакан",
-      "ua": "склянка",
-      "tr": "bardak",
-      "en": "glass"
-    },
-    "images": [
-      "images/fit/fit-smoothie-mango-1.webp",
-      "images/fit/fit-smoothie-mango-2.webp",
-      "images/fit/fit-smoothie-mango-3.webp"
-    ],
-    "thumbnail": "images/fit/fit-smoothie-mango-1.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Golden Mango — смузи FIT | Casa Mia",
-        "ua": "Golden Mango — смузі FIT | Casa Mia",
-        "tr": "Golden Mango FIT smoothie | Casa Mia",
-        "en": "Golden Mango FIT smoothie | Casa Mia"
-      },
-      "description": {
-        "ru": "Golden Mango, стакан 350 мл, готовим под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "Golden Mango, склянка 350 мл, готуємо під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Golden Mango, 350 ml bardak, siparişe özel. Antalya, Casa Mia.",
-        "en": "Golden Mango, 350 ml glass, made to order. Antalya, Casa Mia."
-      }
-    },
-    "nutritionGrams": 305
-  },
-  {
-    "id": "fit-smoothie-berry",
-    "categoryId": "fit",
-    "order": 620,
-    "fitShelf": "smoothie",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Berry Velvet",
-      "ua": "Berry Velvet",
-      "tr": "Berry Velvet",
-      "en": "Berry Velvet"
-    },
-    "description": {
-      "ru": "Черника и ежевика, банан, овсяное молоко, шпинат и миндальная паста. Стакан 350 мл, без добавленного сахара.",
-      "ua": "Чорниця й ожина, банан, вівсяне молоко, шпинат і мигдалева паста. Склянка 350 мл, без доданого цукру.",
-      "tr": "Yaban mersini ve böğürtlen, muz, yulaf sütü, ıspanak ve badem ezmesi. 350 ml, ilave şekersiz.",
-      "en": "Blueberry and blackberry, banana, oat milk, spinach and almond butter. 350 ml, no added sugar."
-    },
-    "ingredients": {
-      "ru": "Черника и ежевика, банан, овсяное молоко, шпинат, миндальная паста",
-      "ua": "Черника и ежевика, банан, овсяное молоко, шпинат, миндальная паста",
-      "tr": "Yaban mersini ve böğürtlen, muz, yulaf sütü, ıspanak, badem ezmesi",
-      "en": "Blueberry and blackberry, banana, oat milk, spinach, almond butter"
-    },
-    "cook": {
-      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
-      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
-      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
-      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "price": 200,
-    "priceUnit": "pack",
-    "weight": 350,
-    "weightUnit": "ml",
-    "nutrition": {
-      "kcal": 67.3,
-      "protein": 1.4,
-      "fat": 2,
-      "carbs": 10.9
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "стакан",
-      "ua": "склянка",
-      "tr": "bardak",
-      "en": "glass"
-    },
-    "images": [
-      "images/fit/fit-smoothie-berry-1.webp",
-      "images/fit/fit-smoothie-berry-2.webp",
-      "images/fit/fit-smoothie-berry-3.webp"
-    ],
-    "thumbnail": "images/fit/fit-smoothie-berry-1.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Berry Velvet — смузи FIT | Casa Mia",
-        "ua": "Berry Velvet — смузі FIT | Casa Mia",
-        "tr": "Berry Velvet FIT smoothie | Casa Mia",
-        "en": "Berry Velvet FIT smoothie | Casa Mia"
-      },
-      "description": {
-        "ru": "Berry Velvet, стакан 350 мл, готовим под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "Berry Velvet, склянка 350 мл, готуємо під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Berry Velvet, 350 ml bardak, siparişe özel. Antalya, Casa Mia.",
-        "en": "Berry Velvet, 350 ml glass, made to order. Antalya, Casa Mia."
-      }
-    },
-    "nutritionGrams": 315
-  },
-  {
-    "id": "fit-smoothie-choco",
-    "categoryId": "fit",
-    "order": 630,
-    "fitShelf": "smoothie",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Choco Nut",
-      "ua": "Choco Nut",
-      "tr": "Choco Nut",
-      "en": "Choco Nut"
-    },
-    "description": {
-      "ru": "Банан, ореховое молоко, какао без сахара, финик и фундук или кешью. Стакан 350 мл.",
-      "ua": "Банан, горіхове молоко, какао без цукру, фінік і фундук або кеш'ю. Склянка 350 мл.",
-      "tr": "Muz, kuruyemiş sütü, şekersiz kakao, hurma ve fındık veya kaju. 350 ml.",
-      "en": "Banana, nut milk, unsweetened cocoa, date and hazelnut or cashew. 350 ml."
-    },
-    "ingredients": {
-      "ru": "Банан, миндальное или фундучное молоко, какао без сахара, финик, фундук или кешью",
-      "ua": "Банан, миндальное или фундучное молоко, какао без сахара, финик, фундук или кешью",
-      "tr": "Muz, badem veya fındık sütü, şekersiz kakao, hurma, fındık veya kaju",
-      "en": "Banana, almond or hazelnut milk, unsweetened cocoa, date, hazelnut or cashew"
-    },
-    "cook": {
-      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
-      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
-      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
-      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "price": 200,
-    "priceUnit": "pack",
-    "weight": 350,
-    "weightUnit": "ml",
-    "nutrition": {
-      "kcal": 88.3,
-      "protein": 2,
-      "fat": 4.2,
-      "carbs": 10.6
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "стакан",
-      "ua": "склянка",
-      "tr": "bardak",
-      "en": "glass"
-    },
-    "images": [
-      "images/fit/fit-smoothie-choco-1.webp",
-      "images/fit/fit-smoothie-choco-2.webp",
-      "images/fit/fit-smoothie-choco-3.webp"
-    ],
-    "thumbnail": "images/fit/fit-smoothie-choco-1.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Choco Nut — смузи FIT | Casa Mia",
-        "ua": "Choco Nut — смузі FIT | Casa Mia",
-        "tr": "Choco Nut FIT smoothie | Casa Mia",
-        "en": "Choco Nut FIT smoothie | Casa Mia"
-      },
-      "description": {
-        "ru": "Choco Nut, стакан 350 мл, готовим под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "Choco Nut, склянка 350 мл, готуємо під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Choco Nut, 350 ml bardak, siparişe özel. Antalya, Casa Mia.",
-        "en": "Choco Nut, 350 ml glass, made to order. Antalya, Casa Mia."
-      }
-    },
-    "nutritionGrams": 290
-  },
-  {
-    "id": "fit-smoothie-matcha",
-    "categoryId": "fit",
-    "order": 640,
-    "fitShelf": "smoothie",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Matcha Cloud",
-      "ua": "Matcha Cloud",
-      "tr": "Matcha Cloud",
-      "en": "Matcha Cloud"
-    },
-    "description": {
-      "ru": "Слоистый смузи: кокосово-банановая основа и шапка из матча. Стакан 350 мл, без добавленного сахара.",
-      "ua": "Шарувате смузі: кокосово-бананова основа і шапка з матча. Склянка 350 мл, без доданого цукру.",
-      "tr": "Katmanlı smoothie: hindistan cevizi ve muz tabanı, matcha köpüğü. 350 ml, ilave şekersiz.",
-      "en": "A layered smoothie: coconut-banana base and a matcha cap. 350 ml, no added sugar."
-    },
-    "ingredients": {
-      "ru": "Чай матча, овсяное или кокосовое молоко, банан, кокосовая стружка, ваниль",
-      "ua": "Чай матча, овсяное или кокосовое молоко, банан, кокосовая стружка, ваниль",
-      "tr": "Matcha, yulaf veya hindistan cevizi sütü, muz, hindistan cevizi, vanilya",
-      "en": "Matcha, oat or coconut milk, banana, coconut, vanilla"
-    },
-    "cook": {
-      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
-      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
-      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
-      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "price": 200,
-    "priceUnit": "pack",
-    "weight": 350,
-    "weightUnit": "ml",
-    "nutrition": {
-      "kcal": 66.5,
-      "protein": 1,
-      "fat": 2.8,
-      "carbs": 9.2
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "стакан",
-      "ua": "склянка",
-      "tr": "bardak",
-      "en": "glass"
-    },
-    "images": [
-      "images/fit/fit-smoothie-matcha-1.webp",
-      "images/fit/fit-smoothie-matcha-2.webp",
-      "images/fit/fit-smoothie-matcha-3.webp"
-    ],
-    "thumbnail": "images/fit/fit-smoothie-matcha-1.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Matcha Cloud — смузи FIT | Casa Mia",
-        "ua": "Matcha Cloud — смузі FIT | Casa Mia",
-        "tr": "Matcha Cloud FIT smoothie | Casa Mia",
-        "en": "Matcha Cloud FIT smoothie | Casa Mia"
-      },
-      "description": {
-        "ru": "Matcha Cloud, стакан 350 мл, готовим под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "Matcha Cloud, склянка 350 мл, готуємо під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Matcha Cloud, 350 ml bardak, siparişe özel. Antalya, Casa Mia.",
-        "en": "Matcha Cloud, 350 ml glass, made to order. Antalya, Casa Mia."
-      }
-    },
-    "nutritionGrams": 260
-  },
-  {
-    "id": "fit-smoothie-ruby",
-    "categoryId": "fit",
-    "order": 650,
-    "fitShelf": "smoothie",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Ruby Cacao",
-      "ua": "Ruby Cacao",
-      "tr": "Ruby Cacao",
-      "en": "Ruby Cacao"
-    },
-    "description": {
-      "ru": "Вишня, свёкла, какао без сахара, миндальное молоко и финик. Стакан 350 мл.",
-      "ua": "Вишня, буряк, какао без цукру, мигдалеве молоко і фінік. Склянка 350 мл.",
-      "tr": "Vişne, pancar, şekersiz kakao, badem sütü ve hurma. 350 ml.",
-      "en": "Cherry, beet, unsweetened cocoa, almond milk and date. 350 ml."
-    },
-    "ingredients": {
-      "ru": "Вишня без косточки, свёкла, какао без сахара, миндальное молоко, финик",
-      "ua": "Вишня без косточки, свёкла, какао без сахара, миндальное молоко, финик",
-      "tr": "Çekirdeksiz vişne, pancar, şekersiz kakao, badem sütü, hurma",
-      "en": "Pitted cherry, beet, unsweetened cocoa, almond milk, date"
-    },
-    "cook": {
-      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
-      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
-      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
-      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "price": 200,
-    "priceUnit": "pack",
-    "weight": 350,
-    "weightUnit": "ml",
-    "nutrition": {
-      "kcal": 51.9,
-      "protein": 1.2,
-      "fat": 1.1,
-      "carbs": 9.2
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "стакан",
-      "ua": "склянка",
-      "tr": "bardak",
-      "en": "glass"
-    },
-    "images": [
-      "images/fit/fit-smoothie-ruby-1.webp",
-      "images/fit/fit-smoothie-ruby-2.webp",
-      "images/fit/fit-smoothie-ruby-3.webp"
-    ],
-    "thumbnail": "images/fit/fit-smoothie-ruby-1.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Ruby Cacao — смузи FIT | Casa Mia",
-        "ua": "Ruby Cacao — смузі FIT | Casa Mia",
-        "tr": "Ruby Cacao FIT smoothie | Casa Mia",
-        "en": "Ruby Cacao FIT smoothie | Casa Mia"
-      },
-      "description": {
-        "ru": "Ruby Cacao, стакан 350 мл, готовим под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "Ruby Cacao, склянка 350 мл, готуємо під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Ruby Cacao, 350 ml bardak, siparişe özel. Antalya, Casa Mia.",
-        "en": "Ruby Cacao, 350 ml glass, made to order. Antalya, Casa Mia."
-      }
-    },
-    "nutritionGrams": 285
-  },
-  {
-    "id": "fit-smoothie-green",
-    "categoryId": "fit",
-    "order": 660,
-    "fitShelf": "smoothie",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Green Detox",
-      "ua": "Green Detox",
-      "tr": "Green Detox",
-      "en": "Green Detox"
-    },
-    "description": {
-      "ru": "Шпинат, огурец, зелёное яблоко, лайм, мята и имбирь. Стакан 350 мл, около 65 ккал.",
-      "ua": "Шпинат, огірок, зелене яблуко, лайм, м'ята й імбир. Склянка 350 мл, близько 65 ккал.",
-      "tr": "Ispanak, salatalık, yeşil elma, lime, nane ve zencefil. 350 ml, yaklaşık 65 kcal.",
-      "en": "Spinach, cucumber, green apple, lime, mint and ginger. 350 ml, about 65 kcal."
-    },
-    "ingredients": {
-      "ru": "Шпинат, свежий огурец, зелёное яблоко, сок лайма, свежая мята, имбирь, вода",
-      "ua": "Шпинат, свежий огурец, зелёное яблоко, сок лайма, свежая мята, имбирь, вода",
-      "tr": "Ispanak, salatalık, yeşil elma, lime suyu, taze nane, zencefil, su",
-      "en": "Spinach, cucumber, green apple, lime juice, fresh mint, ginger, water"
-    },
-    "cook": {
-      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
-      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
-      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
-      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "price": 200,
-    "priceUnit": "pack",
-    "weight": 350,
-    "weightUnit": "ml",
-    "nutrition": {
-      "kcal": 20.6,
-      "protein": 0.6,
-      "fat": 0.1,
-      "carbs": 4.3
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "стакан",
-      "ua": "склянка",
-      "tr": "bardak",
-      "en": "glass"
-    },
-    "images": [
-      "images/fit/fit-smoothie-green-1.webp",
-      "images/fit/fit-smoothie-green-2.webp",
-      "images/fit/fit-smoothie-green-3.webp"
-    ],
-    "thumbnail": "images/fit/fit-smoothie-green-1.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Green Detox — смузи FIT | Casa Mia",
-        "ua": "Green Detox — смузі FIT | Casa Mia",
-        "tr": "Green Detox FIT smoothie | Casa Mia",
-        "en": "Green Detox FIT smoothie | Casa Mia"
-      },
-      "description": {
-        "ru": "Green Detox, стакан 350 мл, готовим под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "Green Detox, склянка 350 мл, готуємо під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Green Detox, 350 ml bardak, siparişe özel. Antalya, Casa Mia.",
-        "en": "Green Detox, 350 ml glass, made to order. Antalya, Casa Mia."
-      }
-    },
-    "nutritionGrams": 315
-  },
-  {
-    "id": "fit-smoothie-tropical",
-    "categoryId": "fit",
-    "order": 670,
-    "fitShelf": "smoothie",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Tropical Cloud",
-      "ua": "Tropical Cloud",
-      "tr": "Tropical Cloud",
-      "en": "Tropical Cloud"
-    },
-    "description": {
-      "ru": "Ананас, манго, банан, кокосовое молоко и лайм. Стакан 350 мл, без добавленного сахара.",
-      "ua": "Ананас, манго, банан, кокосове молоко і лайм. Склянка 350 мл, без доданого цукру.",
-      "tr": "Ananas, mango, muz, hindistan cevizi sütü ve lime. 350 ml, ilave şekersiz.",
-      "en": "Pineapple, mango, banana, coconut milk and lime. 350 ml, no added sugar."
-    },
-    "ingredients": {
-      "ru": "Ананас, манго, банан, кокосовое молоко, сок лайма",
-      "ua": "Ананас, манго, банан, кокосовое молоко, сок лайма",
-      "tr": "Ananas, mango, muz, hindistan cevizi sütü, lime suyu",
-      "en": "Pineapple, mango, banana, coconut milk, lime juice"
-    },
-    "cook": {
-      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
-      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
-      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
-      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "price": 200,
-    "priceUnit": "pack",
-    "weight": 350,
-    "weightUnit": "ml",
-    "nutrition": {
-      "kcal": 62.7,
-      "protein": 0.6,
-      "fat": 2.2,
-      "carbs": 10.1
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "стакан",
-      "ua": "склянка",
-      "tr": "bardak",
-      "en": "glass"
-    },
-    "images": [
-      "images/fit/fit-smoothie-tropical-1.webp",
-      "images/fit/fit-smoothie-tropical-2.webp",
-      "images/fit/fit-smoothie-tropical-3.webp"
-    ],
-    "thumbnail": "images/fit/fit-smoothie-tropical-1.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Tropical Cloud — смузи FIT | Casa Mia",
-        "ua": "Tropical Cloud — смузі FIT | Casa Mia",
-        "tr": "Tropical Cloud FIT smoothie | Casa Mia",
-        "en": "Tropical Cloud FIT smoothie | Casa Mia"
-      },
-      "description": {
-        "ru": "Tropical Cloud, стакан 350 мл, готовим под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "Tropical Cloud, склянка 350 мл, готуємо під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Tropical Cloud, 350 ml bardak, siparişe özel. Antalya, Casa Mia.",
-        "en": "Tropical Cloud, 350 ml glass, made to order. Antalya, Casa Mia."
-      }
-    },
-    "nutritionGrams": 330
-  },
-  {
-    "id": "fit-smoothie-strawberry",
-    "categoryId": "fit",
-    "order": 680,
-    "fitShelf": "smoothie",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Strawberry Cream",
-      "ua": "Strawberry Cream",
-      "tr": "Strawberry Cream",
-      "en": "Strawberry Cream"
-    },
-    "description": {
-      "ru": "Клубника, банан, греческий йогурт, молоко и ваниль. Стакан 350 мл, без добавленного сахара.",
-      "ua": "Полуниця, банан, грецький йогурт, молоко і ваніль. Склянка 350 мл, без доданого цукру.",
-      "tr": "Çilek, muz, Yunan yoğurdu, süt ve vanilya. 350 ml, ilave şekersiz.",
-      "en": "Strawberry, banana, Greek yogurt, milk and vanilla. 350 ml, no added sugar."
-    },
-    "ingredients": {
-      "ru": "Клубника, банан, греческий йогурт, молоко, натуральная ваниль",
-      "ua": "Клубника, банан, греческий йогурт, молоко, натуральная ваниль",
-      "tr": "Çilek, muz, Yunan yoğurdu, süt, vanilya",
-      "en": "Strawberry, banana, Greek yogurt, milk, vanilla"
-    },
-    "cook": {
-      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
-      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
-      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
-      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "price": 200,
-    "priceUnit": "pack",
-    "weight": 350,
-    "weightUnit": "ml",
-    "nutrition": {
-      "kcal": 53.9,
-      "protein": 3.1,
-      "fat": 1.2,
-      "carbs": 7.7
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "стакан",
-      "ua": "склянка",
-      "tr": "bardak",
-      "en": "glass"
-    },
-    "images": [
-      "images/fit/fit-smoothie-strawberry-1.webp",
-      "images/fit/fit-smoothie-strawberry-2.webp",
-      "images/fit/fit-smoothie-strawberry-3.webp"
-    ],
-    "thumbnail": "images/fit/fit-smoothie-strawberry-1.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Strawberry Cream — смузи FIT | Casa Mia",
-        "ua": "Strawberry Cream — смузі FIT | Casa Mia",
-        "tr": "Strawberry Cream FIT smoothie | Casa Mia",
-        "en": "Strawberry Cream FIT smoothie | Casa Mia"
-      },
-      "description": {
-        "ru": "Strawberry Cream, стакан 350 мл, готовим под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "Strawberry Cream, склянка 350 мл, готуємо під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Strawberry Cream, 350 ml bardak, siparişe özel. Antalya, Casa Mia.",
-        "en": "Strawberry Cream, 350 ml glass, made to order. Antalya, Casa Mia."
-      }
-    },
-    "nutritionGrams": 360
-  },
-  {
-    "id": "fit-candy-box",
-    "categoryId": "fit",
-    "order": 710,
-    "fitShelf": "candy",
-    "madeToOrder": false,
-    "name": {
-      "ru": "NutriBalls Box",
-      "ua": "NutriBalls Box",
-      "tr": "NutriBalls Box",
-      "en": "NutriBalls Box"
-    },
-    "description": {
-      "ru": "Набор из 5 конфет, около 50 г. В каждой — сухофрукты, белая шелковица, сырые орехи и семечки в кунжуте и кокосе. Без сахара.",
-      "ua": "Набір із 5 цукерок, близько 50 г. У кожній — сухофрукти, біла шовковиця, сирі горіхи і насіння в кунжуті та кокосі. Без цукру.",
-      "tr": "5 tatlılık set, yaklaşık 50 g. Her birinde kuru meyve, beyaz dut, çiğ kuruyemiş ve çekirdek; susam ve hindistan cevizi. Şekersiz.",
-      "en": "A set of 5 candies, about 50 g. Each one is dried fruit, white mulberry, raw nuts and seeds, rolled in sesame and coconut. No sugar."
-    },
-    "ingredients": {
-      "ru": "Вяленая слива, финики, вяленая клюква, изюм, курага, сушёная белая шелковица, сырой кешью, сырой миндаль, грецкий орех, фундук, семена тыквы, семена подсолнечника, кунжут, кокосовая стружка",
-      "ua": "В'ялена слива, фініки, в'ялена журавлина, родзинки, курага, сушена біла шовковиця, сирий кеш'ю, сирий мигдаль, волоський горіх, фундук, насіння гарбуза, насіння соняшника, кунжут, кокосова стружка",
-      "tr": "Kuru erik, hurma, kuru kızılcık, kuru üzüm, kayısı, kuru beyaz dut, çiğ kaju, çiğ badem, ceviz, fındık, kabak çekirdeği, ayçekirdeği, susam, hindistan cevizi",
-      "en": "Dried plum, dates, dried cranberry, raisins, dried apricot, dried white mulberry, raw cashew, raw almond, walnut, hazelnut, pumpkin seeds, sunflower seeds, sesame, coconut"
-    },
-    "cook": {
-      "ru": "Можно держать готовыми. Сверху кунжут и кокосовая стружка. Без сахара и без запекания.",
-      "ua": "Можна тримати готовими. Зверху кунжут і кокосова стружка. Без цукру і без запікання.",
-      "tr": "Hazır tutulabilir. Üzeri susam ve hindistan cevizi. Şekersiz, fırınsız.",
-      "en": "Can be kept ready. Rolled in sesame and coconut. No sugar and no baking."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "price": 180,
-    "priceUnit": "pack",
-    "weight": 50,
-    "weightUnit": "g",
-    "nutrition": {
-      "kcal": 401,
-      "protein": 9.5,
-      "fat": 21.8,
-      "carbs": 45.6
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "набор",
-      "ua": "набір",
-      "tr": "set",
-      "en": "set"
-    },
-    "images": [
-      "images/fit/fit-candy-box-6.webp",
-      "images/fit/fit-candy-box-7.webp"
-    ],
-    "thumbnail": "images/fit/fit-candy-box-6.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "NutriBalls Box — 5 конфет | Casa Mia",
-        "ua": "NutriBalls Box — 5 цукерок | Casa Mia",
-        "tr": "NutriBalls Box, 5 tatlı | Casa Mia",
-        "en": "NutriBalls Box, 5 candies | Casa Mia"
-      },
-      "description": {
-        "ru": "Набор NutriBalls из 5 ПП-конфет, около 50 г, без сахара. Доставка в Анталии, Casa Mia.",
-        "ua": "Набір NutriBalls із 5 ПП-цукерок, близько 50 г, без цукру. Доставка в Анталії, Casa Mia.",
-        "tr": "5 adet şekersiz NutriBalls seti, yaklaşık 50 g. Antalya, Casa Mia.",
-        "en": "A set of 5 sugar-free NutriBalls, about 50 g. Delivery in Antalya, Casa Mia."
-      }
-    }
-  },
-  {
-    "id": "pancakes-turkey-spinach",
-    "categoryId": "pancakes",
-    "order": 240,
-    "name": {
-      "ru": "Блинчики с индейкой и шпинатом",
-      "ua": "Млинці з індичкою та шпинатом",
-      "tr": "Hindi etli ıspanaklı krep",
-      "en": "Turkey and spinach pancakes"
-    },
-    "description": {
-      "ru": "Тонкие блинчики с индейкой и шпинатом. Домашняя начинка, сворачиваем вручную.",
-      "ua": "Тонкі млинці з індичкою та шпинатом. Домашня начинка, згортаємо вручну.",
-      "tr": "Hindi eti ve ıspanaklı ince krep. Ev yapımı iç, elde sarılır.",
-      "en": "Thin pancakes with turkey and spinach. Homemade filling, rolled by hand."
-    },
-    "ingredients": {
-      "ru": "Блинное тесто, индейка, шпинат, лук, соль, специи",
-      "ua": "Млинцеве тісто, індичка, шпинат, цибуля, сіль, спеції",
-      "tr": "Krep hamuru, hindi eti, ıspanak, soğan, tuz, baharat",
-      "en": "Pancake batter, turkey, spinach, onion, salt, spices"
-    },
-    "cook": {
-      "ru": "Разогреть на сковороде 5–7 минут или в духовке.",
-      "ua": "Розігріти на сковороді 5–7 хвилин або в духовці.",
-      "tr": "Tavada 5–7 dakika ısıtın veya fırına verin.",
-      "en": "Warm in a pan 5–7 min or in the oven."
-    },
-    "serveWith": {
-      "ru": "Со сметаной",
-      "ua": "Зі сметаною",
-      "tr": "Ekşi krema ile",
-      "en": "With sour cream"
-    },
-    "price": 700,
-    "priceUnit": "kg",
-    "weight": 1000,
-    "weightUnit": "g",
-    "quantityType": "kg",
-    "step": 0.5,
-    "unit": {
-      "ru": "кг",
-      "ua": "кг",
-      "tr": "kg",
-      "en": "kg"
-    },
-    "min": 1,
-    "images": [
-      "images/cards-test/card-blini-turkey-spinach.webp",
-      "images/cards-test/card-blini-turkey-spinach-2.webp"
-    ],
-    "thumbnail": "images/cards-test/card-blini-turkey-spinach.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "",
-        "ua": "",
-        "tr": "",
-        "en": ""
-      },
-      "description": {
-        "ru": "",
-        "ua": "",
-        "tr": "",
-        "en": ""
-      }
-    }
-  },
-  {
-    "id": "salmon-norway",
-    "categoryId": "frozen",
-    "order": 790,
-    "name": {
-      "ru": "Сёмга норвежская слабосолёная",
-      "ua": "Сьомга норвезька слабосолена",
-      "tr": "Az tuzlu Norveç somonu",
-      "en": "Lightly salted Norwegian salmon"
-    },
-    "description": {
-      "ru": "Нежная слабосолёная норвежская сёмга. Готова к столу, без термообработки. Продаём на вес.",
-      "ua": "Ніжна слабосолена норвезька сьомга. Готова до столу, без термообробки. Продаємо на вагу.",
-      "tr": "Yumuşak, az tuzlu Norveç somonu. Pişirmeden sofraya hazır. Kilogramla satılır.",
-      "en": "Delicate lightly salted Norwegian salmon. Ready to serve, no cooking. Sold by weight."
-    },
-    "ingredients": {
-      "ru": "Сёмга норвежская, соль.",
-      "ua": "Сьомга норвезька, сіль.",
-      "tr": "Norveç somonu, tuz.",
-      "en": "Norwegian salmon, salt."
-    },
-    "cook": {
-      "ru": "Готово к употреблению. Храните в холодильнике, разогревать не нужно.",
-      "ua": "Готово до споживання. Зберігайте в холодильнику, розігрівати не потрібно.",
-      "tr": "Tüketime hazır. Buzdolabında saklayın, ısıtmayın.",
-      "en": "Ready to eat. Keep refrigerated; no heating needed."
-    },
-    "serveWith": {
-      "ru": "Подавайте охлаждённой, тонкими ломтиками. С лимоном, укропом, сливочным сыром или на тосте.",
-      "ua": "Подавайте охолодженою, тонкими скибочками. З лимоном, кропом, вершковим сиром або на тості.",
-      "tr": "Soğuk, ince dilimler halinde servis edin. Limon, dereotu, krem peynir veya tostla.",
-      "en": "Serve chilled, in thin slices. With lemon, dill, cream cheese or on toast."
-    },
-    "price": 1800,
-    "priceUnit": "kg",
-    "weight": 1000,
-    "weightUnit": "g",
-    "quantityType": "kg",
-    "step": 0.5,
-    "unit": {
-      "ru": "кг",
-      "ua": "кг",
-      "tr": "kg",
-      "en": "kg"
-    },
-    "min": 0.5,
-    "images": [
-      "images/cards-test/card-salmon-norway-v3.webp",
-      "images/cards-test/card-salmon-norway-2-v3.webp"
-    ],
-    "thumbnail": "images/cards-test/card-salmon-norway-v3.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "",
-        "ua": "",
-        "tr": "",
-        "en": ""
-      },
-      "description": {
-        "ru": "",
-        "ua": "",
-        "tr": "",
-        "en": ""
-      }
-    }
-  },
-  {
-    "id": "syrniki",
-    "categoryId": "bakery",
-    "order": 520,
-    "name": {
-      "ru": "Сырники ванильные",
-      "ua": "Сирники ванільні",
-      "tr": "Vanilyalı lor pankeki",
-      "en": "Vanilla syrniki"
-    },
-    "description": {
-      "ru": "Домашние сырники в форме ромашки. Порция 500 г: белые лепестки, жёлтая серединка и мягкий ванильный вкус.",
-      "ua": "Домашні сирники у формі ромашки. Порція 500 г: білі пелюстки, жовта серединка і м’який ванільний смак.",
-      "tr": "Papatya şeklinde ev yapımı lor pankeki. 500 g porsiyon: beyaz yapraklar, sarı orta ve yumuşak vanilya tadı.",
-      "en": "Homemade daisy-shaped cottage-cheese cakes. A 500 g portion: white petals, a yellow centre and a soft vanilla taste."
-    },
-    "ingredients": {
-      "ru": "Творог 4%, желтки, рисовая мука, сахар, соль, ванилин",
-      "ua": "Сир 4%, жовтки, рисове борошно, цукор, сіль, ванілін",
-      "tr": "%4 lor peyniri, yumurta sarısı, pirinç unu, şeker, tuz, vanilin",
-      "en": "4% cottage cheese, egg yolks, rice flour, sugar, salt, vanillin"
-    },
-    "cook": {
-      "ru": "Разогреть на сковороде на слабом огне 4–6 минут.",
-      "ua": "Розігріти на сковороді на слабкому вогні 4–6 хвилин.",
-      "tr": "Tavada kısık ateşte 4–6 dakika ısıtın.",
-      "en": "Warm in a pan over low heat for 4–6 minutes."
-    },
-    "serveWith": {
-      "ru": "Со сметаной",
-      "ua": "Зі сметаною",
-      "tr": "Ekşi krema ile",
-      "en": "With sour cream"
-    },
-    "price": 450,
-    "priceUnit": "pack",
-    "weight": 500,
-    "weightUnit": "g",
-    "quantityType": "package",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "порция",
-      "ua": "порція",
-      "tr": "porsiyon",
-      "en": "portion"
-    },
-    "images": [
-      "images/cards-test/card-syrniki-vanilla.webp",
-      "images/cards-test/card-syrniki-vanilla-2.webp"
-    ],
-    "thumbnail": "images/cards-test/card-syrniki-vanilla.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "",
-        "ua": "",
-        "tr": "",
-        "en": ""
-      },
-      "description": {
-        "ru": "",
-        "ua": "",
-        "tr": "",
-        "en": ""
-      }
-    }
-  },
-  {
-    "id": "syrniki-matcha",
-    "categoryId": "bakery",
-    "order": 530,
-    "name": {
-      "ru": "Сырники с голубой матчей",
-      "ua": "Сирники з блакитною матчею",
-      "tr": "Mavi matchalı lor pankeki",
-      "en": "Blue matcha syrniki"
-    },
-    "description": {
-      "ru": "Сырники в форме ромашки с голубой матчей. Порция 500 г: нежный голубой цвет и необычный вкус печенья — сладкий, ванильный, без травяной горечи чая.",
-      "ua": "Сирники у формі ромашки з блакитною матчею. Порція 500 г: ніжний блакитний колір і незвичний смак печива — солодкий, ванільний, без трав’яної гіркоти чаю.",
-      "tr": "Mavi matchalı, papatya şeklinde lor pankeki. 500 g porsiyon: uçuk mavi renk ve alışılmadık bisküvi tadı — tatlı, vanilyalı, çay acılığı yok.",
-      "en": "Daisy-shaped cottage-cheese cakes with blue matcha. A 500 g portion: a pale blue colour and an unusual biscuit taste — sweet and vanilla, without the grassy bitterness of tea."
-    },
-    "ingredients": {
-      "ru": "Творог 4%, желтки, рисовая мука, сахар, соль, ванилин, голубая матча",
-      "ua": "Сир 4%, жовтки, рисове борошно, цукор, сіль, ванілін, блакитна матча",
-      "tr": "%4 lor peyniri, yumurta sarısı, pirinç unu, şeker, tuz, vanilin, mavi matcha",
-      "en": "4% cottage cheese, egg yolks, rice flour, sugar, salt, vanillin, blue matcha"
-    },
-    "cook": {
-      "ru": "Разогреть на сковороде на слабом огне 4–6 минут.",
-      "ua": "Розігріти на сковороді на слабкому вогні 4–6 хвилин.",
-      "tr": "Tavada kısık ateşte 4–6 dakika ısıtın.",
-      "en": "Warm in a pan over low heat for 4–6 minutes."
-    },
-    "serveWith": {
-      "ru": "Со сметаной",
-      "ua": "Зі сметаною",
-      "tr": "Ekşi krema ile",
-      "en": "With sour cream"
-    },
-    "price": 550,
-    "priceUnit": "pack",
-    "weight": 500,
-    "weightUnit": "g",
-    "quantityType": "package",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "порция",
-      "ua": "порція",
-      "tr": "porsiyon",
-      "en": "portion"
-    },
-    "images": [
-      "images/cards-test/card-syrniki-matcha.webp",
-      "images/cards-test/card-syrniki-matcha-2.webp"
-    ],
-    "thumbnail": "images/cards-test/card-syrniki-matcha.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "",
-        "ua": "",
-        "tr": "",
-        "en": ""
-      },
-      "description": {
-        "ru": "",
-        "ua": "",
-        "tr": "",
-        "en": ""
       }
     }
   }
