@@ -24,10 +24,10 @@
       en: "Homemade food delivery in Antalya | Casa Mia"
     },
     description: {
-      ru: "Casa Mia — домашняя кухня в Анталии: пельмени, вареники, равиоли, голубцы, блинчики и салаты. Готовим вручную и доставляем по Анталии.",
-      ua: "Casa Mia — домашня кухня в Анталії: пельмені, вареники, равіолі, голубці, млинці та салати. Готуємо вручну і доставляємо Анталією.",
-      tr: "Casa Mia — Antalya'da ev mutfağı: pelmeni, vareniki, ravioli, lahana sarması, krep ve salatalar. Elle hazırlayıp Antalya'ya teslim ediyoruz.",
-      en: "Casa Mia is a home kitchen in Antalya: pelmeni, vareniki, ravioli, cabbage rolls, pancakes and salads. Handmade and delivered in Antalya."
+      ru: "Casa Mia в Анталии: пельмени, блинчики, салаты и FIT под заказ. Готовим вручную и доставляем по городу.",
+      ua: "Casa Mia в Анталії: пельмені, млинці, салати і FIT під замовлення. Готуємо вручну і доставляємо містом.",
+      tr: "Antalya'da Casa Mia: pelmeni, krep, salata ve siparişe özel FIT. Elle hazırlayıp şehre teslim ediyoruz.",
+      en: "Casa Mia in Antalya: pelmeni, pancakes, salads and made-to-order FIT. Handmade and delivered in the city."
     },
     h1: {
       ru: "Доставка домашней еды в Анталии — Casa Mia",
@@ -258,9 +258,14 @@
     return true;
   }
 
+  function productImages(product) {
+    const list = product && Array.isArray(product.images) ? product.images.filter(Boolean) : [];
+    const paths = list.length ? list : [product && product.thumbnail || "images/brand/og.jpg"];
+    return paths.map((item) => absolute(`/${String(item).replace(/^\/+/, "")}`));
+  }
+
   function productImage(product) {
-    const path = (product && (product.images && product.images[0] || product.thumbnail)) || "images/brand/og.jpg";
-    return absolute(`/${String(path).replace(/^\/+/, "")}`);
+    return productImages(product)[0];
   }
 
   function productJsonLd(product, lang, category) {
@@ -271,7 +276,7 @@
       "@type": "Product",
       name: seo.name,
       description: seo.description,
-      image: productImage(product),
+      image: productImages(product),
       brand: { "@type": "Brand", name: "Casa Mia" },
       url
     };

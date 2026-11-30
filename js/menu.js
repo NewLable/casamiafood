@@ -94,7 +94,7 @@ function matchesQuery(product, query) {
   const needle = foldText(query);
   if (!needle) return true;
   const parts = [];
-  for (const field of [product.name, product.description]) {
+  for (const field of [product.name, product.description, product.ingredients]) {
     if (!field) continue;
     if (typeof field === "string") parts.push(field);
     else parts.push(...Object.values(field));

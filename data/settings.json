@@ -2,7 +2,7 @@
   "brand": {
     "name": "Casa Mia",
     "logo": "images/brand/logo-big.webp",
-    "logoHeader": "images/brand/logo-header.webp",
+    "logoHeader": "images/brand/logo-header-ny.webp",
     "heroImage": "images/brand/hero.webp",
     "aboutImage": "images/brand/about.webp",
     "tagline": {
@@ -99,10 +99,10 @@
       "en": "Homemade food delivery in Antalya | Casa Mia"
     },
     "description": {
-      "ru": "Casa Mia — домашняя кухня в Анталии: пельмени, вареники, равиоли, голубцы, блинчики и салаты. Готовим вручную и доставляем в Лиман, Хурму, Лару и Коньяалты.",
-      "ua": "Casa Mia — домашня кухня в Анталії: пельмені, вареники, равіолі, голубці, млинці та салати. Готуємо вручну і доставляємо в Ліман, Хурму, Лару та Коньяалти.",
-      "tr": "Casa Mia — Antalya'da ev mutfağı: pelmeni, vareniki, ravioli, lahana sarması, krep ve salatalar. Elle hazırlıyoruz; Liman, Hurma, Lara ve Konyaaltı'na teslim ediyoruz.",
-      "en": "Casa Mia is a home kitchen in Antalya: pelmeni, vareniki, ravioli, cabbage rolls, pancakes and salads. Handmade and delivered to Liman, Hurma, Lara and Konyaaltı."
+      "ru": "Casa Mia в Анталии: пельмени, блинчики, салаты и FIT под заказ. Доставка в Лиман, Хурму, Лару и Коньяалты.",
+      "ua": "Casa Mia в Анталії: пельмені, млинці, салати і FIT під замовлення. Доставка в Ліман, Хурму, Лару та Коньяалти.",
+      "tr": "Antalya'da Casa Mia: pelmeni, krep, salata ve siparişe özel FIT. Liman, Hurma, Lara ve Konyaaltı'na teslimat.",
+      "en": "Casa Mia in Antalya: pelmeni, pancakes, salads and made-to-order FIT. Delivery to Liman, Hurma, Lara and Konyaaltı."
     }
   },
   "cookGuide": [

@@ -615,6 +615,10 @@ const CasaMiaCart = (() => {
     return '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-6.5-4.2-9.2-8.2C.7 9.7 1.7 5.8 5.2 4.4A5.2 5.2 0 0 1 12 7a5.2 5.2 0 0 1 6.8-2.6c3.5 1.4 4.5 5.3 2.4 8.4C18.5 16.8 12 21 12 21z"/></svg>';
   }
 
+  function cartIconSvg() {
+    return '<svg class="cart-add-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4" fill="currentColor" stroke="none"/><circle cx="18" cy="20" r="1.4" fill="currentColor" stroke="none"/><path d="M3 4h2l2.2 11h11.3l1.8-8H7"/></svg>';
+  }
+
   function favBtnHtml(id) {
     const on = isFavorite(id);
     return `<button type="button" class="fav-btn${on ? " is-on" : ""}" data-fav-toggle="${esc(id)}" aria-pressed="${on ? "true" : "false"}" aria-label="${esc(t(on ? "basket.fav_remove" : "basket.fav_add"))}">${heartSvg(on)}</button>`;
@@ -632,7 +636,7 @@ const CasaMiaCart = (() => {
     const v = variantAttrs(variantId);
     if (!qty) {
       return `<div class="cart-controls${sizeClass}" data-cart-controls="${esc(id)}"${v}>
-        <button type="button" class="cart-add-btn" data-cart-add="${esc(id)}"${v}>${t("basket.add")}</button>
+        <button type="button" class="cart-add-btn" data-cart-add="${esc(id)}"${v}>${cartIconSvg()}<span>${t("basket.add")}</span></button>
       </div>`;
     }
     return `<div class="cart-controls is-active${sizeClass}" data-cart-controls="${esc(id)}"${v}>

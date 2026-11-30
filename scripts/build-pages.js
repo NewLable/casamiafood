@@ -25,7 +25,7 @@ function resetGenerated() {
   }
 }
 
-function shell({ lang, head, main, jsonld, attrs, logo }) {
+function shell({ lang, head, main, jsonld, attrs, logo, extraScripts }) {
   const htmlLang = seo.HTML_LANG[lang] || "ru";
   const scripts = (jsonld || []).map((block) => `<script type="application/ld+json">${seo.jsonScript(block)}</script>`).join("\n  ");
   return `<!DOCTYPE html>
@@ -34,7 +34,7 @@ function shell({ lang, head, main, jsonld, attrs, logo }) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   ${head}
-  <link rel="stylesheet" href="/css/style.css?v=33">
+  <link rel="stylesheet" href="/css/style.css?v=40">
   <link rel="icon" href="/images/brand/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/images/brand/apple-touch.png">
   ${scripts}
@@ -43,7 +43,7 @@ function shell({ lang, head, main, jsonld, attrs, logo }) {
   <header class="site-header">
     <div class="container header-inner">
       <a class="logo" href="${seo.pagePath("home", "", lang)}" aria-label="Casa Mia">
-        <img class="logo-img" src="${seo.escapeHtml(logo || "/images/brand/logo-header.webp")}" alt="Casa Mia" width="320" height="160" decoding="async">
+        <img class="logo-img" src="${seo.escapeHtml(logo || "/images/brand/logo-header-ny.webp")}" alt="Casa Mia" width="1831" height="420" decoding="async">
       </a>
       <div class="header-actions">
         <div class="lang-switch" role="group" aria-label="Language">
@@ -65,11 +65,12 @@ function shell({ lang, head, main, jsonld, attrs, logo }) {
       <a href="${seo.pagePath("home", "", lang)}#menu">${seo.HOME.catalog[lang]}</a>
     </div>
   </footer>
-  <script src="/js/seo.js?v=1"></script>
-  <script src="/js/pricing.js?v=1"></script>
-  <script src="/js/app.js?v=21"></script>
-  <script src="/js/cart.js?v=20"></script>
-  <script src="/js/product.js?v=3"></script>
+  <script src="/js/seo.js?v=2"></script>
+  <script src="/js/pricing.js?v=2"></script>
+  <script src="/js/app.js?v=26"></script>
+  <script src="/js/cart.js?v=22"></script>
+  <script src="/js/product.js?v=8"></script>
+  ${extraScripts || ""}
 </body>
 </html>
 `;
@@ -91,6 +92,52 @@ function crumbs(lang, items) {
   return { html: `<nav class="crumbs" aria-label="breadcrumb">${html}</nav>`, data: seo.breadcrumbJsonLd(lang, all) };
 }
 
+function includedSauceLabel(lang) {
+  return {
+    ru: "В комплекте заправка",
+    ua: "У комплекті заправка",
+    tr: "Dahil sos",
+    en: "Included dressing"
+  }[lang] || "В комплекте заправка";
+}
+
+function includedSauceHtml(product, lang) {
+  const dressing = seo.pick(product.includedDressing, lang);
+  if (!dressing || /уже заправ|заправлений|already dressed|zeytinyağı ile hazır/i.test(dressing)) return "";
+  return `<p class="included-sauce">${seo.escapeHtml(includedSauceLabel(lang))} ${seo.escapeHtml(dressing)}</p>`;
+}
+
+function nutritionBlock(product, lang) {
+  const n = product.nutrition || {};
+  const has = ["kcal", "protein", "fat", "carbs"].some((key) => Number(n[key]) > 0);
+  if (!has) return "";
+  const grams = Number(product.nutritionGrams || product.weight) || 0;
+  const scale = grams > 0 ? grams / 100 : 0;
+  const round = (value) => Math.round((Number(value) || 0) * scale);
+  const labels = {
+    ru: ["Порция", "На 100 г", "ккал", "белки", "жиры", "углеводы", "г", "Под заказ", "Собираем из свежих продуктов для этого клиента и ничего не храним.", "В комплекте"],
+    ua: ["Порція", "На 100 г", "ккал", "білки", "жири", "вуглеводи", "г", "Під замовлення", "Збираємо зі свіжих продуктів для цього клієнта і нічого не зберігаємо.", "У комплекті"],
+    tr: ["Porsiyon", "100 g", "kcal", "protein", "yağ", "karbonhidrat", "g", "Siparişe özel", "Bu müşteri için taze ürünlerden hazırlarız, stokta tutmayız.", "İkram sos"],
+    en: ["Portion", "Per 100 g", "kcal", "protein", "fat", "carbs", "g", "Made to order", "Made from fresh ingredients for this client. Nothing is kept in stock.", "Included dressing"]
+  }[lang] || [];
+  const line = (kcal, protein, fat, carbs) =>
+    `${kcal} ${labels[2]} · ${labels[3]} ${protein} ${labels[6]} · ${labels[4]} ${fat} ${labels[6]} · ${labels[5]} ${carbs} ${labels[6]}`;
+  const freshLabel = product.fitShelf === "salad"
+    ? { ru: "Только под заказ", ua: "Тільки під замовлення", tr: "Yalnızca siparişe özel", en: "Made to order only" }[lang]
+    : labels[7];
+  const freshText = product.fitShelf === "salad"
+    ? { ru: "Собираем из свежих продуктов для каждого клиента в день доставки.", ua: "Збираємо зі свіжих продуктів для кожного клієнта в день доставки.", tr: "Her müşteri için teslimat günü taze ürünlerden hazırlarız.", en: "Prepared from fresh ingredients for each client on the delivery day." }[lang]
+    : labels[8];
+  const fresh = product.madeToOrder ? `<p><strong>${seo.escapeHtml(freshLabel)}.</strong> ${seo.escapeHtml(freshText)}</p>` : "";
+  const portion = scale ? `<p><strong>${seo.escapeHtml(labels[0])} ${grams} ${labels[6]}.</strong> ${seo.escapeHtml(line(round(n.kcal), round(n.protein), round(n.fat), round(n.carbs)))}</p>` : "";
+  const per = `<p><strong>${seo.escapeHtml(labels[1])}.</strong> ${seo.escapeHtml(line(n.kcal, n.protein, n.fat, n.carbs))}</p>`;
+  const dressing = seo.pick(product.includedDressing, lang);
+  const namedSauce = dressing && !/уже заправ|заправлений|already dressed|zeytinyağı ile hazır/i.test(dressing);
+  const dressingLabel = namedSauce ? includedSauceLabel(lang) : labels[9];
+  const included = dressing ? `<p><strong>${seo.escapeHtml(dressingLabel)}.</strong> ${seo.escapeHtml(dressing)}</p>` : "";
+  return fresh + portion + per + included;
+}
+
 function productMain(product, category, lang) {
   const info = seo.productSeo(product, lang, category);
   const img = `/${String((product.images && product.images[0]) || product.thumbnail || "images/brand/card.webp").replace(/^\/+/, "")}`;
@@ -107,6 +154,7 @@ function productMain(product, category, lang) {
     if (!text) return "";
     return `<p>${seo.escapeHtml(text)}</p>`;
   }).join("");
+  const nutrition = nutritionBlock(product, lang);
   return {
     html: `${trail.html}
     ${catLink ? `<p class="meta">${catLink}</p>` : ""}
@@ -117,27 +165,106 @@ function productMain(product, category, lang) {
         <p class="desc">${seo.escapeHtml(seo.pick(product.description, lang))}</p>
         ${price}
         <p><a class="btn btn-secondary" href="${seo.pagePath("home", "", lang)}#menu">${seo.escapeHtml(seo.HOME.catalog[lang])}</a></p>
-        <div class="product-facts">${facts}</div>
+        <div class="product-facts">${nutrition}${facts}</div>
       </div>
     </div>`,
     crumbLd: trail.data
   };
 }
 
-function categoryMain(category, products, lang) {
+function joinedText(field) {
+  if (!field) return "";
+  if (typeof field === "string") return field;
+  return Object.values(field).filter(Boolean).join(" ");
+}
+
+function fitTags(product) {
+  const blob = [product.name, product.ingredients, product.includedDressing, product.description]
+    .map(joinedText)
+    .join(" ")
+    .toLocaleLowerCase()
+    .replace(/ё/g, "е");
+  const tags = [];
+  if (/тунец|тунець|tuna|ton bal/.test(blob)) tags.push("tuna");
+  if (/индей|індич|\bturkey\b|(?:^|[^a-z])hindi(?:[^a-z]|$)/.test(blob)) tags.push("turkey");
+  if (/фета|feta|beyaz peynir/.test(blob)) tags.push("feta");
+  if (/авокадо|avocado|avokado/.test(blob)) tags.push("avocado");
+  if (/орех|горіх|кедр|кеш|миндал|мигдал|фундук|fındık|fıstık|fistik|ceviz|çam|walnut|almond|cashew|hazelnut|pine nut/.test(blob)) tags.push("nuts");
+  return tags.join(" ");
+}
+
+function portionNumbers(product) {
+  const n = product.nutrition || {};
+  const grams = Number(product.nutritionGrams || product.weight) || 0;
+  const scale = grams > 0 ? grams / 100 : 0;
+  const round = (value) => Math.round((Number(value) || 0) * scale);
+  return { kcal: scale ? round(n.kcal) : 0, protein: scale ? round(n.protein) : 0 };
+}
+
+function fitSearchText(product, lang) {
+  return [product.name, product.ingredients, product.description, product.includedDressing]
+    .map((field) => seo.pick(field, lang))
+    .filter(Boolean)
+    .join(" ");
+}
+
+function fitTools(lang, appSource) {
+  const text = (key) => seo.escapeHtml(uiString(appSource, key, lang));
+  const chips = [
+    ["all", "all"],
+    ["tuna", "fit_chip_tuna"],
+    ["turkey", "fit_chip_turkey"],
+    ["feta", "fit_chip_feta"],
+    ["avocado", "fit_chip_avocado"],
+    ["nuts", "fit_chip_nuts"],
+    ["none", "fit_chip_none"],
+    ["kcal", "fit_chip_kcal"]
+  ];
+  const chipHtml = chips.map(([id, key], index) => {
+    const label = id === "all" ? text("all") : text(key);
+    return `<button type="button" class="filter-btn${index === 0 ? " active" : ""}" data-chip="${id}">${label}</button>`;
+  }).join("");
+  return `<div class="catalog-bar">
+          <div class="catalog-sort" id="fit-sort">
+            <button type="button" class="sort-btn" id="fit-sort-btn" aria-expanded="false" aria-haspopup="listbox" aria-controls="fit-sort-menu">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 15V5M8 5 5 8M8 5l3 3M16 9v10M16 19l3-3M16 19l-3-3"/></svg>
+              <span id="fit-sort-label">${text("label")}</span>
+              <svg class="sort-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="sort-menu" id="fit-sort-menu" role="listbox" hidden></div>
+          </div>
+          <div class="catalog-search">
+            <label>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+              <input class="allow-copy" id="fit-search" type="search" name="q" maxlength="80" autocomplete="off" enterkeyhint="search" placeholder="${text("fit_search_ph")}" aria-label="${text("fit_search")}" aria-controls="fit-grid">
+            </label>
+            <button type="button" class="catalog-search-clear" id="fit-search-clear" hidden aria-label="${text("clear")}">×</button>
+          </div>
+        </div>
+        <div class="filters" id="fit-tools">${chipHtml}</div>`;
+}
+
+function categoryMain(category, products, lang, appSource) {
   const info = seo.categorySeo(category, lang);
   const trail = crumbs(lang, [{ name: info.name, url: seo.absolute(seo.pagePath("category", category.id, lang)) }]);
+  const fit = category.id === "fit";
   const cards = products.map((product) => {
     const name = seo.pick(product.name, lang) || seo.pick(product.name, "ru");
     const desc = seo.pick(product.description, lang);
     const img = `/${String((product.thumbnail || (product.images && product.images[0]) || "images/brand/card.webp")).replace(/^\/+/, "")}`;
-    return `<article class="product-card">
+    const numbers = portionNumbers(product);
+    const attrs = fit
+      ? ` data-fit-card data-order="${Number(product.order) || 0}" data-price="${Number(product.price) || 0}" data-kcal="${numbers.kcal}" data-protein="${numbers.protein}" data-name="${seo.escapeHtml(name)}" data-search="${seo.escapeHtml(fitSearchText(product, lang))}" data-tags="${fitTags(product)}"`
+      : "";
+    return `<article class="product-card"${attrs}>
       <a class="thumb" href="${seo.pagePath("product", product.id, lang)}"><img src="${seo.escapeHtml(img)}" alt="${seo.escapeHtml(name)}" width="400" height="400">${saleMark(product, lang)}</a>
-      <div class="body"><a href="${seo.pagePath("product", product.id, lang)}"><h2>${seo.escapeHtml(name)}</h2></a><p class="desc">${seo.escapeHtml(desc)}</p></div>
+      <div class="body"><a href="${seo.pagePath("product", product.id, lang)}"><h2>${seo.escapeHtml(name)}</h2></a><p class="desc">${seo.escapeHtml(desc)}</p>${includedSauceHtml(product, lang)}</div>
     </article>`;
   }).join("");
+  const tools = fit ? fitTools(lang, appSource) : "";
+  const gridId = fit ? ' id="fit-grid"' : "";
   return {
-    html: `${trail.html}<h1>${seo.escapeHtml(info.name)}</h1><p class="desc">${seo.escapeHtml(info.description)}</p><div class="product-grid">${cards}</div>`,
+    html: `${trail.html}<h1>${seo.escapeHtml(info.name)}</h1><p class="desc">${seo.escapeHtml(info.description)}</p>${tools}<div class="product-grid"${gridId}>${cards}</div>`,
     crumbLd: trail.data
   };
 }
@@ -318,13 +445,14 @@ function build() {
     for (const category of enabledCategories) {
       const items = visible.filter((product) => product.categoryId === category.id);
       const info = seo.categorySeo(category, lang);
-      const body = categoryMain(category, items, lang);
+      const body = categoryMain(category, items, lang, appSource);
       const html = shell({
         lang,
         head: seo.metaBlock(info, "category", category.id, `${seo.ORIGIN}/images/brand/og.jpg`),
         main: body.html,
         jsonld: [seo.categoryJsonLd(category, lang, items), body.crumbLd],
-        logo: headerLogo
+        logo: headerLogo,
+        extraScripts: category.id === "fit" ? '<script src="/js/fit-catalog.js?v=2"></script>' : ""
       });
       const rel = seo.pagePath("category", category.id, lang).replace(/^\//, "") + "index.html";
       write(rel, html);

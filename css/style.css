@@ -222,16 +222,40 @@ textarea {
 .logo {
   display: flex;
   align-items: center;
+  flex: 0 0 auto;
   gap: 0.55rem;
+  min-width: 0;
+  max-width: min(168px, 42vw);
   font-family: var(--font-display);
   font-size: 1.45rem;
   font-weight: 600;
 }
 
 .logo-img {
-  height: 48px;
+  height: auto;
   width: auto;
+  max-height: 44px;
+  max-width: 100%;
   display: block;
+}
+
+@media (max-width: 767px) {
+  .header-inner {
+    flex-wrap: wrap;
+    row-gap: 0.2rem;
+    padding-top: 0.35rem;
+    padding-bottom: 0.3rem;
+  }
+
+  .logo {
+    flex: 1 0 100%;
+    max-width: 100%;
+  }
+
+  .logo-img {
+    max-height: 52px;
+    max-width: min(300px, 86vw);
+  }
 }
 
 .logo-mark {
@@ -1008,6 +1032,13 @@ textarea {
   overflow: hidden;
 }
 
+.product-card .included-sauce {
+  margin: 0;
+  color: var(--ink);
+  font-size: 0.82rem;
+  line-height: 1.35;
+}
+
 .product-meta {
   margin-top: auto;
   display: flex;
@@ -1422,6 +1453,14 @@ textarea {
   padding: 1.5rem 0 3rem;
 }
 
+.product-page .catalog-bar {
+  margin-top: 1rem;
+}
+
+.product-card[hidden] {
+  display: none !important;
+}
+
 .back-link {
   display: inline-flex;
   align-items: center;
@@ -1448,6 +1487,28 @@ textarea {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+.product-shots {
+  display: flex;
+  gap: 0.45rem;
+  margin-top: 0.55rem;
+}
+
+.product-shot {
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--cream-deep);
+  cursor: pointer;
+}
+
+.product-shot img {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  display: block;
 }
 
 .product-info h1 {
@@ -1578,6 +1639,31 @@ textarea {
   }
 }
 
+@media (min-width: 768px) and (max-width: 1199px) {
+  .nav-desktop {
+    gap: 0.7rem;
+    font-size: 0.84rem;
+  }
+
+  .logo {
+    max-width: 132px;
+  }
+
+  .logo-img {
+    max-height: 36px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .logo {
+    max-width: 320px;
+  }
+
+  .logo-img {
+    max-height: 62px;
+  }
+}
+
 @media (min-width: 1024px) {
   .hero-grid {
     width: min(1280px, calc(100% - 2rem));
@@ -1656,16 +1742,25 @@ body.has-cart .site-footer {
 }
 
 .cart-add-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
   border: 0;
   background: var(--olive);
   color: var(--white);
   border-radius: 999px;
-  padding: 0.48rem 0.9rem;
+  padding: 0.48rem 0.85rem;
   font-size: 0.78rem;
   font-weight: 700;
   cursor: pointer;
   white-space: nowrap;
   transition: background 0.2s, transform 0.2s var(--ease);
+}
+
+.cart-add-icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
 }
 
 .cart-add-btn:hover {
@@ -1707,8 +1802,14 @@ body.has-cart .site-footer {
 }
 
 .cart-controls.is-lg .cart-add-btn {
+  gap: 0.45rem;
   padding: 0.85rem 1.45rem;
   font-size: 1rem;
+}
+
+.cart-controls.is-lg .cart-add-icon {
+  width: 16px;
+  height: 16px;
 }
 
 .cart-controls.is-lg .cart-step {

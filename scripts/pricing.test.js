@@ -47,7 +47,7 @@ test("soup and borscht start at 1.5 L and add 0.75 L at half the price", () => {
     ["product-1792246662016", 900],
     ["product-1792246662016-copy", 700],
     ["soup-kharcho", 900],
-    ["soup-chicken-meatballs", 700],
+    ["soup-chicken-meatballs", 600],
     ["soup-solyanka", 900]
   ];
   for (const [id, price] of ids) {

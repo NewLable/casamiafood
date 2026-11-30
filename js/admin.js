@@ -734,9 +734,33 @@ function productCardHtml(p) {
       <div class="check"><input type="checkbox" name="sale" id="sale-${p.id}" ${p.badges.sale ? "checked" : ""}><label for="sale-${p.id}">Акция</label></div>
       <div class="check"><input type="checkbox" name="inStock" id="stock-${p.id}" ${p.inStock ? "checked" : ""}><label for="stock-${p.id}">В наличии</label></div>
       <div class="check"><input type="checkbox" name="hidden" id="hid-${p.id}" ${p.available ? "" : "checked"}><label for="hid-${p.id}">Скрыт</label></div>
+      <div class="check"><input type="checkbox" name="madeToOrder" id="fresh-${p.id}" ${p.madeToOrder ? "checked" : ""}><label for="fresh-${p.id}">Только под заказ</label></div>
     </div>
     <details class="seo-fold">
-      <summary>SEO Title и Description</summary>
+      <summary>FIT и КБЖУ</summary>
+      <div class="grid-2">
+        <div><label>Полка FIT</label>
+          <select name="fitShelf">
+            <option value="" ${!p.fitShelf ? "selected" : ""}>не относится к FIT</option>
+            <option value="salad" ${p.fitShelf === "salad" ? "selected" : ""}>Салат</option>
+            <option value="smoothie" ${p.fitShelf === "smoothie" ? "selected" : ""}>Смузи</option>
+            <option value="candy" ${p.fitShelf === "candy" ? "selected" : ""}>Конфеты</option>
+            <option value="dressing" ${p.fitShelf === "dressing" ? "selected" : ""}>Заправка</option>
+          </select>
+        </div>
+      </div>
+      <p class="hint">КБЖУ на 100 г. Порция на сайте считается из поля «Вес».</p>
+      <div class="grid-2">
+        <div><label>Ккал / 100 г</label><input type="number" name="kcal" min="0" step="1" value="${nutritionValue(p, "kcal")}"></div>
+        <div><label>Белки / 100 г</label><input type="number" name="protein" min="0" step="0.1" value="${nutritionValue(p, "protein")}"></div>
+        <div><label>Жиры / 100 г</label><input type="number" name="fat" min="0" step="0.1" value="${nutritionValue(p, "fat")}"></div>
+        <div><label>Углеводы / 100 г</label><input type="number" name="carbs" min="0" step="0.1" value="${nutritionValue(p, "carbs")}"></div>
+      </div>
+      ${I.blockHtml("Заправка в комплекте", "includedDressing", I.ensureI18n(p.includedDressing))}
+    </details>
+    <details class="seo-fold">
+      <summary>Реклама и поиск — Title и Description</summary>
+      <p class="hint">Четыре языка. Эти строки попадают в сниппет поисковика и в рекламное превью. Пустое поле заполнится само.</p>
       ${I.blockHtml("SEO Title — пустое поле заполнится само", "seo-title", p.seo.title)}
       ${I.blockHtml("SEO Description — пустое поле заполнится само", "seo-desc", p.seo.description, { multiline: true, rows: 2 })}
       <div class="seo-preview" data-seo-preview>${seoPreviewHtml(p, "product")}</div>
@@ -774,6 +798,27 @@ function readProductCard(card) {
   p.seo = p.seo || { title: I.emptyI18n(), description: I.emptyI18n() };
   p.seo.title = I.readFrom(card, "seo-title");
   p.seo.description = I.readFrom(card, "seo-desc");
+  const shelf = card.querySelector('[name="fitShelf"]')?.value || "";
+  if (shelf) p.fitShelf = shelf;
+  else delete p.fitShelf;
+  if (card.querySelector('[name="madeToOrder"]')?.checked) p.madeToOrder = true;
+  else delete p.madeToOrder;
+  const nutrition = {
+    kcal: Number(card.querySelector('[name="kcal"]')?.value) || 0,
+    protein: Number(card.querySelector('[name="protein"]')?.value) || 0,
+    fat: Number(card.querySelector('[name="fat"]')?.value) || 0,
+    carbs: Number(card.querySelector('[name="carbs"]')?.value) || 0
+  };
+  if (shelf || Object.values(nutrition).some((value) => value > 0)) p.nutrition = nutrition;
+  else delete p.nutrition;
+  const dressing = I.readFrom(card, "includedDressing");
+  if (Object.values(dressing).some((value) => String(value || "").trim())) p.includedDressing = dressing;
+  else delete p.includedDressing;
+}
+
+function nutritionValue(product, key) {
+  const value = Number(product.nutrition && product.nutrition[key]);
+  return value > 0 ? String(value) : "";
 }
 
 function onProductInput(e) {
@@ -1274,8 +1319,8 @@ function renderSettingsForm() {
       ${I.blockHtml("Финальная фраза", "about-close", s.about.closing, { multiline: true, rows: 2 })}
     </div>
     <div class="section-card">
-      <h2>Поиск (SEO)</h2>
-      <p class="hint" style="margin-top:0">Уникальные Title и Description для каждой языковой версии. Поисковики читают их в сниппете.</p>
+      <h2>Поиск и реклама</h2>
+      <p class="hint" style="margin-top:0">Title и Description для каждого языка. Их читают поисковики в сниппете и рекламные превью ссылки. У товаров и категорий FIT те же четыре строки внутри карточки.</p>
       ${I.blockHtml("Title вкладки", "seo-title", s.seo.title)}
       ${I.blockHtml("Description", "seo-desc", s.seo.description, { multiline: true, rows: 3 })}
     </div>

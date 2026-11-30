@@ -3,5 +3,7 @@ Allow: /
 Disallow: /admin.html
 Disallow: /owner-guide.html
 Disallow: /docs/
+Disallow: /fit-preview.html
+Disallow: /fit-product.html
 
 Sitemap: https://casamiafood.vip/sitemap.xml

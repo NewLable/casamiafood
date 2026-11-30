@@ -113,7 +113,32 @@ const CasaMia = (() => {
         ua: "Нічого не знайшлося. Спробуйте іншу назву або категорію «Усі».",
         tr: "Sonuç yok. Başka bir ad deneyin veya «Tümü» kategorisini seçin.",
         en: "Nothing found. Try another name or the All category."
-      }
+      },
+      fit_search: { ru: "Поиск", ua: "Пошук", tr: "Arama", en: "Search" },
+      fit_search_ph: {
+        ru: "По названию и составу",
+        ua: "За назвою і складом",
+        tr: "Ada ve içeriğe göre",
+        en: "By name and ingredients"
+      },
+      fit_empty: {
+        ru: "Ничего не нашлось. Попробуйте другое название, состав или калории.",
+        ua: "Нічого не знайшлося. Спробуйте іншу назву, склад або калорії.",
+        tr: "Sonuç yok. Başka bir ad, içerik veya kalori deneyin.",
+        en: "Nothing found. Try another name, ingredient or calorie range."
+      },
+      fit_sort_name: { ru: "По названию", ua: "За назвою", tr: "Ada göre", en: "By name" },
+      fit_sort_name_za: { ru: "По названию, Я–А", ua: "За назвою, Я–А", tr: "Ada göre, Z–A", en: "By name, Z–A" },
+      fit_sort_kcal: { ru: "Меньше калорий", ua: "Менше калорій", tr: "Daha az kalori", en: "Fewer calories" },
+      fit_sort_kcal_more: { ru: "Больше калорий", ua: "Більше калорій", tr: "Daha çok kalori", en: "More calories" },
+      fit_sort_protein: { ru: "Больше белка", ua: "Більше білка", tr: "Daha çok protein", en: "More protein" },
+      fit_chip_tuna: { ru: "Тунец", ua: "Тунець", tr: "Ton balığı", en: "Tuna" },
+      fit_chip_turkey: { ru: "Индейка", ua: "Індичка", tr: "Hindi", en: "Turkey" },
+      fit_chip_feta: { ru: "Фета", ua: "Фета", tr: "Beyaz peynir", en: "Feta" },
+      fit_chip_avocado: { ru: "Авокадо", ua: "Авокадо", tr: "Avokado", en: "Avocado" },
+      fit_chip_nuts: { ru: "Орехи", ua: "Горіхи", tr: "Kuruyemiş", en: "Nuts" },
+      fit_chip_none: { ru: "Без орехов", ua: "Без горіхів", tr: "Kuruyemişsiz", en: "No nuts" },
+      fit_chip_kcal: { ru: "до 550 ккал", ua: "до 550 ккал", tr: "550 kcal'e kadar", en: "Up to 550 kcal" }
     },
     why_title: { ru: "Почему Casa Mia?", ua: "Чому Casa Mia?", tr: "Neden Casa Mia?", en: "Why Casa Mia?" },
     gallery_title: { ru: "Наша кухня", ua: "Наша кухня", tr: "Mutfağımız", en: "Our kitchen" },
@@ -143,6 +168,29 @@ const CasaMia = (() => {
     },
     thanks: { ru: "Спасибо, что вы с нами!", ua: "Дякуємо, що ви з нами!", tr: "Bizimle olduğunuz için teşekkürler!", en: "Thanks for being with us!" },
     ingredients: { ru: "Состав", ua: "Склад", tr: "İçindekiler", en: "Ingredients" },
+    grams: { ru: "г", ua: "г", tr: "g", en: "g" },
+    kcal: { ru: "ккал", ua: "ккал", tr: "kcal", en: "kcal" },
+    protein: { ru: "белки", ua: "білки", tr: "protein", en: "protein" },
+    fat: { ru: "жиры", ua: "жири", tr: "yağ", en: "fat" },
+    carb: { ru: "углеводы", ua: "вуглеводи", tr: "karbonhidrat", en: "carbs" },
+    nutrition_portion: { ru: "Порция", ua: "Порція", tr: "Porsiyon", en: "Portion" },
+    nutrition_100: { ru: "На 100 г", ua: "На 100 г", tr: "100 g", en: "Per 100 g" },
+    made_to_order: { ru: "Под заказ", ua: "Під замовлення", tr: "Siparişe özel", en: "Made to order" },
+    made_to_order_text: {
+      ru: "Собираем из свежих продуктов для этого клиента и ничего не храним.",
+      ua: "Збираємо зі свіжих продуктів для цього клієнта і нічого не зберігаємо.",
+      tr: "Bu müşteri için taze ürünlerden hazırlarız, stokta tutmayız.",
+      en: "Made from fresh ingredients for this client. Nothing is kept in stock."
+    },
+    fit_salad_order: { ru: "Только под заказ", ua: "Тільки під замовлення", tr: "Yalnızca siparişe özel", en: "Made to order only" },
+    fit_salad_order_text: {
+      ru: "Собираем из свежих продуктов для каждого клиента в день доставки.",
+      ua: "Збираємо зі свіжих продуктів для кожного клієнта в день доставки.",
+      tr: "Her müşteri için teslimat günü taze ürünlerden hazırlarız.",
+      en: "Prepared from fresh ingredients for each client on the delivery day."
+    },
+    included_dressing: { ru: "В комплекте", ua: "У комплекті", tr: "İkram sos", en: "Included dressing" },
+    included_dressing_sauce: { ru: "В комплекте заправка", ua: "У комплекті заправка", tr: "Dahil sos", en: "Included dressing" },
     how_cook: { ru: "Как приготовить", ua: "Як приготувати", tr: "Nasıl pişirilir", en: "How to cook" },
     serve: { ru: "С чем подавать", ua: "З чим подавати", tr: "Yanında ne gider", en: "Serve with" },
     order_more: { ru: "Заказать ещё", ua: "Замовити ще", tr: "Tekrar sipariş ver", en: "Order again" },
@@ -707,7 +755,7 @@ const CasaMia = (() => {
     const [p, c, s, revRes, galleryRes] = await Promise.all([
       fetch(`${base}data/products.json`).then((r) => r.json()),
       fetch(`${base}data/categories.json`).then((r) => r.json()),
-      fetch(`${base}data/settings.json`).then((r) => r.json()),
+      fetch(`${base}data/settings.json?v=2`).then((r) => r.json()),
       fetch(`${base}data/reviews.json`).then((r) => (r.ok ? r.json() : [])).catch(() => []),
       fetch(`${base}data/gallery.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null)
     ]);
@@ -752,6 +800,12 @@ const CasaMia = (() => {
     return `<span class="sale-mark">${t("sale")}</span>`;
   }
 
+  function includedSauceHtml(product) {
+    const dressing = localized(product.includedDressing);
+    if (!dressing || /уже заправ|заправлений|already dressed|zeytinyağı ile hazır/i.test(dressing)) return "";
+    return `<p class="included-sauce">${t("included_dressing_sauce")} ${dressing}</p>`;
+  }
+
   function productCard(product) {
     const href = productHref(product.id);
     const img = mediaUrl(product.thumbnail || product.images?.[0]);
@@ -771,6 +825,7 @@ const CasaMia = (() => {
         <div class="body">
           <a href="${href}"><h3>${localized(product.name)}</h3></a>
           <p class="desc">${localized(product.description)}</p>
+          ${includedSauceHtml(product)}
           <div class="product-meta">
             <div>
               <div class="price">${formatPrice(product)}</div>
