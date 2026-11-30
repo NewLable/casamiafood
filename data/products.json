@@ -2080,10 +2080,10 @@
     "categoryId": "salads",
     "order": 300,
     "name": {
-      "ru": "Салат «Оливье»",
-      "ua": "Салат «Олів'є»",
-      "tr": "Olivye salatası",
-      "en": "Olivier salad"
+      "ru": "Оливье классический",
+      "ua": "Олів'є класичний",
+      "tr": "Klasik Olivye",
+      "en": "Classic Olivier"
     },
     "description": {
       "ru": "С колбасой",

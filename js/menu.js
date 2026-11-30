@@ -377,11 +377,28 @@ function renderCatalog(categoryId, options = {}) {
     grid.innerHTML = `<p class="catalog-empty">${CasaMia.t("sort.empty")}</p>`;
     return;
   }
-  grid.innerHTML = list.map((p, i) => {
-    const card = CasaMia.productCard(p);
-    const delay = animate ? ` style="animation-delay:${Math.min(i, 12) * 40}ms"` : ` style="animation:none"`;
+  const cardHtml = (product, index) => {
+    const card = CasaMia.productCard(product);
+    const delay = animate ? ` style="animation-delay:${Math.min(index, 12) * 40}ms"` : ` style="animation:none"`;
     return card.replace('class="product-card"', `class="product-card"${delay}`);
-  }).join("");
+  };
+  if (categoryId === "fit" && currentSort === "menu") {
+    const shelves = ["salad", "smoothie", "candy", "dressing"];
+    const html = [];
+    let index = 0;
+    shelves.forEach((shelf) => {
+      const group = list.filter((product) => product.fitShelf === shelf);
+      if (!group.length) return;
+      html.push(`<h2 class="fit-shelf-title">${CasaMia.t(`sort.fit_chip_${shelf}`)}</h2>`);
+      group.forEach((product) => html.push(cardHtml(product, index++)));
+    });
+    list.filter((product) => !shelves.includes(product.fitShelf)).forEach((product) => {
+      html.push(cardHtml(product, index++));
+    });
+    grid.innerHTML = html.join("");
+    return;
+  }
+  grid.innerHTML = list.map((product, index) => cardHtml(product, index)).join("");
 }
 
 function renderHits() {

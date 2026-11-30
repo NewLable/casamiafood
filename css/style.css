@@ -93,7 +93,7 @@
   --radius-sm: 12px;
   --font-display: "Cormorant Garamond", Georgia, serif;
   --font-body: "Manrope", system-ui, sans-serif;
-  --header-h: 68px;
+  --header-h: 84px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -222,10 +222,10 @@ textarea {
 .logo {
   display: flex;
   align-items: center;
-  flex: 1 1 240px;
+  flex: 1 1 280px;
   gap: 0.55rem;
   min-width: 0;
-  max-width: 300px;
+  max-width: 320px;
   font-family: var(--font-display);
   font-size: 1.45rem;
   font-weight: 600;
@@ -234,12 +234,16 @@ textarea {
 .logo-img {
   height: auto;
   width: auto;
-  max-height: 58px;
+  max-height: 72px;
   max-width: 100%;
   display: block;
 }
 
 @media (max-width: 767px) {
+  :root {
+    --header-h: 68px;
+  }
+
   .header-inner {
     flex-wrap: nowrap;
     gap: 0.4rem;
@@ -257,9 +261,8 @@ textarea {
     min-width: 0;
   }
 
-  .lang-switch button {
-    padding: 0.16rem 0.28rem;
-    font-size: 0.68rem;
+  .logo-img {
+    max-height: 52px;
   }
 
   .icon-link,
@@ -322,6 +325,68 @@ textarea {
   background: var(--cream-deep);
   border-radius: 999px;
   padding: 0.18rem;
+}
+
+.lang-current {
+  display: none;
+}
+
+.lang-menu {
+  display: contents;
+}
+
+@media (max-width: 767px) {
+  .lang-switch {
+    position: relative;
+    background: transparent;
+    padding: 0;
+    gap: 0;
+  }
+
+  .lang-switch .lang-current {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: var(--cream-deep);
+    color: var(--olive);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .lang-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 0.35rem);
+    right: 0;
+    z-index: 6;
+    min-width: 4.8rem;
+    flex-direction: column;
+    gap: 0.1rem;
+    padding: 0.28rem;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+  }
+
+  .lang-switch.is-open .lang-menu {
+    display: flex;
+  }
+
+  .lang-menu button {
+    padding: 0.42rem 0.6rem;
+    border-radius: 8px;
+    text-align: left;
+    font-size: 0.75rem;
+  }
 }
 
 .lang-switch button {
@@ -929,6 +994,22 @@ textarea {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 0.9rem;
+}
+
+.fit-shelf-title {
+  grid-column: 1 / -1;
+  margin: 0.85rem 0 0;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.product-grid > .fit-shelf-title:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
 }
 
 .product-card {

@@ -122,17 +122,37 @@
       button.setAttribute("aria-expanded", "false");
     }
 
+    const SHELVES = ["salad", "smoothie", "candy", "dressing"];
+
+    function shelfOf(card) {
+      return SHELVES.includes(card.dataset.shelf) ? card.dataset.shelf : "";
+    }
+
     function apply() {
+      grid.querySelectorAll(".fit-shelf-title").forEach((title) => title.remove());
       const cards = [...grid.querySelectorAll("[data-fit-card]")];
-      cards.sort(compare);
-      let shown = 0;
       cards.forEach((card) => {
-        const ok = matches(card);
-        card.hidden = !ok;
-        if (ok) shown += 1;
-        grid.appendChild(card);
+        card.hidden = !matches(card);
       });
-      empty.hidden = shown > 0;
+      const shown = cards.filter((card) => !card.hidden);
+      if (sort === "menu") {
+        shown.sort((a, b) => num(a, "order") - num(b, "order") || byName(a, b));
+        SHELVES.forEach((shelf) => {
+          const group = shown.filter((card) => shelfOf(card) === shelf);
+          if (!group.length) return;
+          const title = document.createElement("h2");
+          title.className = "fit-shelf-title";
+          title.textContent = CasaMia.t(`sort.fit_chip_${shelf}`);
+          grid.appendChild(title);
+          group.forEach((card) => grid.appendChild(card));
+        });
+        shown.filter((card) => !shelfOf(card)).forEach((card) => grid.appendChild(card));
+      } else {
+        cards.sort(compare);
+        cards.forEach((card) => grid.appendChild(card));
+      }
+      if (sort === "menu") cards.filter((card) => card.hidden).forEach((card) => grid.appendChild(card));
+      empty.hidden = shown.length > 0;
       grid.appendChild(empty);
       if (clear) clear.hidden = !query.trim();
     }

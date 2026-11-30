@@ -704,10 +704,22 @@ const CasaMia = (() => {
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       el.textContent = t(el.dataset.i18n);
     });
-    document.querySelectorAll(".lang-switch button").forEach((btn) => {
+    document.querySelectorAll(".lang-switch button[data-lang]").forEach((btn) => {
       const active = btn.dataset.lang === lang;
       btn.classList.toggle("active", active);
       btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+    document.querySelectorAll(".lang-switch").forEach((wrap) => {
+      const current = wrap.querySelector(".lang-current");
+      const active = wrap.querySelector("button.active");
+      if (current && active) current.textContent = active.textContent.trim();
+    });
+  }
+
+  function closeLangMenus() {
+    document.querySelectorAll(".lang-switch.is-open").forEach((wrap) => {
+      wrap.classList.remove("is-open");
+      wrap.querySelector(".lang-current")?.setAttribute("aria-expanded", "false");
     });
   }
 
@@ -765,7 +777,7 @@ const CasaMia = (() => {
     const [p, c, s, revRes, galleryRes] = await Promise.all([
       fetch(`${base}data/products.json`).then((r) => r.json()),
       fetch(`${base}data/categories.json`).then((r) => r.json()),
-      fetch(`${base}data/settings.json?v=2`).then((r) => r.json()),
+      fetch(`${base}data/settings.json?v=3`).then((r) => r.json()),
       fetch(`${base}data/reviews.json`).then((r) => (r.ok ? r.json() : [])).catch(() => []),
       fetch(`${base}data/gallery.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null)
     ]);
@@ -854,8 +866,30 @@ const CasaMia = (() => {
     mobile?.querySelectorAll("a").forEach((a) =>
       a.addEventListener("click", () => mobile.classList.remove("open"))
     );
-    document.querySelectorAll(".lang-switch button").forEach((btn) => {
-      btn.addEventListener("click", () => setLang(btn.dataset.lang));
+    document.querySelectorAll(".lang-switch").forEach((wrap) => {
+      const current = wrap.querySelector(".lang-current");
+      const menu = wrap.querySelector(".lang-menu");
+      if (!current || !menu) return;
+      current.addEventListener("click", (event) => {
+        event.stopPropagation();
+        const open = !wrap.classList.contains("is-open");
+        closeLangMenus();
+        wrap.classList.toggle("is-open", open);
+        current.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+      menu.querySelectorAll("button[data-lang]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          closeLangMenus();
+          setLang(btn.dataset.lang);
+        });
+      });
+    });
+    document.addEventListener("click", (event) => {
+      if (event.target.closest(".lang-switch")) return;
+      closeLangMenus();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeLangMenus();
     });
     document.querySelectorAll("[data-wa-general]").forEach((el) => {
       el.href = waLink(t("general_msg"));
@@ -876,7 +910,15 @@ const CasaMia = (() => {
     const hero = mediaUrl(brand.heroImage || "images/brand/info.webp");
     const about = mediaUrl(brand.aboutImage || "images/brand/logo-big.webp");
     document.querySelectorAll(".logo-img").forEach((img) => {
-      img.src = header;
+      const next = header.includes("?") ? header : `${header}?v=4`;
+      img.src = next;
+      const applySize = () => {
+        if (!img.naturalWidth) return;
+        img.width = img.naturalWidth;
+        img.height = img.naturalHeight;
+      };
+      if (img.complete) applySize();
+      else img.addEventListener("load", applySize, { once: true });
     });
     document.querySelectorAll(".hero-logo").forEach((img) => {
       img.src = logo;

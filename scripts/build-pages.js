@@ -34,7 +34,7 @@ function shell({ lang, head, main, jsonld, attrs, logo, extraScripts }) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   ${head}
-  <link rel="stylesheet" href="/css/style.css?v=42">
+  <link rel="stylesheet" href="/css/style.css?v=50">
   <link rel="icon" href="/images/brand/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/images/brand/apple-touch.png">
   ${scripts}
@@ -43,15 +43,10 @@ function shell({ lang, head, main, jsonld, attrs, logo, extraScripts }) {
   <header class="site-header">
     <div class="container header-inner">
       <a class="logo" href="${seo.pagePath("home", "", lang)}" aria-label="Casa Mia">
-        <img class="logo-img" src="${seo.escapeHtml(logo || "/images/brand/logo-header-ny.webp")}" alt="Casa Mia" width="1831" height="420" decoding="async">
+        <img class="logo-img" src="${seo.escapeHtml(logo || "/images/brand/logo-header.webp")}?v=4" alt="Casa Mia" width="1200" height="319" decoding="async">
       </a>
       <div class="header-actions">
-        <div class="lang-switch" role="group" aria-label="Language">
-          <button type="button" data-lang="ru" lang="ru">RU</button>
-          <button type="button" data-lang="ua" lang="uk">UA</button>
-          <button type="button" data-lang="tr" lang="tr">TR</button>
-          <button type="button" data-lang="en" lang="en">EN</button>
-        </div>
+        ${langSwitch(lang)}
         <a class="icon-link" data-wa-general href="https://wa.me/905013381126" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
       </div>
     </div>
@@ -67,7 +62,7 @@ function shell({ lang, head, main, jsonld, attrs, logo, extraScripts }) {
   </footer>
   <script src="/js/seo.js?v=2"></script>
   <script src="/js/pricing.js?v=2"></script>
-  <script src="/js/app.js?v=27"></script>
+  <script src="/js/app.js?v=30"></script>
   <script src="/js/cart.js?v=22"></script>
   <script src="/js/product.js?v=8"></script>
   ${extraScripts || ""}
@@ -257,6 +252,16 @@ function fitTools(lang, appSource) {
         <div class="filters" id="fit-tools">${chipHtml}</div>`;
 }
 
+function langSwitch(lang) {
+  const labels = { ru: "RU", ua: "UA", tr: "TR", en: "EN" };
+  const htmlLang = { ru: "ru", ua: "uk", tr: "tr", en: "en" };
+  const buttons = Object.keys(labels).map((code) => {
+    const active = code === lang;
+    return `<button type="button" data-lang="${code}" lang="${htmlLang[code]}"${active ? ' class="active"' : ""} aria-pressed="${active ? "true" : "false"}">${labels[code]}</button>`;
+  }).join("");
+  return `<div class="lang-switch" role="group" aria-label="Language"><button type="button" class="lang-current" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">${labels[lang] || "RU"}</button><div class="lang-menu">${buttons}</div></div>`;
+}
+
 function categoryMain(category, products, lang, appSource) {
   const info = seo.categorySeo(category, lang);
   const trail = crumbs(lang, [{ name: info.name, url: seo.absolute(seo.pagePath("category", category.id, lang)) }]);
@@ -267,17 +272,30 @@ function categoryMain(category, products, lang, appSource) {
     const img = `/${String((product.thumbnail || (product.images && product.images[0]) || "images/brand/card.webp")).replace(/^\/+/, "")}`;
     const numbers = portionNumbers(product);
     const attrs = fit
-      ? ` data-fit-card data-order="${Number(product.order) || 0}" data-price="${Number(product.price) || 0}" data-kcal="${numbers.kcal}" data-protein="${numbers.protein}" data-name="${seo.escapeHtml(name)}" data-search="${seo.escapeHtml(fitSearchText(product, lang))}" data-tags="${fitTags(product)}"`
+      ? ` data-fit-card data-shelf="${seo.escapeHtml(product.fitShelf || "")}" data-order="${Number(product.order) || 0}" data-price="${Number(product.price) || 0}" data-kcal="${numbers.kcal}" data-protein="${numbers.protein}" data-name="${seo.escapeHtml(name)}" data-search="${seo.escapeHtml(fitSearchText(product, lang))}" data-tags="${fitTags(product)}"`
       : "";
     return `<article class="product-card"${attrs}>
       <a class="thumb" href="${seo.pagePath("product", product.id, lang)}"><img src="${seo.escapeHtml(img)}" alt="${seo.escapeHtml(name)}" width="400" height="400">${saleMark(product, lang)}</a>
       <div class="body"><a href="${seo.pagePath("product", product.id, lang)}"><h2>${seo.escapeHtml(name)}</h2></a><p class="desc">${seo.escapeHtml(desc)}</p>${includedSauceHtml(product, lang)}</div>
     </article>`;
-  }).join("");
+  });
+  const shelves = ["salad", "smoothie", "candy", "dressing"];
+  const shelfLabel = { salad: "fit_chip_salad", smoothie: "fit_chip_smoothie", candy: "fit_chip_candy", dressing: "fit_chip_dressing" };
+  const ordered = products
+    .map((product, index) => ({ product, card: cards[index] }))
+    .sort((a, b) => (Number(a.product.order) || 0) - (Number(b.product.order) || 0));
+  const cardsHtml = fit
+    ? shelves.map((shelf) => {
+        const group = ordered.filter((item) => item.product.fitShelf === shelf);
+        if (!group.length) return "";
+        const title = seo.escapeHtml(uiString(appSource, shelfLabel[shelf], lang));
+        return `<h2 class="fit-shelf-title">${title}</h2>${group.map((item) => item.card).join("")}`;
+      }).join("")
+    : cards.join("");
   const tools = fit ? fitTools(lang, appSource) : "";
   const gridId = fit ? ' id="fit-grid"' : "";
   return {
-    html: `${trail.html}<h1>${seo.escapeHtml(info.name)}</h1><p class="desc">${seo.escapeHtml(info.description)}</p>${tools}<div class="product-grid"${gridId}>${cards}</div>`,
+    html: `${trail.html}<h1>${seo.escapeHtml(info.name)}</h1><p class="desc">${seo.escapeHtml(info.description)}</p>${tools}<div class="product-grid"${gridId}>${cardsHtml}</div>`,
     crumbLd: trail.data
   };
 }
@@ -423,6 +441,7 @@ function applyLanguage(html, lang, settings, reviews, appSource, gallery) {
   const bits = [address, settings.contacts && settings.contacts.phone, settings.contacts && settings.contacts.email].filter(Boolean);
   page = page.replace(/(id="contact-extra"[^>]*>)[\s\S]*?(<\/span>)/, `$1${seo.escapeHtml(bits.join(" · "))}$2`);
   if (lang !== "ru") page = page.replace(/alt="Casa Mia[^"]*"/g, 'alt="Casa Mia"');
+  page = page.replace(/<div class="lang-switch" role="group" aria-label="Language">[\s\S]*?<\/div>\s*<\/div>/, langSwitch(lang));
   return page;
 }
 
@@ -465,7 +484,7 @@ function build() {
         main: body.html,
         jsonld: [seo.categoryJsonLd(category, lang, items), body.crumbLd],
         logo: headerLogo,
-        extraScripts: category.id === "fit" ? '<script src="/js/fit-catalog.js?v=3"></script>' : ""
+        extraScripts: category.id === "fit" ? '<script src="/js/fit-catalog.js?v=4"></script>' : ""
       });
       const rel = seo.pagePath("category", category.id, lang).replace(/^\//, "") + "index.html";
       write(rel, html);
