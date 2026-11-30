@@ -35,19 +35,65 @@ const SORT_OPTIONS = [
   { id: "price-asc", key: "sort.price_asc" },
   { id: "price-desc", key: "sort.price_desc" }
 ];
+const FIT_SORT_OPTIONS = [
+  SORT_OPTIONS[0],
+  SORT_OPTIONS[1],
+  SORT_OPTIONS[2],
+  { id: "kcal-asc", key: "sort.fit_sort_kcal" },
+  { id: "kcal-desc", key: "sort.fit_sort_kcal_more" },
+  { id: "protein-desc", key: "sort.fit_sort_protein" },
+  SORT_OPTIONS[3],
+  SORT_OPTIONS[4]
+];
+const FIT_CHIPS = [
+  ["all", "all"],
+  ["salad", "sort.fit_chip_salad"],
+  ["smoothie", "sort.fit_chip_smoothie"],
+  ["dressing", "sort.fit_chip_dressing"],
+  ["candy", "sort.fit_chip_candy"],
+  ["chicken", "sort.fit_chip_chicken"],
+  ["shrimp", "sort.fit_chip_shrimp"],
+  ["tuna", "sort.fit_chip_tuna"],
+  ["turkey", "sort.fit_chip_turkey"],
+  ["salmon", "sort.fit_chip_salmon"],
+  ["avocado", "sort.fit_chip_avocado"],
+  ["feta", "sort.fit_chip_feta"],
+  ["nuts", "sort.fit_chip_nuts"],
+  ["none", "sort.fit_chip_none"],
+  ["glutenfree", "sort.fit_chip_glutenfree"],
+  ["protein", "sort.fit_chip_protein"],
+  ["fiber", "sort.fit_chip_fiber"],
+  ["kcal", "sort.fit_chip_kcal"]
+];
+const FIT_CHIP_KEY = "casamia_fit_home_chip";
 
 let currentCategory = "all";
 let currentSort = readSort();
 let currentQuery = readQuery();
+let currentFitChip = readFitChip();
 let searchTimer = 0;
 let sortMenuOpen = false;
 let sortChromeBound = false;
 let searchBound = false;
 
+function readFitChip() {
+  try {
+    const saved = sessionStorage.getItem(FIT_CHIP_KEY) || "all";
+    return FIT_CHIPS.some((item) => item[0] === saved) ? saved : "all";
+  } catch {
+    return "all";
+  }
+}
+
+function sortOptions() {
+  return currentCategory === "fit" ? FIT_SORT_OPTIONS : SORT_OPTIONS;
+}
+
 function readSort() {
   try {
     const saved = sessionStorage.getItem(SORT_KEY);
-    if (SORT_OPTIONS.some((opt) => opt.id === saved)) return saved;
+    const pool = SORT_OPTIONS.concat(FIT_SORT_OPTIONS);
+    if (pool.some((opt) => opt.id === saved)) return saved;
   } catch {
     /* private mode */
   }
@@ -119,7 +165,13 @@ function sortProducts(list) {
   const items = list.slice();
   if (currentSort === "name-asc") items.sort(compareNames);
   else if (currentSort === "name-desc") items.sort((a, b) => compareNames(b, a));
-  else if (currentSort === "price-asc") {
+  else if (currentSort === "kcal-asc") {
+    items.sort((a, b) => CasaMia.fitPortion(a).kcal - CasaMia.fitPortion(b).kcal || compareNames(a, b));
+  } else if (currentSort === "kcal-desc") {
+    items.sort((a, b) => CasaMia.fitPortion(b).kcal - CasaMia.fitPortion(a).kcal || compareNames(a, b));
+  } else if (currentSort === "protein-desc") {
+    items.sort((a, b) => CasaMia.fitPortion(b).protein - CasaMia.fitPortion(a).protein || compareNames(a, b));
+  } else if (currentSort === "price-asc") {
     items.sort((a, b) => catalogPrice(a) - catalogPrice(b) || compareNames(a, b));
   } else if (currentSort === "price-desc") {
     items.sort((a, b) => catalogPrice(b) - catalogPrice(a) || compareNames(a, b));
@@ -160,7 +212,9 @@ function renderSort() {
   if (!wrap) return;
   sortMenuOpen = false;
   bindSortChrome();
-  const active = SORT_OPTIONS.find((opt) => opt.id === currentSort) || SORT_OPTIONS[0];
+  const options = sortOptions();
+  if (!options.some((opt) => opt.id === currentSort)) persistSort("menu");
+  const active = options.find((opt) => opt.id === currentSort) || options[0];
   const label = currentSort === "menu" ? CasaMia.t("sort.label") : CasaMia.t(active.key);
   wrap.innerHTML = `
     <button type="button" class="sort-btn${currentSort === "menu" ? "" : " is-on"}" id="sort-btn" aria-expanded="false" aria-haspopup="listbox" aria-controls="sort-menu">
@@ -169,7 +223,7 @@ function renderSort() {
       <svg class="sort-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
     </button>
     <div class="sort-menu" id="sort-menu" role="listbox" aria-label="${CasaMia.t("sort.label")}" hidden>
-      ${SORT_OPTIONS.map((opt) => `
+      ${options.map((opt) => `
         <button type="button" class="sort-option${opt.id === currentSort ? " is-active" : ""}" role="option" aria-selected="${opt.id === currentSort ? "true" : "false"}" data-sort="${opt.id}">${CasaMia.t(opt.key)}</button>
       `).join("")}
     </div>`;
@@ -259,6 +313,49 @@ function renderFilters(active = "all") {
       renderCatalog(btn.dataset.cat);
     });
   });
+  renderFitTools();
+  renderSort();
+}
+
+function matchesFitChip(product, chip) {
+  const tags = CasaMia.fitTags(product);
+  const listed = ["salad", "smoothie", "dressing", "candy", "chicken", "shrimp", "tuna", "turkey", "salmon", "feta", "avocado", "nuts", "protein", "fiber"];
+  if (listed.includes(chip)) return tags.includes(chip);
+  if (chip === "none") return !tags.includes("nuts");
+  if (chip === "glutenfree") return !tags.includes("gluten");
+  if (chip === "kcal") {
+    const kcal = CasaMia.fitPortion(product).kcal;
+    return kcal > 0 && kcal <= 400;
+  }
+  return true;
+}
+
+function renderFitTools() {
+  const wrap = document.getElementById("fit-home-tools");
+  if (!wrap) return;
+  if (currentCategory !== "fit") {
+    wrap.hidden = true;
+    wrap.innerHTML = "";
+    return;
+  }
+  wrap.hidden = false;
+  wrap.innerHTML = FIT_CHIPS.map(([id, key]) => {
+    const label = id === "all" ? CasaMia.t("all") : CasaMia.t(key);
+    return `<button type="button" class="filter-btn${id === currentFitChip ? " active" : ""}" data-fit-chip="${id}">${label}</button>`;
+  }).join("");
+  wrap.querySelectorAll("[data-fit-chip]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      currentFitChip = btn.dataset.fitChip;
+      try {
+        if (currentFitChip === "all") sessionStorage.removeItem(FIT_CHIP_KEY);
+        else sessionStorage.setItem(FIT_CHIP_KEY, currentFitChip);
+      } catch {
+        /* private mode */
+      }
+      renderFitTools();
+      renderCatalog("fit", { animate: false });
+    });
+  });
 }
 
 function renderCatalog(categoryId, options = {}) {
@@ -271,6 +368,9 @@ function renderCatalog(categoryId, options = {}) {
   }
   if (currentQuery.trim()) {
     list = list.filter((p) => matchesQuery(p, currentQuery));
+  }
+  if (categoryId === "fit" && currentFitChip !== "all") {
+    list = list.filter((p) => matchesFitChip(p, currentFitChip));
   }
   list = sortProducts(list);
   if (!list.length) {

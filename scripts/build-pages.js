@@ -67,7 +67,7 @@ function shell({ lang, head, main, jsonld, attrs, logo, extraScripts }) {
   </footer>
   <script src="/js/seo.js?v=2"></script>
   <script src="/js/pricing.js?v=2"></script>
-  <script src="/js/app.js?v=26"></script>
+  <script src="/js/app.js?v=27"></script>
   <script src="/js/cart.js?v=22"></script>
   <script src="/js/product.js?v=8"></script>
   ${extraScripts || ""}
@@ -179,17 +179,20 @@ function joinedText(field) {
 }
 
 function fitTags(product) {
-  const blob = [product.name, product.ingredients, product.includedDressing, product.description]
-    .map(joinedText)
-    .join(" ")
-    .toLocaleLowerCase()
-    .replace(/ё/g, "е");
+  const blob = joinedText(product.ingredients).toLocaleLowerCase().replace(/ё/g, "е");
   const tags = [];
+  if (["salad", "smoothie", "dressing", "candy"].includes(product.fitShelf)) tags.push(product.fitShelf);
   if (/тунец|тунець|tuna|ton bal/.test(blob)) tags.push("tuna");
-  if (/индей|індич|\bturkey\b|(?:^|[^a-z])hindi(?:[^a-z]|$)/.test(blob)) tags.push("turkey");
+  if (/индей|індич|\bturkey\b|\bhindi\b/.test(blob)) tags.push("turkey");
   if (/фета|feta|beyaz peynir/.test(blob)) tags.push("feta");
   if (/авокадо|avocado|avokado/.test(blob)) tags.push("avocado");
-  if (/орех|горіх|кедр|кеш|миндал|мигдал|фундук|fındık|fıstık|fistik|ceviz|çam|walnut|almond|cashew|hazelnut|pine nut/.test(blob)) tags.push("nuts");
+  if (/кревет|shrimp|karides/.test(blob)) tags.push("shrimp");
+  if (/лосос|семг|сьомг|salmon|somon/.test(blob)) tags.push("salmon");
+  if (/куриц|куря|chicken|tavuk|грудк/.test(blob)) tags.push("chicken");
+  if (/орех|горіх|кедров|кешью|миндал|мигдал|фундук|fındık|fıstık|ceviz(?!i)|walnut|almond|cashew|hazelnut|badem/.test(blob)) tags.push("nuts");
+  if (/багет|крутон|хлеб|пшениц|булк|мука|муки|паниров|овсян|вівсян|yulaf|\boat\b|соев\p{L}*\s+соус|soy sauce|soya sos|gluten/u.test(blob)) tags.push("gluten");
+  if (portionNumbers(product).protein >= 20) tags.push("protein");
+  if (/киноа|quinoa|kinoa|нут|нохут|chickpea|nohut|брокколи|broccoli|brokoli|свекл|буряк|pancar|beet|капуст|lahana|тыкв(?!ен)|balkaba|pumpkin(?!\s*seed)|чиа|chia|финик|курага|hurma|яблок|\bapple\b|\belma\b/.test(blob)) tags.push("fiber");
   return tags.join(" ");
 }
 
@@ -212,12 +215,22 @@ function fitTools(lang, appSource) {
   const text = (key) => seo.escapeHtml(uiString(appSource, key, lang));
   const chips = [
     ["all", "all"],
+    ["salad", "fit_chip_salad"],
+    ["smoothie", "fit_chip_smoothie"],
+    ["dressing", "fit_chip_dressing"],
+    ["candy", "fit_chip_candy"],
+    ["chicken", "fit_chip_chicken"],
+    ["shrimp", "fit_chip_shrimp"],
     ["tuna", "fit_chip_tuna"],
     ["turkey", "fit_chip_turkey"],
-    ["feta", "fit_chip_feta"],
+    ["salmon", "fit_chip_salmon"],
     ["avocado", "fit_chip_avocado"],
+    ["feta", "fit_chip_feta"],
     ["nuts", "fit_chip_nuts"],
     ["none", "fit_chip_none"],
+    ["glutenfree", "fit_chip_glutenfree"],
+    ["protein", "fit_chip_protein"],
+    ["fiber", "fit_chip_fiber"],
     ["kcal", "fit_chip_kcal"]
   ];
   const chipHtml = chips.map(([id, key], index) => {
@@ -452,7 +465,7 @@ function build() {
         main: body.html,
         jsonld: [seo.categoryJsonLd(category, lang, items), body.crumbLd],
         logo: headerLogo,
-        extraScripts: category.id === "fit" ? '<script src="/js/fit-catalog.js?v=2"></script>' : ""
+        extraScripts: category.id === "fit" ? '<script src="/js/fit-catalog.js?v=3"></script>' : ""
       });
       const rel = seo.pagePath("category", category.id, lang).replace(/^\//, "") + "index.html";
       write(rel, html);

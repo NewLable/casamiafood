@@ -134,11 +134,21 @@ const CasaMia = (() => {
       fit_sort_protein: { ru: "Больше белка", ua: "Більше білка", tr: "Daha çok protein", en: "More protein" },
       fit_chip_tuna: { ru: "Тунец", ua: "Тунець", tr: "Ton balığı", en: "Tuna" },
       fit_chip_turkey: { ru: "Индейка", ua: "Індичка", tr: "Hindi", en: "Turkey" },
+      fit_chip_salmon: { ru: "Лосось", ua: "Лосось", tr: "Somon", en: "Salmon" },
+      fit_chip_chicken: { ru: "Курица", ua: "Курка", tr: "Tavuk", en: "Chicken" },
+      fit_chip_shrimp: { ru: "Креветки", ua: "Креветки", tr: "Karides", en: "Shrimp" },
       fit_chip_feta: { ru: "Фета", ua: "Фета", tr: "Beyaz peynir", en: "Feta" },
       fit_chip_avocado: { ru: "Авокадо", ua: "Авокадо", tr: "Avokado", en: "Avocado" },
       fit_chip_nuts: { ru: "Орехи", ua: "Горіхи", tr: "Kuruyemiş", en: "Nuts" },
       fit_chip_none: { ru: "Без орехов", ua: "Без горіхів", tr: "Kuruyemişsiz", en: "No nuts" },
-      fit_chip_kcal: { ru: "до 550 ккал", ua: "до 550 ккал", tr: "550 kcal'e kadar", en: "Up to 550 kcal" }
+      fit_chip_salad: { ru: "Салаты", ua: "Салати", tr: "Salatalar", en: "Salads" },
+      fit_chip_smoothie: { ru: "Смузи", ua: "Смузі", tr: "Smoothie", en: "Smoothies" },
+      fit_chip_dressing: { ru: "Заправки", ua: "Заправки", tr: "Soslar", en: "Dressings" },
+      fit_chip_candy: { ru: "Конфеты", ua: "Цукерки", tr: "Toplar", en: "Candies" },
+      fit_chip_glutenfree: { ru: "Без глютена", ua: "Без глютену", tr: "Glutensiz", en: "Gluten-free" },
+      fit_chip_protein: { ru: "Много белка", ua: "Багато білка", tr: "Bol protein", en: "High protein" },
+      fit_chip_fiber: { ru: "Много клетчатки", ua: "Багато клітковини", tr: "Bol lif", en: "High fiber" },
+      fit_chip_kcal: { ru: "до 400 ккал", ua: "до 400 ккал", tr: "400 kcal'e kadar", en: "Up to 400 kcal" }
     },
     why_title: { ru: "Почему Casa Mia?", ua: "Чому Casa Mia?", tr: "Neden Casa Mia?", en: "Why Casa Mia?" },
     gallery_title: { ru: "Наша кухня", ua: "Наша кухня", tr: "Mutfağımız", en: "Our kitchen" },
@@ -946,6 +956,39 @@ const CasaMia = (() => {
     window.scrollTo(0, 0);
   }
 
+  function fitPortion(product) {
+    const n = product?.nutrition || {};
+    const grams = Number(product?.nutritionGrams || product?.weight) || 0;
+    const scale = grams > 0 ? grams / 100 : 0;
+    return {
+      kcal: scale ? Math.round((Number(n.kcal) || 0) * scale) : 0,
+      protein: scale ? Math.round((Number(n.protein) || 0) * scale) : 0
+    };
+  }
+
+  function fitTags(product) {
+    const field = product?.ingredients;
+    const blob = (field && typeof field === "object" ? Object.values(field) : [field])
+      .filter(Boolean)
+      .join(" ")
+      .toLocaleLowerCase()
+      .replace(/ё/g, "е");
+    const tags = [];
+    if (["salad", "smoothie", "dressing", "candy"].includes(product?.fitShelf)) tags.push(product.fitShelf);
+    if (/тунец|тунець|tuna|ton bal/.test(blob)) tags.push("tuna");
+    if (/индей|індич|\bturkey\b|\bhindi\b/.test(blob)) tags.push("turkey");
+    if (/фета|feta|beyaz peynir/.test(blob)) tags.push("feta");
+    if (/авокадо|avocado|avokado/.test(blob)) tags.push("avocado");
+    if (/кревет|shrimp|karides/.test(blob)) tags.push("shrimp");
+    if (/лосос|семг|сьомг|salmon|somon/.test(blob)) tags.push("salmon");
+    if (/куриц|куря|chicken|tavuk|грудк/.test(blob)) tags.push("chicken");
+    if (/орех|горіх|кедров|кешью|миндал|мигдал|фундук|fındık|fıstık|ceviz(?!i)|walnut|almond|cashew|hazelnut|badem/.test(blob)) tags.push("nuts");
+    if (/багет|крутон|хлеб|пшениц|булк|мука|муки|паниров|овсян|вівсян|yulaf|\boat\b|соев\p{L}*\s+соус|soy sauce|soya sos|gluten/u.test(blob)) tags.push("gluten");
+    if (fitPortion(product).protein >= 20) tags.push("protein");
+    if (/киноа|quinoa|kinoa|нут|нохут|chickpea|nohut|брокколи|broccoli|brokoli|свекл|буряк|pancar|beet|капуст|lahana|тыкв(?!ен)|balkaba|pumpkin(?!\s*seed)|чиа|chia|финик|курага|hurma|яблок|\bapple\b|\belma\b/.test(blob)) tags.push("fiber");
+    return tags;
+  }
+
   if (isReloadNavigation() && "scrollRestoration" in history) {
     history.scrollRestoration = "manual";
   }
@@ -983,6 +1026,8 @@ const CasaMia = (() => {
     categoryHref,
     homeHref,
     pageUrl,
+    fitTags,
+    fitPortion,
     SITE_ORIGIN,
     SUPPORTED
   };

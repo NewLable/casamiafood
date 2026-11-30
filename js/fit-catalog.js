@@ -89,11 +89,11 @@
       const needle = fold(query);
       if (needle && !fold(card.dataset.search).includes(needle)) return false;
       const tags = (card.dataset.tags || "").split(/\s+/).filter(Boolean);
-      if (chip === "tuna" || chip === "turkey" || chip === "feta" || chip === "avocado" || chip === "nuts") {
-        return tags.includes(chip);
-      }
+      const listed = ["salad", "smoothie", "dressing", "candy", "chicken", "shrimp", "tuna", "turkey", "salmon", "feta", "avocado", "nuts", "protein", "fiber"];
+      if (listed.includes(chip)) return tags.includes(chip);
       if (chip === "none") return !tags.includes("nuts");
-      if (chip === "kcal") return num(card, "kcal") > 0 && num(card, "kcal") <= 550;
+      if (chip === "glutenfree") return !tags.includes("gluten");
+      if (chip === "kcal") return num(card, "kcal") > 0 && num(card, "kcal") <= 400;
       return true;
     }
 
