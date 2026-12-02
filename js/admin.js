@@ -971,11 +971,15 @@ function duplicateProduct(id) {
 
 function assignProductImage(p, processed) {
   const slug = CasaMiaImages.slugName(p.id);
-  const mainPath = `images/products/${slug}.${processed.ext}`;
-  const thumbPath = `images/products/${slug}-thumb.${processed.thumbExt}`;
+  const stamp = Date.now().toString(36);
+  const mainPath = `images/products/${slug}-${stamp}.${processed.ext}`;
+  const thumbPath = `images/products/${slug}-${stamp}-thumb.${processed.thumbExt}`;
   state.pendingImages[mainPath] = processed.blob;
   state.pendingImages[thumbPath] = processed.thumbBlob;
-  p.images = [mainPath];
+  const previous = Array.isArray(p.images) ? p.images.filter(Boolean) : [];
+  const drop = new Set([p.thumbnail, previous[0]].filter(Boolean));
+  const rest = previous.filter((src) => !drop.has(src) && src !== mainPath && src !== thumbPath);
+  p.images = [mainPath, ...rest];
   p.thumbnail = thumbPath;
   markDirty();
 }

@@ -200,9 +200,11 @@
       "en": "portion"
     },
     "images": [
-      "images/products/ready-gnocchetti-shrimp.webp"
+      "images/products/ready-gnocchetti-shrimp-plate.webp",
+      "images/products/ready-gnocchetti-shrimp-ref-2.webp",
+      "images/products/ready-gnocchetti-shrimp-ref-3.webp"
     ],
-    "thumbnail": "images/products/ready-gnocchetti-shrimp-thumb.webp",
+    "thumbnail": "images/products/ready-gnocchetti-shrimp-plate.webp",
     "badges": {
       "hit": false,
       "new": true,

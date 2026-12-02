@@ -65,7 +65,7 @@ function shell({ lang, head, main, jsonld, attrs, logo, extraScripts }) {
   <script src="/js/pricing.js?v=2"></script>
   <script src="/js/app.js?v=37"></script>
   <script src="/js/cart.js?v=22"></script>
-  <script src="/js/product.js?v=8"></script>
+  <script src="/js/product.js?v=9"></script>
   ${extraScripts || ""}
 </body>
 </html>

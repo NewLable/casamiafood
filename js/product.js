@@ -48,7 +48,7 @@ async function initProductPage() {
       : { title: `${CasaMia.localized(p.name)} | Casa Mia`, description: CasaMia.localized(p.description), name: CasaMia.localized(p.name) };
     CasaMia.applySeo({ title: seo.title, description: seo.description });
     const photos = (p.images || []).filter(Boolean);
-    const img = CasaMia.mediaUrl(p.thumbnail || photos[0]);
+    const img = CasaMia.mediaUrl(photos[0] || p.thumbnail);
     const shots = photos.length > 1
       ? `<div class="product-shots">${photos.map((src) => {
           const url = CasaMia.mediaUrl(src);
