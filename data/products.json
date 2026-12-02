@@ -149,6 +149,81 @@
     "hitOrder": 40
   },
   {
+    "id": "ready-gnocchetti-shrimp",
+    "categoryId": "ready",
+    "order": -21,
+    "name": {
+      "ru": "Gnocchetti с креветками и брокколи",
+      "ua": "Gnocchetti з креветками і броколі",
+      "tr": "Karidesli ve brokolili gnocchetti",
+      "en": "Gnocchetti with shrimp and broccoli"
+    },
+    "description": {
+      "ru": "Готовые ньоккетти в сливочном соусе с креветками, брокколи и спаржевой фасолью. Порция 450 г: разогрейте и сразу подавайте.",
+      "ua": "Готові ньоккеті у вершковому соусі з креветками, броколі та спаржевою квасолею. Порція 450 г: розігрійте й одразу подавайте.",
+      "tr": "Karides, brokoli ve taze fasulyeyle krema soslu hazır gnocchetti. Porsiyon 450 g: ısıtıp hemen servis edin.",
+      "en": "Ready gnocchetti in a cream sauce with shrimp, broccoli and green beans. A 450 g portion: warm it and serve straight away."
+    },
+    "ingredients": {
+      "ru": "Паста из твёрдых сортов пшеницы, креветки, брокколи, спаржевая фасоль, сливки, соль, специи.",
+      "ua": "Паста з твердих сортів пшениці, креветки, броколі, спаржева квасоля, вершки, сіль, спеції.",
+      "tr": "Durum buğdayı makarnası, karides, brokoli, taze fasulye, krema, tuz, baharat.",
+      "en": "Durum wheat pasta, shrimp, broccoli, green beans, cream, salt, spices."
+    },
+    "cook": {
+      "ru": "Блюдо уже готово. Разогрейте на сковороде 2–3 минуты на среднем огне, помешивая, или в микроволновой печи до горячего соуса.",
+      "ua": "Страва вже готова. Розігрійте на сковороді 2–3 хвилини на середньому вогні, помішуючи, або в мікрохвильовій печі, доки соус не стане гарячим.",
+      "tr": "Yemek hazır gelir. Tavada orta ateşte karıştırarak 2–3 dakika ısıtın veya mikrodalgada sos ısınıncaya kadar bekletin.",
+      "en": "The dish arrives ready. Warm it in a pan over medium heat for 2–3 minutes, stirring, or in a microwave until the sauce is hot."
+    },
+    "serveWith": {
+      "ru": "Подавайте сразу.",
+      "ua": "Подавайте одразу.",
+      "tr": "Hemen servis edin.",
+      "en": "Serve straight away."
+    },
+    "price": 600,
+    "priceUnit": "piece",
+    "weight": 450,
+    "weightUnit": "g",
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "порция",
+      "ua": "порція",
+      "tr": "porsiyon",
+      "en": "portion"
+    },
+    "images": [
+      "images/products/ready-gnocchetti-shrimp-1.webp",
+      "images/products/ready-gnocchetti-shrimp-2.webp",
+      "images/products/ready-gnocchetti-shrimp-3.webp"
+    ],
+    "thumbnail": "images/products/ready-gnocchetti-shrimp-1.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
+      }
+    }
+  },
+  {
     "id": "product-1792246662016",
     "categoryId": "ready",
     "order": -20,
@@ -413,80 +488,6 @@
       "images/products/blini-salmon-rolled-2-v2.webp"
     ],
     "thumbnail": "images/cards-test/card-blini-salmon-rolled-v2.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "quantityType": "kg",
-    "step": 0.5,
-    "min": 1,
-    "unit": {
-      "ru": "кг",
-      "ua": "кг",
-      "tr": "kg",
-      "en": "kg"
-    },
-    "seo": {
-      "title": {
-        "ru": "",
-        "ua": "",
-        "tr": "",
-        "en": ""
-      },
-      "description": {
-        "ru": "",
-        "ua": "",
-        "tr": "",
-        "en": ""
-      }
-    }
-  },
-  {
-    "id": "ready-blini-salmon-light",
-    "categoryId": "ready",
-    "order": 100,
-    "name": {
-      "ru": "Блинчики со слабосолёным лососем и сливочным сыром",
-      "ua": "Млинці зі слабосолоним лососем і вершковим сиром",
-      "tr": "Hafif tuzlu somonlu ve krem peynirli krep",
-      "en": "Lightly salted salmon and cream cheese pancakes"
-    },
-    "description": {
-      "ru": "Готовые тонкие блинчики со слабосолёным лососем и сливочным сыром. Уже приготовлены: достаточно слегка разогреть и сразу подать. Нежные ломтики рыбы, мягкий сыр и свежий укроп — для завтрака или лёгкого ужина.",
-      "ua": "Готові тонкі млинці зі слабосолоним лососем і вершковим сиром. Уже приготовані: достатньо злегка розігріти й одразу подати. Ніжні шматочки риби, м’який сир і свіжий кріп — для сніданку або легкої вечері.",
-      "tr": "Hafif tuzlu somon ve krem peynirle hazırlanmış ince krepler. Pişmiş olarak gelir: hafifçe ısıtıp hemen servis etmeniz yeterli. İnce somon dilimleri, yumuşak peynir ve taze dereotu — kahvaltı veya hafif bir akşam yemeği için.",
-      "en": "Ready thin pancakes with lightly salted salmon and cream cheese. Already cooked: just warm them gently and serve at once. Tender slices of fish, soft cheese and fresh dill, for breakfast or a light dinner."
-    },
-    "ingredients": {
-      "ru": "Слабосолёный лосось, сливочный сыр, пшеничная мука, молоко, яйца, укроп, соль, сахар.",
-      "ua": "Слабосолоний лосось, вершковий сир, пшеничне борошно, молоко, яйця, кріп, сіль, цукор.",
-      "tr": "Hafif tuzlu somon, krem peynir, buğday unu, süt, yumurta, dereotu, tuz, şeker.",
-      "en": "Lightly salted salmon, cream cheese, wheat flour, milk, eggs, dill, salt, sugar."
-    },
-    "cook": {
-      "ru": "Блюдо уже готово. Слегка разогрейте на сковороде со сливочным маслом 1–2 минуты или подавайте едва тёплым.",
-      "ua": "Страва вже готова. Злегка розігрійте на сковороді з вершковим маслом 1–2 хвилини або подавайте ледь теплою.",
-      "tr": "Yemek hazır gelir. Tereyağı ile tavada 1–2 dakika hafifçe ısıtın veya ılık servis edin.",
-      "en": "The dish arrives ready. Warm gently in a pan with butter for 1–2 minutes, or serve just warm."
-    },
-    "serveWith": {
-      "ru": "Подавайте сразу, с долькой лимона и свежим укропом.",
-      "ua": "Подавайте одразу, з часточкою лимона і свіжим кропом.",
-      "tr": "Limon dilimi ve taze dereotuyla hemen servis edin.",
-      "en": "Serve straight away with a lemon wedge and fresh dill."
-    },
-    "price": 750,
-    "priceUnit": "kg",
-    "weight": 1000,
-    "weightUnit": "g",
-    "images": [
-      "images/cards-test/card-blini-salmon.webp",
-      "images/products/ready-blini-salmon-light-2.webp"
-    ],
-    "thumbnail": "images/cards-test/card-blini-salmon.webp",
     "badges": {
       "hit": false,
       "new": true,
@@ -1243,6 +1244,80 @@
     "available": false,
     "inStock": false,
     "thumbnail": "",
+    "seo": {
+      "title": {
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
+      }
+    }
+  },
+  {
+    "id": "ready-blini-salmon-light",
+    "categoryId": "ready",
+    "order": 100,
+    "name": {
+      "ru": "Блинчики со слабосолёным лососем и сливочным сыром",
+      "ua": "Млинці зі слабосолоним лососем і вершковим сиром",
+      "tr": "Hafif tuzlu somonlu ve krem peynirli krep",
+      "en": "Lightly salted salmon and cream cheese pancakes"
+    },
+    "description": {
+      "ru": "Готовые тонкие блинчики со слабосолёным лососем и сливочным сыром. Уже приготовлены: достаточно слегка разогреть и сразу подать. Нежные ломтики рыбы, мягкий сыр и свежий укроп — для завтрака или лёгкого ужина.",
+      "ua": "Готові тонкі млинці зі слабосолоним лососем і вершковим сиром. Уже приготовані: достатньо злегка розігріти й одразу подати. Ніжні шматочки риби, м’який сир і свіжий кріп — для сніданку або легкої вечері.",
+      "tr": "Hafif tuzlu somon ve krem peynirle hazırlanmış ince krepler. Pişmiş olarak gelir: hafifçe ısıtıp hemen servis etmeniz yeterli. İnce somon dilimleri, yumuşak peynir ve taze dereotu — kahvaltı veya hafif bir akşam yemeği için.",
+      "en": "Ready thin pancakes with lightly salted salmon and cream cheese. Already cooked: just warm them gently and serve at once. Tender slices of fish, soft cheese and fresh dill, for breakfast or a light dinner."
+    },
+    "ingredients": {
+      "ru": "Слабосолёный лосось, сливочный сыр, пшеничная мука, молоко, яйца, укроп, соль, сахар.",
+      "ua": "Слабосолоний лосось, вершковий сир, пшеничне борошно, молоко, яйця, кріп, сіль, цукор.",
+      "tr": "Hafif tuzlu somon, krem peynir, buğday unu, süt, yumurta, dereotu, tuz, şeker.",
+      "en": "Lightly salted salmon, cream cheese, wheat flour, milk, eggs, dill, salt, sugar."
+    },
+    "cook": {
+      "ru": "Блюдо уже готово. Слегка разогрейте на сковороде со сливочным маслом 1–2 минуты или подавайте едва тёплым.",
+      "ua": "Страва вже готова. Злегка розігрійте на сковороді з вершковим маслом 1–2 хвилини або подавайте ледь теплою.",
+      "tr": "Yemek hazır gelir. Tereyağı ile tavada 1–2 dakika hafifçe ısıtın veya ılık servis edin.",
+      "en": "The dish arrives ready. Warm gently in a pan with butter for 1–2 minutes, or serve just warm."
+    },
+    "serveWith": {
+      "ru": "Подавайте сразу, с долькой лимона и свежим укропом.",
+      "ua": "Подавайте одразу, з часточкою лимона і свіжим кропом.",
+      "tr": "Limon dilimi ve taze dereotuyla hemen servis edin.",
+      "en": "Serve straight away with a lemon wedge and fresh dill."
+    },
+    "price": 750,
+    "priceUnit": "kg",
+    "weight": 1000,
+    "weightUnit": "g",
+    "images": [
+      "images/cards-test/card-blini-salmon.webp",
+      "images/products/ready-blini-salmon-light-2.webp"
+    ],
+    "thumbnail": "images/cards-test/card-blini-salmon.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "quantityType": "kg",
+    "step": 0.5,
+    "min": 1,
+    "unit": {
+      "ru": "кг",
+      "ua": "кг",
+      "tr": "kg",
+      "en": "kg"
+    },
     "seo": {
       "title": {
         "ru": "",
@@ -4441,81 +4516,6 @@
         "ua": "FIT-боул з лососем і авокадо, 500 г, під замовлення. Доставка в Анталії, Casa Mia.",
         "tr": "Somon ve avokadolu FIT kase, 500 g, siparişe özel. Antalya, Casa Mia.",
         "en": "Salmon and avocado FIT bowl, 500 g, made to order. Antalya, Casa Mia."
-      }
-    }
-  },
-  {
-    "id": "ready-gnocchetti-shrimp",
-    "categoryId": "ready",
-    "order": -21,
-    "name": {
-      "ru": "Gnocchetti с креветками и брокколи",
-      "ua": "Gnocchetti з креветками і броколі",
-      "tr": "Karidesli ve brokolili gnocchetti",
-      "en": "Gnocchetti with shrimp and broccoli"
-    },
-    "description": {
-      "ru": "Готовые ньоккетти в сливочном соусе с креветками, брокколи и спаржевой фасолью. Порция 450 г: разогрейте и сразу подавайте.",
-      "ua": "Готові ньоккеті у вершковому соусі з креветками, броколі та спаржевою квасолею. Порція 450 г: розігрійте й одразу подавайте.",
-      "tr": "Karides, brokoli ve taze fasulyeyle krema soslu hazır gnocchetti. Porsiyon 450 g: ısıtıp hemen servis edin.",
-      "en": "Ready gnocchetti in a cream sauce with shrimp, broccoli and green beans. A 450 g portion: warm it and serve straight away."
-    },
-    "ingredients": {
-      "ru": "Паста из твёрдых сортов пшеницы, креветки, брокколи, спаржевая фасоль, сливки, соль, специи.",
-      "ua": "Паста з твердих сортів пшениці, креветки, броколі, спаржева квасоля, вершки, сіль, спеції.",
-      "tr": "Durum buğdayı makarnası, karides, brokoli, taze fasulye, krema, tuz, baharat.",
-      "en": "Durum wheat pasta, shrimp, broccoli, green beans, cream, salt, spices."
-    },
-    "cook": {
-      "ru": "Блюдо уже готово. Разогрейте на сковороде 2–3 минуты на среднем огне, помешивая, или в микроволновой печи до горячего соуса.",
-      "ua": "Страва вже готова. Розігрійте на сковороді 2–3 хвилини на середньому вогні, помішуючи, або в мікрохвильовій печі, доки соус не стане гарячим.",
-      "tr": "Yemek hazır gelir. Tavada orta ateşte karıştırarak 2–3 dakika ısıtın veya mikrodalgada sos ısınıncaya kadar bekletin.",
-      "en": "The dish arrives ready. Warm it in a pan over medium heat for 2–3 minutes, stirring, or in a microwave until the sauce is hot."
-    },
-    "serveWith": {
-      "ru": "Подавайте сразу.",
-      "ua": "Подавайте одразу.",
-      "tr": "Hemen servis edin.",
-      "en": "Serve straight away."
-    },
-    "price": 600,
-    "priceUnit": "piece",
-    "weight": 450,
-    "weightUnit": "g",
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "порция",
-      "ua": "порція",
-      "tr": "porsiyon",
-      "en": "portion"
-    },
-    "images": [
-      "images/products/ready-gnocchetti-shrimp-1.webp",
-      "images/products/ready-gnocchetti-shrimp-2.webp",
-      "images/products/ready-gnocchetti-shrimp-3.webp"
-    ],
-    "thumbnail": "images/products/ready-gnocchetti-shrimp-1.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "",
-        "ua": "",
-        "tr": "",
-        "en": ""
-      },
-      "description": {
-        "ru": "",
-        "ua": "",
-        "tr": "",
-        "en": ""
       }
     }
   },
