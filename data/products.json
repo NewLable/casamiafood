@@ -688,7 +688,7 @@
         "en": ""
       }
     },
-    "hitOrder": 60
+    "hitOrder": 70
   },
   {
     "id": "pelmeni-turkey",
@@ -837,7 +837,7 @@
         "en": ""
       }
     },
-    "hitOrder": 90
+    "hitOrder": 100
   },
   {
     "id": "vareniki-potato",
@@ -1325,7 +1325,7 @@
     ],
     "thumbnail": "images/cards-test/card-blini-salmon.webp",
     "badges": {
-      "hit": false,
+      "hit": true,
       "new": true,
       "sale": false
     },
@@ -1358,7 +1358,8 @@
       "fit",
       "pancakes",
       "ready"
-    ]
+    ],
+    "hitOrder": 60
   },
   {
     "id": "cabbage-chicken",
@@ -1433,7 +1434,7 @@
         "en": ""
       }
     },
-    "hitOrder": 110
+    "hitOrder": 120
   },
   {
     "id": "cabbage-chicken-beef",
@@ -1656,7 +1657,7 @@
         "en": ""
       }
     },
-    "hitOrder": 100
+    "hitOrder": 110
   },
   {
     "id": "meatballs-chicken",
@@ -1953,7 +1954,7 @@
         "en": ""
       }
     },
-    "hitOrder": 70,
+    "hitOrder": 80,
     "categoryIds": [
       "pancakes",
       "frozen",
@@ -2033,7 +2034,7 @@
         "en": ""
       }
     },
-    "hitOrder": 120,
+    "hitOrder": 130,
     "categoryIds": [
       "pancakes",
       "frozen",
@@ -2350,7 +2351,7 @@
         "en": ""
       }
     },
-    "hitOrder": 130,
+    "hitOrder": 140,
     "categoryIds": [
       "salads",
       "ready"
@@ -2586,7 +2587,7 @@
         "en": ""
       }
     },
-    "hitOrder": 80,
+    "hitOrder": 90,
     "categoryIds": [
       "salads",
       "ready"
