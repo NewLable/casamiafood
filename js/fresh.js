@@ -1,7 +1,6 @@
-/* Reloads the open page when the published copy has changed, so a normal visit
-   picks up new dishes and edits without a hard refresh. */
+/* On open, compare the published site version. Reload once only when it changed. */
 (function () {
-  var KEY = "casamia-page-rev";
+  var KEY = "casamia-site-version";
 
   function cleanUrl() {
     var url = new URL(location.href);
@@ -9,51 +8,39 @@
     return url;
   }
 
-  function storageKey() {
-    var url = cleanUrl();
-    return KEY + " " + url.pathname + url.search;
-  }
-
   if (new URL(location.href).searchParams.has("rev")) {
     var shown = cleanUrl();
     history.replaceState(null, "", shown.pathname + shown.search + shown.hash);
   }
 
-  function typing() {
-    var el = document.activeElement;
-    return !!(el && /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName));
+  function remember(version) {
+    try {
+      localStorage.setItem(KEY, version);
+    } catch (e) {}
   }
 
-  var checking = false;
-
-  function check() {
-    if (checking || typing()) return;
-    checking = true;
-    var url = cleanUrl();
-    fetch(url.pathname + url.search, { method: "HEAD", cache: "no-store" })
-      .then(function (res) {
-        if (!res.ok) return;
-        var rev = res.headers.get("etag") || res.headers.get("last-modified");
-        if (!rev) return;
-        var key = storageKey();
-        var prev = sessionStorage.getItem(key);
-        sessionStorage.setItem(key, rev);
-        if (!prev || prev === rev) return;
-        var next = cleanUrl();
-        next.searchParams.set("rev", String(Date.now()));
-        location.replace(next.pathname + next.search + next.hash);
-      })
-      .catch(function () {})
-      .then(function () {
-        checking = false;
-      });
+  function remembered() {
+    try {
+      return localStorage.getItem(KEY);
+    } catch (e) {
+      return null;
+    }
   }
 
-  check();
-  document.addEventListener("visibilitychange", function () {
-    if (document.visibilityState === "visible") check();
-  });
-  setInterval(function () {
-    if (document.visibilityState === "visible") check();
-  }, 60000);
+  fetch("/data/version.json?t=" + Date.now(), { cache: "no-store" })
+    .then(function (res) {
+      return res.ok ? res.json() : null;
+    })
+    .then(function (data) {
+      if (!data || data.version == null || data.version === "") return;
+      var version = String(data.version);
+      var prev = remembered();
+      if (prev === version) return;
+      remember(version);
+      if (!prev) return;
+      var next = cleanUrl();
+      next.searchParams.set("rev", version);
+      location.replace(next.pathname + next.search + next.hash);
+    })
+    .catch(function () {});
 })();

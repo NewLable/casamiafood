@@ -19,6 +19,7 @@ const state = {
   priceQuery: "",
   productSort: "order",
   knownProductIds: new Set(),
+  siteVersion: 0,
   snapshot: "",
   saving: false,
   connected: false
@@ -94,6 +95,7 @@ function refreshChrome() {
     gh.className = "status-pill gh-off";
     gh.textContent = "GitHub не подключён";
   }
+  paintVersion();
   paintOpenProductEditors();
 }
 
@@ -345,12 +347,13 @@ function slugFromName(name) {
 
 async function initAdmin() {
   const fresh = { cache: "no-store" };
-  const [products, categories, settings, reviewsRes, galleryRes] = await Promise.all([
+  const [products, categories, settings, reviewsRes, galleryRes, versionRes] = await Promise.all([
     fetch("data/products.json", fresh).then((r) => r.json()),
     fetch("data/categories.json", fresh).then((r) => r.json()),
     fetch("data/settings.json", fresh).then((r) => r.json()),
     fetch("data/reviews.json", fresh).then((r) => (r.ok ? r.json() : [])),
-    fetch("data/gallery.json", fresh).then((r) => (r.ok ? r.json() : null))
+    fetch("data/gallery.json", fresh).then((r) => (r.ok ? r.json() : null)),
+    fetch("data/version.json", fresh).then((r) => (r.ok ? r.json() : { version: 0 }))
   ]);
 
   state.products = products.map(normalizeProduct);
@@ -360,6 +363,7 @@ async function initAdmin() {
   const reviewSource = Array.isArray(reviewsRes) && reviewsRes.length ? reviewsRes : settings.reviews || [];
   state.reviews = reviewSource.map(normalizeReview);
   state.gallery = normalizeGallery(galleryRes);
+  state.siteVersion = Number(versionRes && versionRes.version) || 0;
   takeSnapshot();
 
   if (sessionStorage.getItem(SESSION_KEY) === "1") {
@@ -426,6 +430,7 @@ function bindGlobalActions() {
     markDirty();
   };
   document.getElementById("save-btn").onclick = saveAll;
+  document.getElementById("bump-version-btn").onclick = bumpVersion;
   document.getElementById("github-form").addEventListener("submit", saveGithubConnection);
   document.getElementById("settings-form").addEventListener("input", () => {
     readSettingsForm();
@@ -1836,6 +1841,53 @@ function pretty(data) {
   return `${JSON.stringify(data, null, 2)}\n`;
 }
 
+function paintVersion() {
+  const label = document.getElementById("site-version");
+  if (label) label.textContent = `Версия ${state.siteVersion || "—"}`;
+}
+
+async function nextSiteVersion() {
+  let remote = Number(state.siteVersion) || 0;
+  try {
+    const file = await CasaMiaGitHub.getFile("data/version.json");
+    if (file?.content) {
+      const data = JSON.parse(decodeGithubText(file));
+      remote = Math.max(remote, Number(data.version) || 0);
+    }
+  } catch {
+    /* keep the version loaded with the admin */
+  }
+  state.siteVersion = remote + 1;
+  paintVersion();
+  return state.siteVersion;
+}
+
+async function bumpVersion() {
+  if (state.saving) return;
+  if (!CasaMiaGitHub.hasConnection()) {
+    toast("Сначала откройте вкладку «Настройки GitHub» и подключите репозиторий.", "err");
+    switchTab("github");
+    return;
+  }
+  const btn = document.getElementById("bump-version-btn");
+  state.saving = true;
+  if (btn) btn.disabled = true;
+  refreshChrome();
+  try {
+    const version = await nextSiteVersion();
+    await CasaMiaGitHub.publish({
+      jsonFiles: [{ path: "data/version.json", text: pretty({ version }) }]
+    });
+    toast(`Версия ${version}. Посетитель увидит её, когда снова откроет сайт.`, "ok");
+  } catch (err) {
+    toast(err.message || "Не удалось поднять версию", "err");
+  } finally {
+    state.saving = false;
+    if (btn) btn.disabled = false;
+    refreshChrome();
+  }
+}
+
 async function saveAll() {
   if (state.saving) return;
   readOpenProductCards();
@@ -1858,12 +1910,14 @@ async function saveAll() {
 
   try {
     const kept = await keepProductsSavedElsewhere();
+    const version = await nextSiteVersion();
     const jsonFiles = [
       { path: "data/products.json", text: pretty(productsInMenuOrder()) },
       { path: "data/categories.json", text: pretty(state.categories) },
       { path: "data/settings.json", text: pretty(stripSettings(state.settings)) },
       { path: "data/reviews.json", text: pretty(state.reviews) },
-      { path: "data/gallery.json", text: pretty(state.gallery) }
+      { path: "data/gallery.json", text: pretty(state.gallery) },
+      { path: "data/version.json", text: pretty({ version }) }
     ];
     const blobs = Object.entries(state.pendingImages).map(([path, blob]) => ({ path, blob }));
     const result = await CasaMiaGitHub.publish({ jsonFiles, blobs });
@@ -1874,8 +1928,8 @@ async function saveAll() {
     banner.classList.remove("hidden");
     const names = kept.map((p) => p.name?.ru || p.id).join(", ");
     banner.textContent = kept.length
-      ? `Готово, ${when}. Изменения записаны на сайт. Также оставлены товары, добавленные в другом окне: ${names}.`
-      : `Готово, ${when}. Изменения записаны на сайт. Страница обновится в течение минуты.`;
+      ? `Готово, ${when}. Версия ${state.siteVersion}. Также оставлены товары, добавленные в другом окне: ${names}.`
+      : `Готово, ${when}. Версия ${state.siteVersion}. Посетитель увидит изменения, когда снова откроет сайт.`;
     toast(kept.length ? "Записано. Товары из другого окна тоже сохранены." : "Изменения записаны на сайт.", "ok");
     await loadCommits();
     void result;
