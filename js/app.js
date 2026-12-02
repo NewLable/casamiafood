@@ -148,7 +148,23 @@ const CasaMia = (() => {
       fit_chip_glutenfree: { ru: "Без глютена", ua: "Без глютену", tr: "Glutensiz", en: "Gluten-free" },
       fit_chip_protein: { ru: "Много белка", ua: "Багато білка", tr: "Bol protein", en: "High protein" },
       fit_chip_fiber: { ru: "Много клетчатки", ua: "Багато клітковини", tr: "Bol lif", en: "High fiber" },
-      fit_chip_kcal: { ru: "до 400 ккал", ua: "до 400 ккал", tr: "400 kcal'e kadar", en: "Up to 400 kcal" }
+      fit_chip_kcal: { ru: "До 400 ккал", ua: "До 400 ккал", tr: "400 kcal'e kadar", en: "Up to 400 kcal" },
+      fit_kcal_upto: { ru: "До {n} ккал", ua: "До {n} ккал", tr: "{n} kcal'e kadar", en: "Up to {n} kcal" },
+      fit_filters: { ru: "Фильтры", ua: "Фільтри", tr: "Filtreler", en: "Filters" },
+      fit_filters_title: { ru: "Фильтры FIT", ua: "Фільтри FIT", tr: "FIT filtreleri", en: "FIT filters" },
+      fit_group_ingredients: { ru: "Ингредиенты", ua: "Інгредієнти", tr: "Malzemeler", en: "Ingredients" },
+      fit_group_features: { ru: "Особенности", ua: "Особливості", tr: "Özellikler", en: "Features" },
+      fit_group_calories: { ru: "Калорийность", ua: "Калорійність", tr: "Kalori", en: "Calories" },
+      fit_reset: { ru: "Сбросить все", ua: "Скинути все", tr: "Tümünü sıfırla", en: "Reset all" },
+      fit_kcal_any: { ru: "Без ограничений", ua: "Без обмежень", tr: "Sınır yok", en: "No limit" },
+      fit_close: { ru: "Закрыть", ua: "Закрити", tr: "Kapat", en: "Close" },
+      fit_remove: { ru: "Убрать фильтр", ua: "Прибрати фільтр", tr: "Filtreyi kaldır", en: "Remove filter" },
+      fit_show_one: { ru: "Показать {n} блюдо", ua: "Показати {n} страву", tr: "{n} yemek göster", en: "Show {n} dish" },
+      fit_show_few: { ru: "Показать {n} блюда", ua: "Показати {n} страви", tr: "{n} yemek göster", en: "Show {n} dishes" },
+      fit_show_many: { ru: "Показать {n} блюд", ua: "Показати {n} страв", tr: "{n} yemek göster", en: "Show {n} dishes" },
+      found: { ru: "Найдено: {n}", ua: "Знайдено: {n}", tr: "{n} sonuç", en: "Found: {n}" },
+      hits_collapse: { ru: "Свернуть хиты недели", ua: "Згорнути хіти тижня", tr: "Haftanın favorilerini gizle", en: "Collapse weekly favorites" },
+      hits_expand: { ru: "Показать хиты недели", ua: "Показати хіти тижня", tr: "Haftanın favorilerini göster", en: "Expand weekly favorites" }
     },
     why_title: { ru: "Почему Casa Mia?", ua: "Чому Casa Mia?", tr: "Neden Casa Mia?", en: "Why Casa Mia?" },
     gallery_title: { ru: "Наша кухня", ua: "Наша кухня", tr: "Mutfağımız", en: "Our kitchen" },
@@ -859,6 +875,73 @@ const CasaMia = (() => {
       </article>`;
   }
 
+  function bindStickySearch(search) {
+    if (!search || search.dataset.stickyBound === "1") return;
+    const header = document.querySelector(".site-header");
+    const actions = document.querySelector(".header-actions");
+    if (!header || !actions) return;
+    search.dataset.stickyBound = "1";
+    let anchor = search.closest(".catalog-search-anchor");
+    if (!anchor) {
+      anchor = document.createElement("div");
+      anchor.className = "catalog-search-anchor";
+      search.before(anchor);
+      anchor.append(search);
+    }
+    const menu = search.closest("#menu") || search.closest("main") || document.body;
+    let button = document.querySelector(".header-search");
+    if (!button) {
+      button = document.createElement("button");
+      button.type = "button";
+      button.className = "icon-link header-search";
+      button.hidden = true;
+      button.innerHTML = `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>`;
+      const toggle = actions.querySelector(".menu-toggle");
+      if (toggle) actions.insertBefore(button, toggle);
+      else actions.append(button);
+    }
+    let docked = false;
+    let ticking = false;
+    const input = () => search.querySelector("input");
+    function place() {
+      ticking = false;
+      const top = header.getBoundingClientRect().bottom;
+      const slot = anchor.getBoundingClientRect();
+      const menuBottom = menu.getBoundingClientRect().bottom;
+      const searchH = Math.max(search.offsetHeight || 0, 44);
+      const shouldDock = slot.top < top - 1 && menuBottom > top + searchH + 16;
+      docked = shouldDock;
+      anchor.classList.toggle("is-docked", docked);
+      search.classList.toggle("is-docked", docked);
+      if (docked) {
+        anchor.style.height = `${searchH}px`;
+        search.style.top = `${Math.round(top)}px`;
+      } else {
+        anchor.style.height = "";
+        search.style.top = "";
+      }
+      const inView = slot.bottom > top + 4 && slot.top < window.innerHeight - 8;
+      button.hidden = docked || inView;
+      button.setAttribute("aria-label", t("sort.search_ph"));
+    }
+    function schedule() {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(place);
+    }
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule);
+    document.addEventListener("casamia:lang", schedule);
+    if (window.ResizeObserver) new ResizeObserver(schedule).observe(header);
+    button.addEventListener("click", () => {
+      document.querySelector(".nav-mobile")?.classList.remove("open");
+      anchor.style.scrollMarginTop = `${header.getBoundingClientRect().height + 8}px`;
+      anchor.scrollIntoView({ behavior: "smooth", block: "start" });
+      window.setTimeout(() => input()?.focus(), 380);
+    });
+    place();
+  }
+
   function bindHeader() {
     const toggle = document.querySelector(".menu-toggle");
     const mobile = document.querySelector(".nav-mobile");
@@ -893,6 +976,9 @@ const CasaMia = (() => {
     });
     document.querySelectorAll("[data-wa-general]").forEach((el) => {
       el.href = waLink(t("general_msg"));
+    });
+    document.querySelectorAll("a.icon-link[data-wa-general]").forEach((el) => {
+      el.innerHTML = `<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.15 6.4 2.15 11.83c0 1.74.46 3.44 1.34 4.94L2 22l5.39-1.41a10 10 0 0 0 4.65 1.18h.01c5.46 0 9.89-4.4 9.89-9.83C21.94 6.4 17.5 2 12.04 2zm5.78 13.86c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.12.11-1.81-.11-.41-.14-.95-.31-1.63-.61-2.87-1.24-4.74-4.13-4.88-4.32-.14-.19-1.16-1.54-1.16-2.94s.73-2.08 1-2.37c.24-.27.64-.39.86-.39h.62c.2 0 .46-.04.72.55.27.64.92 2.22.99 2.38.08.16.13.35.03.56-.1.21-.15.34-.3.52-.15.18-.31.4-.44.54-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.13.65-.08.18-.2.76-.88.96-1.18.2-.3.41-.25.68-.15.28.1 1.75.82 2.05.97.3.15.5.22.57.34.08.13.08.73-.16 1.41z"/></svg>`;
     });
     document.querySelectorAll("[data-ig]").forEach((el) => {
       el.href = igLink();
@@ -998,6 +1084,25 @@ const CasaMia = (() => {
     window.scrollTo(0, 0);
   }
 
+  function pluralForm(n) {
+    const abs = Math.abs(Number(n) || 0);
+    const n10 = abs % 10;
+    const n100 = abs % 100;
+    if (lang === "en") return abs === 1 ? "one" : "many";
+    if (lang === "tr") return "many";
+    if (n10 === 1 && n100 !== 11) return "one";
+    if (n10 >= 2 && n10 <= 4 && (n100 < 12 || n100 > 14)) return "few";
+    return "many";
+  }
+
+  function fitShowLabel(n) {
+    return t(`sort.fit_show_${pluralForm(n)}`, { n });
+  }
+
+  function catalogFoundLabel(n) {
+    return t("sort.found", { n });
+  }
+
   function fitPortion(product) {
     const n = product?.nutrition || {};
     const grams = Number(product?.nutritionGrams || product?.weight) || 0;
@@ -1070,6 +1175,9 @@ const CasaMia = (() => {
     pageUrl,
     fitTags,
     fitPortion,
+    bindStickySearch,
+    fitShowLabel,
+    catalogFoundLabel,
     SITE_ORIGIN,
     SUPPORTED
   };
