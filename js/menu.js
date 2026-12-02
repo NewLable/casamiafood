@@ -388,7 +388,7 @@ function productMatchesFit(product, shelf, filters, kcalMax) {
 }
 
 function fitMatchCount(shelf, filters, kcalMax) {
-  let list = CasaMia.visibleProducts().filter((product) => product.categoryId === "fit");
+  let list = CasaMia.visibleProducts().filter((product) => CasaMia.productInCategory(product, "fit"));
   if (currentQuery.trim()) list = list.filter((product) => matchesQuery(product, currentQuery));
   return list.filter((product) => productMatchesFit(product, shelf, filters, kcalMax)).length;
 }
@@ -912,7 +912,7 @@ function renderCatalog(categoryId, options = {}) {
   const animate = options.animate !== false;
   let list = CasaMia.visibleProducts();
   if (categoryId && categoryId !== "all") {
-    list = list.filter((p) => p.categoryId === categoryId);
+    list = list.filter((p) => CasaMia.productInCategory(p, categoryId));
   }
   if (currentQuery.trim()) {
     list = list.filter((p) => matchesQuery(p, currentQuery));

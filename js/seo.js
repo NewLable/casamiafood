@@ -251,6 +251,16 @@
     return { lang, kind: "other", id: "" };
   }
 
+  function categoryIds(product) {
+    const extra = product && Array.isArray(product.categoryIds) ? product.categoryIds : [];
+    const ids = [product && product.categoryId, ...extra].filter(Boolean);
+    return [...new Set(ids)];
+  }
+
+  function productInCategory(product, categoryId) {
+    return categoryIds(product).includes(categoryId);
+  }
+
   function indexableProduct(product, categories) {
     if (!product || product.available === false) return false;
     const category = (categories || []).find((item) => item.id === product.categoryId);
@@ -375,6 +385,8 @@
     absolute,
     alternates,
     parsePath,
+    categoryIds,
+    productInCategory,
     indexableProduct,
     productImage,
     productJsonLd,

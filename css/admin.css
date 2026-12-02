@@ -387,6 +387,21 @@ textarea { min-height: 72px; resize: vertical; }
 }
 .check input { width: auto; }
 .check label { margin: 0; font-weight: 600; }
+.category-picks-wrap { grid-column: 1 / -1; }
+.category-picks {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.35rem 0.8rem;
+  margin-top: 0.35rem;
+}
+.category-pick {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0;
+  font-weight: 600;
+}
+.category-pick input { width: auto; margin: 0; }
 
 .hint { font-size: 0.85rem; color: var(--ink-soft); margin: 0.6rem 0 0; }
 .error { color: var(--terracotta); font-size: 0.9rem; margin-top: 0.5rem; }

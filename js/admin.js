@@ -489,8 +489,9 @@ function productSearchText(p) {
     if (typeof field === "string") parts.push(field);
     else parts.push(...Object.values(field));
   }
-  const cat = state.categories.find((c) => c.id === p.categoryId);
-  if (cat?.name) {
+  for (const id of categoryIdsOf(p)) {
+    const cat = state.categories.find((c) => c.id === id);
+    if (!cat?.name) continue;
     if (typeof cat.name === "string") parts.push(cat.name);
     else parts.push(...Object.values(cat.name));
   }
@@ -645,15 +646,43 @@ function renderProducts() {
   });
 }
 
+function categoryIdsOf(product) {
+  const extra = Array.isArray(product.categoryIds) ? product.categoryIds : [];
+  return [...new Set([product.categoryId, ...extra].filter(Boolean))];
+}
+
+function categoryNames(product) {
+  return categoryIdsOf(product)
+    .map((id) => state.categories.find((c) => c.id === id)?.name?.ru || id)
+    .join(", ");
+}
+
+function categoryPickerHtml(product) {
+  const selected = new Set(categoryIdsOf(product));
+  const rows = [...state.categories]
+    .sort((a, b) => a.order - b.order)
+    .map((c) => `<label class="category-pick">
+        <input type="checkbox" name="categoryPick" value="${I.escAttr(c.id)}" ${selected.has(c.id) ? "checked" : ""}>
+        <input type="radio" name="categoryPrimary-${I.escAttr(product.id)}" value="${I.escAttr(c.id)}" ${c.id === product.categoryId ? "checked" : ""}>
+        <span>${I.esc(c.emoji || "")} ${I.esc(c.name.ru || c.id)}</span>
+      </label>`)
+    .join("");
+  return `<div class="category-picks-wrap">
+      <label>Разделы</label>
+      <p class="hint">Галочка — блюдо видно в этом разделе. Кружок — основной раздел: с него открывается страница блюда.</p>
+      <div class="category-picks">${rows}</div>
+    </div>`;
+}
+
 function productCardHtml(p) {
-  const cat = state.categories.find((c) => c.id === p.categoryId);
+  const cat = categoryNames(p);
   const open = state.expandedProducts.has(p.id);
   if (!open) {
     return `<article class="admin-card compact" data-product-id="${I.escAttr(p.id)}">
       <img class="thumb-img" src="${I.escAttr(productThumb(p))}" alt="">
       <div>
         <h3>${I.esc(p.name.ru || p.id)}</h3>
-        <div class="meta">${I.esc(cat?.name?.ru || p.categoryId)} · ${p.weight}${p.weightUnit || "g"} · ${p.price} ₺</div>
+        <div class="meta">${I.esc(cat || p.categoryId)} · ${p.weight}${p.weightUnit || "g"} · ${p.price} ₺</div>
         <div class="flags">
           ${p.badges.hit ? '<span class="chip hit">Хит</span>' : ""}
           ${p.badges.new ? '<span class="chip new">Новинка</span>' : ""}
@@ -668,10 +697,6 @@ function productCardHtml(p) {
       </div>
     </article>`;
   }
-
-  const catOptions = state.categories
-    .map((c) => `<option value="${I.escAttr(c.id)}" ${c.id === p.categoryId ? "selected" : ""}>${I.esc(c.emoji || "")} ${I.esc(c.name.ru)}</option>`)
-    .join("");
 
   const editorState = productIsDirty(p) ? "is-dirty" : "is-clean";
   return `<article class="admin-card product-editor ${editorState}" data-product-id="${I.escAttr(p.id)}">
@@ -712,7 +737,6 @@ function productCardHtml(p) {
           <option value="box" ${p.weightUnit === "box" ? "selected" : ""}>коробка</option>
         </select>
       </div>
-      <div><label>Категория</label><select name="categoryId">${catOptions}</select></div>
       <div><label>Порядок отображения</label><input type="number" name="order" value="${p.order}"></div>
       <div><label>Тип количества</label>
         <select name="quantityType">
@@ -726,6 +750,7 @@ function productCardHtml(p) {
       </div>
       <div><label>Шаг</label><input type="number" name="step" min="0" step="0.1" value="${p.step}"></div>
       <div><label>Минимум</label><input type="number" name="min" min="0" step="0.1" value="${p.min}"></div>
+      ${categoryPickerHtml(p)}
     </div>
     ${I.blockHtml("Единица (уп., кг, шт., л, мл)", "unit", p.unit)}
     <div class="grid-2" style="margin-top:.6rem">
@@ -784,7 +809,13 @@ function readProductCard(card) {
   p.priceUnit = card.querySelector('[name="priceUnit"]')?.value || "kg";
   p.weight = Number(card.querySelector('[name="weight"]')?.value) || 0;
   p.weightUnit = card.querySelector('[name="weightUnit"]')?.value || "g";
-  p.categoryId = card.querySelector('[name="categoryId"]')?.value || p.categoryId;
+  const picks = [...card.querySelectorAll('[name="categoryPick"]:checked')].map((el) => el.value);
+  const primaryInput = [...card.querySelectorAll('input[type="radio"]')].find((el) => el.name.startsWith("categoryPrimary-") && el.checked);
+  let primary = primaryInput?.value || p.categoryId;
+  const chosen = picks.length ? picks : [p.categoryId].filter(Boolean);
+  if (!chosen.includes(primary)) primary = chosen[0];
+  p.categoryId = primary;
+  p.categoryIds = chosen;
   p.order = Number(card.querySelector('[name="order"]')?.value) || 0;
   p.quantityType = card.querySelector('[name="quantityType"]')?.value || p.quantityType || "package";
   p.step = Number(card.querySelector('[name="step"]')?.value) || QTY_PRESETS[p.quantityType]?.step || 1;
@@ -825,6 +856,23 @@ function onProductInput(e) {
   const card = e.target.closest("[data-product-id]");
   if (!card) return;
   if (e.target.closest("[data-act]")) return;
+  if (e.target.name === "categoryPick" || (e.target.name || "").startsWith("categoryPrimary-")) {
+    const pick = e.target.closest(".category-pick");
+    const box = pick?.querySelector('[name="categoryPick"]');
+    if (e.target.type === "radio" && box) box.checked = true;
+    let checked = [...card.querySelectorAll('[name="categoryPick"]:checked')];
+    if (!checked.length && box) {
+      box.checked = true;
+      checked = [box];
+      toast("Оставьте хотя бы один раздел", "err");
+    }
+    const selectedRadio = [...card.querySelectorAll('input[type="radio"]')].find((el) => el.name.startsWith("categoryPrimary-") && el.checked);
+    const selectedBox = selectedRadio?.closest(".category-pick")?.querySelector('[name="categoryPick"]');
+    if (!selectedBox?.checked) {
+      const nextRadio = checked[0]?.closest(".category-pick")?.querySelector('input[type="radio"]');
+      if (nextRadio) nextRadio.checked = true;
+    }
+  }
   if (e.target.name === "quantityType") {
     const preset = QTY_PRESETS[e.target.value];
     if (preset) {
@@ -1067,12 +1115,11 @@ function renderHitsAdmin() {
     const visible = hitCanShow(p);
     const place = visible ? ++shown : 0;
     const status = hitStatus(p, place);
-    const cat = state.categories.find((c) => c.id === p.categoryId);
     return `<article class="admin-card hit-admin-card">
       <img class="thumb-img" src="${I.escAttr(productThumb(p))}" alt="">
       <div>
         <h3>${I.esc(p.name?.ru || p.id)}</h3>
-        <div class="meta">${I.esc(cat?.name?.ru || "Без категории")} · ${p.price} ₺</div>
+        <div class="meta">${I.esc(categoryNames(p) || "Без категории")} · ${p.price} ₺</div>
         <p class="hit-note is-${status.kind}">${I.esc(status.text)}</p>
       </div>
       <div class="btn-row" style="margin:0">
@@ -1218,7 +1265,7 @@ function renderCategories() {
   box.querySelectorAll("[data-del-cat]").forEach((btn) => {
     btn.onclick = () => {
       const id = btn.dataset.delCat;
-      if (state.products.some((p) => p.categoryId === id)) {
+      if (state.products.some((p) => categoryIdsOf(p).includes(id))) {
         toast("Сначала перенесите или удалите товары этой категории", "err");
         return;
       }

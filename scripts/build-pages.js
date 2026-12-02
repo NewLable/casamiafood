@@ -63,7 +63,7 @@ function shell({ lang, head, main, jsonld, attrs, logo, extraScripts }) {
   </footer>
   <script src="/js/seo.js?v=2"></script>
   <script src="/js/pricing.js?v=2"></script>
-  <script src="/js/app.js?v=36"></script>
+  <script src="/js/app.js?v=37"></script>
   <script src="/js/cart.js?v=22"></script>
   <script src="/js/product.js?v=8"></script>
   ${extraScripts || ""}
@@ -291,7 +291,7 @@ function categoryMain(category, products, lang, appSource) {
         if (!group.length) return "";
         const title = seo.escapeHtml(uiString(appSource, shelfLabel[shelf], lang));
         return `<h2 class="fit-shelf-title">${title}</h2>${group.map((item) => item.card).join("")}`;
-      }).join("")
+      }).join("") + ordered.filter((item) => !shelves.includes(item.product.fitShelf)).map((item) => item.card).join("")
     : cards.join("");
   const tools = fit ? fitTools(lang, appSource) : "";
   const gridId = fit ? ' id="fit-grid"' : "";
@@ -305,7 +305,7 @@ function catalogBlock(categories, products, lang) {
   const sections = categories
     .filter((category) => category.enabled !== false)
     .map((category) => {
-      const items = products.filter((product) => product.categoryId === category.id && seo.indexableProduct(product, categories));
+      const items = products.filter((product) => seo.productInCategory(product, category.id) && seo.indexableProduct(product, categories));
       if (!items.length) return "";
       const links = items.map((product) => `<li><a href="${seo.pagePath("product", product.id, lang)}">${seo.escapeHtml(seo.pick(product.name, lang) || seo.pick(product.name, "ru"))}</a></li>`).join("");
       const name = seo.pick(category.name, lang) || category.id;
@@ -457,7 +457,7 @@ function build() {
   resetGenerated();
 
   const visible = products.filter((product) => seo.indexableProduct(product, categories));
-  const enabledCategories = categories.filter((category) => category.enabled !== false && visible.some((product) => product.categoryId === category.id));
+  const enabledCategories = categories.filter((category) => category.enabled !== false && visible.some((product) => seo.productInCategory(product, category.id)));
 
   for (const lang of LANGS) {
     for (const product of visible) {
@@ -476,7 +476,7 @@ function build() {
       write(rel, html);
     }
     for (const category of enabledCategories) {
-      const items = visible.filter((product) => product.categoryId === category.id);
+      const items = visible.filter((product) => seo.productInCategory(product, category.id));
       const info = seo.categorySeo(category, lang);
       const body = categoryMain(category, items, lang, appSource);
       const html = shell({

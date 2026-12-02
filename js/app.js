@@ -817,6 +817,16 @@ const CasaMia = (() => {
     return categories.filter((c) => c.enabled !== false);
   }
 
+  function productCategoryIds(product) {
+    if (typeof CasaMiaSeo !== "undefined" && CasaMiaSeo.categoryIds) return CasaMiaSeo.categoryIds(product);
+    const extra = product && Array.isArray(product.categoryIds) ? product.categoryIds : [];
+    return [...new Set([product && product.categoryId, ...extra].filter(Boolean))];
+  }
+
+  function productInCategory(product, categoryId) {
+    return productCategoryIds(product).includes(categoryId);
+  }
+
   function visibleProducts() {
     const enabled = new Set(enabledCategories().map((cat) => cat.id));
     return products.filter((p) => p.available !== false && enabled.has(p.categoryId));
@@ -1247,6 +1257,7 @@ const CasaMia = (() => {
     getLang: () => lang,
     loadData,
     visibleProducts,
+    productInCategory,
     getProduct,
     getCategory: (id) => categories.find((c) => c.id === id),
     getAllCategories: () => categories,
