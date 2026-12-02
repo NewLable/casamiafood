@@ -200,11 +200,11 @@
       "en": "portion"
     },
     "images": [
-      "images/products/ready-gnocchetti-shrimp-1.webp",
-      "images/products/ready-gnocchetti-shrimp-2.webp",
-      "images/products/ready-gnocchetti-shrimp-3.webp"
+      "images/products/ready-gnocchetti-shrimp-ref-1.webp",
+      "images/products/ready-gnocchetti-shrimp-ref-2.webp",
+      "images/products/ready-gnocchetti-shrimp-ref-3.webp"
     ],
-    "thumbnail": "images/products/ready-gnocchetti-shrimp-1.webp",
+    "thumbnail": "images/products/ready-gnocchetti-shrimp-ref-1.webp",
     "badges": {
       "hit": false,
       "new": true,
@@ -4590,10 +4590,10 @@
       "en": "Salmon fillet, avocado, cucumber, cherry tomatoes, mixed greens and sesame. 500 g in a 1000 ml bowl. Sesame Umami included."
     },
     "ingredients": {
-      "ru": "Лосось на гриле, авокадо, свежий огурец, помидоры черри, микс зелени, семена кунжута",
-      "ua": "Лосось на грилі, авокадо, свіжий огірок, помідори чері, мікс зелені, насіння кунжуту",
-      "tr": "Izgara somon, avokado, salatalık, çeri domates, yeşillik, susam",
-      "en": "Grilled salmon, avocado, cucumber, cherry tomatoes, mixed greens, sesame seeds"
+      "ru": "Слабосолёный лосось, авокадо, свежий огурец, помидоры черри, микс зелени, семена кунжута",
+      "ua": "Слабосолоний лосось, авокадо, свіжий огірок, помідори чері, мікс зелені, насіння кунжуту",
+      "tr": "Az tuzlu somon, avokado, salatalık, çeri domates, yeşillik, susam",
+      "en": "Lightly salted salmon, avocado, cucumber, cherry tomatoes, mixed greens, sesame seeds"
     },
     "cook": {
       "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
@@ -4633,11 +4633,11 @@
       "en": "portion"
     },
     "images": [
-      "images/fit/fit-salmon-1.webp",
-      "images/fit/fit-salmon-2.webp",
-      "images/fit/fit-salmon-3.webp"
+      "images/fit/fit-salmon-slices-1.webp",
+      "images/fit/fit-salmon-slices-2.webp",
+      "images/fit/fit-salmon-slices-3.webp"
     ],
-    "thumbnail": "images/fit/fit-salmon-1.webp",
+    "thumbnail": "images/fit/fit-salmon-slices-1.webp",
     "badges": {
       "hit": false,
       "new": true,
