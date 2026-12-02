@@ -395,6 +395,10 @@ function applyLanguage(html, lang, settings, reviews, appSource, gallery) {
   const ig = seo.pick(settings.hero && settings.hero.ctaInstagram, lang);
   if (wa) page = page.replace(/(data-i18n="cta_wa"[^>]*>)[\s\S]*?(<\/a>)/g, `$1${seo.escapeHtml(wa)}$2`);
   if (ig) page = page.replace(/(data-i18n="cta_ig"[^>]*>)[\s\S]*?(<\/a>)/g, `$1${seo.escapeHtml(ig)}$2`);
+  const menuTitle = seo.pick(settings.menu && settings.menu.title, lang);
+  const menuSub = seo.pick(settings.menu && settings.menu.subtitle, lang);
+  if (menuTitle) page = page.replace(/(data-i18n="menu_title"[^>]*>)[\s\S]*?(<\/h2>)/, `$1${seo.escapeHtml(menuTitle)}$2`);
+  if (menuSub) page = page.replace(/(data-i18n="menu_sub"[^>]*>)[\s\S]*?(<\/p>)/, `$1${seo.escapeHtml(menuSub)}$2`);
   const features = (settings.features || []).map((item) => `<div class="feature-card"><h3>${text(item.title)}</h3><p>${text(item.text)}</p></div>`).join("");
   if (features) page = replaceInner(page, "features", features);
   const cook = (settings.cookGuide || []).map((item) => `<div class="cook-card"><div class="emoji">${seo.escapeHtml(item.emoji || "")}</div><div><h3>${text(item.title)}</h3><p>${text(item.time)}</p></div></div>`).join("");

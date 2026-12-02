@@ -1286,6 +1286,12 @@ function renderStaticBlocks() {
   if (heroTagline) {
     heroTagline.textContent = CasaMia.localized(settings.hero?.subtitle || settings.brand?.tagline);
   }
+  const menuTitle = document.querySelector("#menu [data-i18n='menu_title']");
+  const menuSub = document.querySelector("#menu [data-i18n='menu_sub']");
+  const menuHeading = CasaMia.localized(settings.menu?.title);
+  const menuLead = CasaMia.localized(settings.menu?.subtitle);
+  if (menuTitle && menuHeading) menuTitle.textContent = menuHeading;
+  if (menuSub && menuLead) menuSub.textContent = menuLead;
 
   const waCta = CasaMia.localized(settings.hero?.ctaWhatsapp);
   const igCta = CasaMia.localized(settings.hero?.ctaInstagram);

@@ -288,6 +288,19 @@ function ensureSettings(raw) {
   s.hero.subtitle = I.ensureI18n(s.hero.subtitle || s.brand.tagline);
   s.hero.ctaWhatsapp = I.ensureI18n(s.hero.ctaWhatsapp);
   s.hero.ctaInstagram = I.ensureI18n(s.hero.ctaInstagram);
+  s.menu = s.menu || {};
+  s.menu.title = I.ensureI18n(s.menu.title || {
+    ru: "Наше меню",
+    ua: "Наше меню",
+    tr: "Menümüz",
+    en: "Our menu"
+  });
+  s.menu.subtitle = I.ensureI18n(s.menu.subtitle || {
+    ru: "Пельмени, вареники, равиоли, голубцы, блинчики, салаты, паста и выпечка — с ценами, фото и заказом в WhatsApp.",
+    ua: "Пельмені, вареники, равіолі, голубці, млинці, салати, паста й випічка — з цінами, фото та замовленням у WhatsApp.",
+    tr: "Pelmeni, vareniki, ravioli, lahana sarması, krep, salata, makarna ve tatlı — fiyatlar, fotoğraflar ve WhatsApp'tan sipariş.",
+    en: "Pelmeni, vareniki, ravioli, cabbage rolls, pancakes, salads, pasta and bakery — with prices, photos and WhatsApp ordering."
+  });
   s.delivery = s.delivery || {};
   s.delivery.title = I.ensureI18n(s.delivery.title);
   s.delivery.description = I.ensureI18n(s.delivery.description);
@@ -1359,6 +1372,12 @@ function renderSettingsForm() {
       ${I.blockHtml("Кнопка Instagram", "hero-ig", s.hero.ctaInstagram)}
     </div>
     <div class="section-card">
+      <h2>Меню на главной</h2>
+      <p class="hint" style="margin-top:0">Большой заголовок и строка под ним в блоке каталога.</p>
+      ${I.blockHtml("Заголовок", "menu-title", s.menu.title)}
+      ${I.blockHtml("Строка под заголовком", "menu-sub", s.menu.subtitle, { multiline: true, rows: 3 })}
+    </div>
+    <div class="section-card">
       <h2>Доставка</h2>
       ${I.blockHtml("Заголовок", "del-title", s.delivery.title)}
       ${I.blockHtml("Описание", "del-desc", s.delivery.description, { multiline: true, rows: 3 })}
@@ -1429,6 +1448,9 @@ function readSettingsForm() {
   s.hero.subtitle = I.readFrom(form, "hero-subtitle");
   s.hero.ctaWhatsapp = I.readFrom(form, "hero-wa");
   s.hero.ctaInstagram = I.readFrom(form, "hero-ig");
+  s.menu = s.menu || {};
+  s.menu.title = I.readFrom(form, "menu-title");
+  s.menu.subtitle = I.readFrom(form, "menu-sub");
   s.brand.tagline = s.hero.subtitle;
   s.delivery.title = I.readFrom(form, "del-title");
   s.delivery.description = I.readFrom(form, "del-desc");
