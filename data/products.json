@@ -451,7 +451,7 @@
   },
   {
     "id": "product-1792235225449",
-    "categoryId": "frozen",
+    "categoryId": "pancakes",
     "order": 0,
     "name": {
       "ru": "Блинчики с лососем и сливочным сыром",
@@ -521,7 +521,12 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "pancakes",
+      "frozen",
+      "ready"
+    ]
   },
   {
     "id": "product-1792234997854",
@@ -1335,7 +1340,12 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "fit",
+      "pancakes",
+      "ready"
+    ]
   },
   {
     "id": "cabbage-chicken",
