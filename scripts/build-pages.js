@@ -34,7 +34,7 @@ function shell({ lang, head, main, jsonld, attrs, logo, extraScripts }) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   ${head}
-  <link rel="stylesheet" href="/css/style.css?v=55">
+  <link rel="stylesheet" href="/css/style.css?v=56">
   <link rel="icon" href="/images/brand/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/images/brand/apple-touch.png">
   ${scripts}
@@ -62,7 +62,7 @@ function shell({ lang, head, main, jsonld, attrs, logo, extraScripts }) {
   </footer>
   <script src="/js/seo.js?v=2"></script>
   <script src="/js/pricing.js?v=2"></script>
-  <script src="/js/app.js?v=33"></script>
+  <script src="/js/app.js?v=34"></script>
   <script src="/js/cart.js?v=22"></script>
   <script src="/js/product.js?v=8"></script>
   ${extraScripts || ""}
@@ -484,7 +484,7 @@ function build() {
         main: body.html,
         jsonld: [seo.categoryJsonLd(category, lang, items), body.crumbLd],
         logo: headerLogo,
-        extraScripts: category.id === "fit" ? '<script src="/js/fit-catalog.js?v=8"></script>' : ""
+        extraScripts: category.id === "fit" ? '<script src="/js/fit-catalog.js?v=9"></script>' : ""
       });
       const rel = seo.pagePath("category", category.id, lang).replace(/^\//, "") + "index.html";
       write(rel, html);

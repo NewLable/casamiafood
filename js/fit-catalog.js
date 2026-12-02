@@ -81,50 +81,8 @@
     writeStore(KCAL_KEY, nextKcal == null ? "" : String(nextKcal));
   }
 
-  const hScrollBound = new WeakSet();
-
   function bindHScroll(el) {
-    if (!el || hScrollBound.has(el)) return;
-    hScrollBound.add(el);
-    el.addEventListener("wheel", (event) => {
-      if (el.scrollWidth <= el.clientWidth + 2) return;
-      const delta = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY;
-      if (!delta) return;
-      el.scrollLeft += delta;
-      event.preventDefault();
-    }, { passive: false });
-    let drag = null;
-    el.addEventListener("pointerdown", (event) => {
-      if (event.pointerType === "mouse" && event.button !== 0) return;
-      drag = { id: event.pointerId, x: event.clientX, left: el.scrollLeft, moved: false, captured: false };
-    });
-    el.addEventListener("pointermove", (event) => {
-      if (!drag || event.pointerId !== drag.id) return;
-      const dx = event.clientX - drag.x;
-      if (Math.abs(dx) > 8) drag.moved = true;
-      if (!drag.moved) return;
-      el.scrollLeft = drag.left - dx;
-      if (!drag.captured) {
-        drag.captured = true;
-        el.setPointerCapture?.(event.pointerId);
-      }
-    });
-    const end = (event) => {
-      if (!drag || event.pointerId !== drag.id) return;
-      const moved = drag.moved;
-      drag = null;
-      if (!moved) return;
-      const stopClick = (clickEvent) => {
-        clickEvent.preventDefault();
-        clickEvent.stopPropagation();
-      };
-      el.addEventListener("click", stopClick, true);
-      window.setTimeout(() => el.removeEventListener("click", stopClick, true), 0);
-    };
-    el.addEventListener("pointerup", end);
-    el.addEventListener("pointercancel", () => {
-      drag = null;
-    });
+    CasaMia.bindChipScroll(el);
   }
 
   function fold(value) {

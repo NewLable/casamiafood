@@ -875,6 +875,59 @@ const CasaMia = (() => {
       </article>`;
   }
 
+  function bindChipScroll(el) {
+    if (!el || el.dataset.chipScroll === "1") return;
+    el.dataset.chipScroll = "1";
+    const frame = document.createElement("div");
+    frame.className = "hscroll-frame";
+    if (el.classList.contains("fit-shelves")) frame.classList.add("hscroll-frame--shelves");
+    el.before(frame);
+    frame.append(el);
+
+    const next = document.createElement("button");
+    next.type = "button";
+    next.className = "hscroll-next";
+    next.tabIndex = -1;
+    next.setAttribute("aria-hidden", "true");
+    next.innerHTML = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>`;
+    frame.append(next);
+
+    const paint = () => {
+      const hidden = el.hidden || el.getClientRects().length === 0;
+      const max = Math.max(0, el.scrollWidth - el.clientWidth);
+      const overflow = !hidden && max > 6;
+      frame.classList.toggle("is-overflow", overflow);
+      frame.classList.toggle("at-start", !overflow || el.scrollLeft <= 2);
+      frame.classList.toggle("at-end", !overflow || el.scrollLeft >= max - 2);
+    };
+
+    el.addEventListener("scroll", paint, { passive: true });
+    next.addEventListener("click", () => {
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      el.scrollBy({
+        left: Math.max(140, Math.round(el.clientWidth * 0.72)),
+        behavior: reduce ? "auto" : "smooth"
+      });
+    });
+    el.addEventListener("wheel", (event) => {
+      if (el.scrollWidth <= el.clientWidth + 2) return;
+      if (Math.abs(event.deltaX) >= Math.abs(event.deltaY) || !event.deltaY) return;
+      el.scrollLeft += event.deltaY;
+      event.preventDefault();
+    }, { passive: false });
+
+    const observer = new MutationObserver(paint);
+    observer.observe(el, { childList: true, attributes: true, attributeFilter: ["hidden"] });
+    if (typeof ResizeObserver !== "undefined") {
+      const resize = new ResizeObserver(paint);
+      resize.observe(el);
+      resize.observe(frame);
+    } else {
+      window.addEventListener("resize", paint);
+    }
+    requestAnimationFrame(paint);
+  }
+
   function bindStickySearch(search) {
     if (!search || search.dataset.stickyBound === "1") return;
     const header = document.querySelector(".site-header");
@@ -1175,6 +1228,7 @@ const CasaMia = (() => {
     pageUrl,
     fitTags,
     fitPortion,
+    bindChipScroll,
     bindStickySearch,
     fitShowLabel,
     catalogFoundLabel,

@@ -968,6 +968,10 @@ textarea {
   margin-bottom: 1.5rem;
 }
 
+.hscroll-next {
+  display: none;
+}
+
 .crumbs {
   display: flex;
   flex-wrap: wrap;
@@ -3335,14 +3339,7 @@ body.cart-open .cart-toasts {
 
   .catalog-layout #filters::-webkit-scrollbar,
   .catalog-layout .fit-shelves::-webkit-scrollbar {
-    display: block;
-    height: 4px;
-  }
-
-  .catalog-layout #filters::-webkit-scrollbar-thumb,
-  .catalog-layout .fit-shelves::-webkit-scrollbar-thumb {
-    background: rgba(92, 107, 60, 0.45);
-    border-radius: 999px;
+    display: none;
   }
 
   .hit-item {
@@ -3390,36 +3387,83 @@ body.cart-open .cart-toasts {
     min-height: 44px;
   }
 
-  .catalog-layout #filters,
-  .catalog-layout .fit-shelves {
+  .catalog-layout .hscroll-frame {
     order: 2;
     grid-column: 1 / -1;
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .catalog-layout .hscroll-frame--shelves {
+    order: 3;
+  }
+
+  .catalog-layout #filters,
+  .catalog-layout .fit-shelves {
     width: 100%;
     max-width: 100%;
     min-width: 0;
     flex-wrap: nowrap;
     overflow-x: auto;
-    overflow-y: hidden;
+    overflow-y: auto;
     overscroll-behavior-x: contain;
     scroll-snap-type: none;
-    scrollbar-width: thin;
-    scrollbar-color: rgba(92, 107, 60, 0.45) transparent;
+    scrollbar-width: none;
     margin-bottom: 0;
-    padding-bottom: 0.4rem;
-    touch-action: pan-y;
+    padding: 0.05rem 0;
+    touch-action: manipulation;
     -webkit-overflow-scrolling: touch;
-    mask-image: none;
-    -webkit-mask-image: none;
+  }
+
+  .catalog-layout #filters::after,
+  .catalog-layout .fit-shelves::after {
+    content: "";
+    flex: 0 0 0.35rem;
   }
 
   .catalog-layout #filters .filter-btn,
   .catalog-layout .fit-shelves .filter-btn {
-    touch-action: pan-y;
+    touch-action: manipulation;
     scroll-snap-align: none;
+    -webkit-user-drag: none;
   }
 
-  .catalog-layout .fit-shelves {
-    order: 3;
+  .hscroll-frame.is-overflow:not(.at-end) > .filters {
+    -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 2.6rem), transparent);
+    mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 2.6rem), transparent);
+  }
+
+  .hscroll-frame.is-overflow:not(.at-start):not(.at-end) > .filters {
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 1.15rem, #000 calc(100% - 2.6rem), transparent);
+    mask-image: linear-gradient(to right, transparent, #000 1.15rem, #000 calc(100% - 2.6rem), transparent);
+  }
+
+  .hscroll-frame.is-overflow.at-end:not(.at-start) > .filters {
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 1.15rem, #000 100%);
+    mask-image: linear-gradient(to right, transparent, #000 1.15rem, #000 100%);
+  }
+
+  .hscroll-next {
+    position: absolute;
+    top: 0.05rem;
+    right: 0;
+    z-index: 2;
+    width: 32px;
+    height: 40px;
+    display: none;
+    place-items: center;
+    border: 0;
+    border-radius: 999px;
+    background: rgba(255, 252, 247, 0.94);
+    color: var(--olive-dark);
+    box-shadow: 0 1px 6px rgba(44, 36, 22, 0.16);
+    cursor: pointer;
+  }
+
+  .hscroll-frame.is-overflow:not(.at-end) .hscroll-next {
+    display: grid;
   }
 
   .catalog-layout .catalog-sort {
@@ -3465,9 +3509,12 @@ body.cart-open .cart-toasts {
   }
 
   .catalog-layout .sort-btn,
-  .catalog-layout .fit-filter-btn,
-  .catalog-layout .filter-btn {
+  .catalog-layout .fit-filter-btn {
     scroll-snap-align: start;
+    min-height: 40px;
+  }
+
+  .catalog-layout .filter-btn {
     min-height: 40px;
   }
 
