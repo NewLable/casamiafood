@@ -146,7 +146,7 @@
         "en": ""
       }
     },
-    "hitOrder": 30
+    "hitOrder": 40
   },
   {
     "id": "product-1792246662016",
@@ -591,7 +591,7 @@
         "en": ""
       }
     },
-    "hitOrder": 50
+    "hitOrder": 60
   },
   {
     "id": "pelmeni-turkey",
@@ -740,7 +740,7 @@
         "en": ""
       }
     },
-    "hitOrder": 70
+    "hitOrder": 80
   },
   {
     "id": "vareniki-potato",
@@ -1257,7 +1257,7 @@
         "en": ""
       }
     },
-    "hitOrder": 90
+    "hitOrder": 100
   },
   {
     "id": "cabbage-chicken-beef",
@@ -1480,7 +1480,7 @@
         "en": ""
       }
     },
-    "hitOrder": 80
+    "hitOrder": 90
   },
   {
     "id": "meatballs-chicken",
@@ -1777,7 +1777,7 @@
         "en": ""
       }
     },
-    "hitOrder": 20
+    "hitOrder": 50
   },
   {
     "id": "pancakes-chicken-mushroom",
@@ -1852,7 +1852,7 @@
         "en": ""
       }
     },
-    "hitOrder": 100
+    "hitOrder": 110
   },
   {
     "id": "pancakes-cottage-raisin",
@@ -2149,7 +2149,7 @@
         "en": ""
       }
     },
-    "hitOrder": 110
+    "hitOrder": 120
   },
   {
     "id": "salad-olivier-premium",
@@ -2298,7 +2298,7 @@
         "en": ""
       }
     },
-    "hitOrder": 40
+    "hitOrder": 30
   },
   {
     "id": "salad-forest-heart",
@@ -2373,7 +2373,7 @@
         "en": ""
       }
     },
-    "hitOrder": 60
+    "hitOrder": 70
   },
   {
     "id": "salad-forest-heart-turkey",
@@ -3680,7 +3680,7 @@
       "images/products/cinnabon.webp"
     ],
     "badges": {
-      "hit": true,
+      "hit": false,
       "new": false,
       "sale": false
     },
@@ -3700,8 +3700,7 @@
         "tr": "",
         "en": ""
       }
-    },
-    "hitOrder": 120
+    }
   },
   {
     "id": "fit-vinaigrette",
@@ -4008,7 +4007,7 @@
     ],
     "thumbnail": "images/cards-test/card-syrniki-vanilla.webp",
     "badges": {
-      "hit": false,
+      "hit": true,
       "new": true,
       "sale": false
     },
@@ -4027,7 +4026,8 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "hitOrder": 20
   },
   {
     "id": "fit-greek",
