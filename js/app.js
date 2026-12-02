@@ -790,12 +790,13 @@ const CasaMia = (() => {
 
   async function loadData() {
     const base = document.body.dataset.base || "";
+    const fresh = { cache: "no-store" };
     const [p, c, s, revRes, galleryRes] = await Promise.all([
-      fetch(`${base}data/products.json`).then((r) => r.json()),
-      fetch(`${base}data/categories.json`).then((r) => r.json()),
-      fetch(`${base}data/settings.json?v=3`).then((r) => r.json()),
-      fetch(`${base}data/reviews.json`).then((r) => (r.ok ? r.json() : [])).catch(() => []),
-      fetch(`${base}data/gallery.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null)
+      fetch(`${base}data/products.json`, fresh).then((r) => r.json()),
+      fetch(`${base}data/categories.json`, fresh).then((r) => r.json()),
+      fetch(`${base}data/settings.json?v=3`, fresh).then((r) => r.json()),
+      fetch(`${base}data/reviews.json`, fresh).then((r) => (r.ok ? r.json() : [])).catch(() => []),
+      fetch(`${base}data/gallery.json`, fresh).then((r) => (r.ok ? r.json() : null)).catch(() => null)
     ]);
     products = p.sort((a, b) => a.order - b.order);
     categories = c.sort((a, b) => a.order - b.order);
