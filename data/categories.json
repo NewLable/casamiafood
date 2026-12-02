@@ -2,7 +2,7 @@
   {
     "id": "frozen",
     "emoji": "🧊",
-    "order": 1,
+    "order": 4,
     "color": "#5c6b3c",
     "enabled": true,
     "name": {
@@ -83,7 +83,7 @@
   {
     "id": "fit",
     "emoji": "🌿",
-    "order": 4,
+    "order": 1,
     "color": "#5c6b3c",
     "enabled": true,
     "name": {
