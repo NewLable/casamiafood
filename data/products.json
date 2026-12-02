@@ -146,7 +146,11 @@
         "en": ""
       }
     },
-    "hitOrder": 40
+    "hitOrder": 40,
+    "categoryIds": [
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "ready-gnocchetti-shrimp",
@@ -1926,7 +1930,12 @@
         "en": ""
       }
     },
-    "hitOrder": 50
+    "hitOrder": 50,
+    "categoryIds": [
+      "pancakes",
+      "frozen",
+      "ready"
+    ]
   },
   {
     "id": "pancakes-chicken-mushroom",
@@ -2001,7 +2010,12 @@
         "en": ""
       }
     },
-    "hitOrder": 110
+    "hitOrder": 110,
+    "categoryIds": [
+      "pancakes",
+      "frozen",
+      "ready"
+    ]
   },
   {
     "id": "pancakes-cottage-raisin",
@@ -2075,7 +2089,12 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "pancakes",
+      "frozen",
+      "ready"
+    ]
   },
   {
     "id": "pancakes-apple",
@@ -2149,7 +2168,12 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "pancakes",
+      "frozen",
+      "ready"
+    ]
   },
   {
     "id": "pancakes-turkey-spinach",
@@ -2223,7 +2247,12 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "pancakes",
+      "frozen",
+      "ready"
+    ]
   },
   {
     "id": "salad-olivier",
@@ -2298,7 +2327,11 @@
         "en": ""
       }
     },
-    "hitOrder": 120
+    "hitOrder": 120,
+    "categoryIds": [
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "salad-olivier-premium",
@@ -2372,7 +2405,11 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "salad-salmon",
@@ -2447,7 +2484,11 @@
         "en": ""
       }
     },
-    "hitOrder": 30
+    "hitOrder": 30,
+    "categoryIds": [
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "salad-forest-heart",
@@ -2522,7 +2563,11 @@
         "en": ""
       }
     },
-    "hitOrder": 70
+    "hitOrder": 70,
+    "categoryIds": [
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "salad-forest-heart-turkey",
@@ -2596,7 +2641,11 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "pasta-classic",
@@ -2881,7 +2930,12 @@
         "tr": "Glow & Balance FIT kase, 450 g, kinoa ve fırın sebze. Siparişe özel. Antalya, Casa Mia.",
         "en": "Glow & Balance FIT bowl, 450 g, quinoa and roasted vegetables. Made to order. Antalya, Casa Mia."
       }
-    }
+    },
+    "categoryIds": [
+      "fit",
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "sauce-tomato-basil",
@@ -2955,7 +3009,11 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "pasta",
+      "ready"
+    ]
   },
   {
     "id": "fit-bordo",
@@ -3044,7 +3102,12 @@
         "tr": "Pancar ve beyaz peynirli FIT kase, 450 g, siparişe özel. Antalya, Casa Mia.",
         "en": "Beet and feta FIT bowl, 450 g, made to order. Delivery in Antalya from Casa Mia."
       }
-    }
+    },
+    "categoryIds": [
+      "fit",
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "fit-tuna",
@@ -3133,7 +3196,12 @@
         "tr": "Ton balıklı FIT kase, 500 g, sostan yaklaşık 279 kcal. Siparişe özel. Antalya.",
         "en": "Tuna FIT bowl, 500 g, about 279 kcal without dressing. Made to order. Antalya."
       }
-    }
+    },
+    "categoryIds": [
+      "fit",
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "fit-power",
@@ -3222,7 +3290,12 @@
         "tr": "Hindi ve avokadolu FIT kase, 550 g, siparişe özel. Antalya, Casa Mia.",
         "en": "Turkey and avocado FIT bowl, 550 g, made to order. Antalya, Casa Mia."
       }
-    }
+    },
+    "categoryIds": [
+      "fit",
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "fit-caesar",
@@ -3311,7 +3384,12 @@
         "tr": "Tavuklu hafif Sezar, 500 g, siparişe özel. Antalya, Casa Mia.",
         "en": "Light chicken Caesar, 500 g, made to order. Delivery in Antalya from Casa Mia."
       }
-    }
+    },
+    "categoryIds": [
+      "fit",
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "fit-citrus-shrimp",
@@ -3400,7 +3478,12 @@
         "tr": "Karides ve portakallı FIT salata, 450 g, siparişe özel. Antalya, Casa Mia.",
         "en": "Shrimp and orange FIT salad, 450 g, made to order. Antalya, Casa Mia."
       }
-    }
+    },
+    "categoryIds": [
+      "fit",
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "fit-pumpkin",
@@ -3489,7 +3572,12 @@
       "ua": "Basil & Lemon",
       "tr": "Basil & Lemon",
       "en": "Basil & Lemon"
-    }
+    },
+    "categoryIds": [
+      "fit",
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "fit-broccoli",
@@ -3579,7 +3667,12 @@
       "tr": "Basil & Lemon",
       "en": "Basil & Lemon"
     },
-    "hitOrder": 10
+    "hitOrder": 10,
+    "categoryIds": [
+      "fit",
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "fit-smoothie",
@@ -3662,7 +3755,11 @@
         "tr": "Casa Mia smoothie, 350 g bardak, sadece taze ürünlerden siparişe özel. Antalya teslimatı.",
         "en": "Casa Mia smoothie, 350 g glass, made to order from fresh ingredients. Delivery in Antalya."
       }
-    }
+    },
+    "categoryIds": [
+      "fit",
+      "ready"
+    ]
   },
   {
     "id": "fit-shrimp",
@@ -3751,7 +3848,12 @@
       "ua": "Light Caesar",
       "tr": "Light Caesar",
       "en": "Light Caesar"
-    }
+    },
+    "categoryIds": [
+      "fit",
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "cinnabon",
@@ -3849,7 +3951,12 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "frozen",
+      "bakery",
+      "ready"
+    ]
   },
   {
     "id": "fit-vinaigrette",
@@ -3938,7 +4045,12 @@
         "tr": "Fırın sebzeli vinegret, 500 g, zeytinyağlı. Siparişe özel. Antalya, Casa Mia.",
         "en": "Roasted vinaigrette, 500 g, already dressed with olive oil. Made to order. Antalya, Casa Mia."
       }
-    }
+    },
+    "categoryIds": [
+      "fit",
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "tiramisu",
@@ -4012,7 +4124,11 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "bakery",
+      "ready"
+    ]
   },
   {
     "id": "fit-avocado-chicken",
@@ -4101,7 +4217,12 @@
         "tr": "Tavuk, avokado ve nohutlu FIT kase, 500 g, siparişe özel. Antalya, Casa Mia.",
         "en": "Chicken, avocado and chickpea FIT bowl, 500 g, made to order. Antalya, Casa Mia."
       }
-    }
+    },
+    "categoryIds": [
+      "fit",
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "syrniki",
@@ -4176,11 +4297,16 @@
         "en": ""
       }
     },
-    "hitOrder": 20
+    "hitOrder": 20,
+    "categoryIds": [
+      "frozen",
+      "bakery",
+      "ready"
+    ]
   },
   {
     "id": "fit-greek",
-    "categoryId": "fit",
+    "categoryId": "ready",
     "order": 520,
     "fitShelf": "salad",
     "madeToOrder": true,
@@ -4265,7 +4391,12 @@
         "tr": "Beyaz peynirli ve zeytinli Yunan FIT kasesi, 450 g, siparişe özel. Antalya, Casa Mia.",
         "en": "Greek FIT bowl with feta and olives, 450 g, made to order. Antalya, Casa Mia."
       }
-    }
+    },
+    "categoryIds": [
+      "fit",
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "syrniki-matcha",
@@ -4339,7 +4470,12 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "frozen",
+      "bakery",
+      "ready"
+    ]
   },
   {
     "id": "fit-plant",
@@ -4428,7 +4564,12 @@
         "tr": "Nohut ve kinoalı bitkisel FIT kase, 450 g, siparişe özel. Antalya, Casa Mia.",
         "en": "Plant FIT bowl with chickpeas and quinoa, 450 g, made to order. Antalya, Casa Mia."
       }
-    }
+    },
+    "categoryIds": [
+      "fit",
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "fit-salmon",
@@ -4517,7 +4658,12 @@
         "tr": "Somon ve avokadolu FIT kase, 500 g, siparişe özel. Antalya, Casa Mia.",
         "en": "Salmon and avocado FIT bowl, 500 g, made to order. Antalya, Casa Mia."
       }
-    }
+    },
+    "categoryIds": [
+      "fit",
+      "salads",
+      "ready"
+    ]
   },
   {
     "id": "aspic-chicken",
@@ -4591,7 +4737,10 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "ready"
+    ]
   },
   {
     "id": "fit-smoothie-pink",
@@ -4675,7 +4824,11 @@
         "en": "Pink Glow, 350 ml glass, made to order. Antalya, Casa Mia."
       }
     },
-    "nutritionGrams": 345
+    "nutritionGrams": 345,
+    "categoryIds": [
+      "fit",
+      "ready"
+    ]
   },
   {
     "id": "ready-cabbage-chicken",
@@ -4749,7 +4902,10 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "ready"
+    ]
   },
   {
     "id": "fit-smoothie-mango",
@@ -4833,7 +4989,11 @@
         "en": "Golden Mango, 350 ml glass, made to order. Antalya, Casa Mia."
       }
     },
-    "nutritionGrams": 305
+    "nutritionGrams": 305,
+    "categoryIds": [
+      "fit",
+      "ready"
+    ]
   },
   {
     "id": "ready-cabbage-mixed",
@@ -4907,7 +5067,10 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "ready"
+    ]
   },
   {
     "id": "fit-smoothie-berry",
@@ -4991,7 +5154,11 @@
         "en": "Berry Velvet, 350 ml glass, made to order. Antalya, Casa Mia."
       }
     },
-    "nutritionGrams": 315
+    "nutritionGrams": 315,
+    "categoryIds": [
+      "fit",
+      "ready"
+    ]
   },
   {
     "id": "ready-stuffed-pepper",
@@ -5065,7 +5232,10 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "ready"
+    ]
   },
   {
     "id": "fit-smoothie-choco",
@@ -5149,7 +5319,11 @@
         "en": "Choco Nut, 350 ml glass, made to order. Antalya, Casa Mia."
       }
     },
-    "nutritionGrams": 290
+    "nutritionGrams": 290,
+    "categoryIds": [
+      "fit",
+      "ready"
+    ]
   },
   {
     "id": "fit-smoothie-matcha",
@@ -5233,7 +5407,11 @@
         "en": "Matcha Cloud, 350 ml glass, made to order. Antalya, Casa Mia."
       }
     },
-    "nutritionGrams": 260
+    "nutritionGrams": 260,
+    "categoryIds": [
+      "fit",
+      "ready"
+    ]
   },
   {
     "id": "fit-smoothie-ruby",
@@ -5317,7 +5495,11 @@
         "en": "Ruby Cacao, 350 ml glass, made to order. Antalya, Casa Mia."
       }
     },
-    "nutritionGrams": 285
+    "nutritionGrams": 285,
+    "categoryIds": [
+      "fit",
+      "ready"
+    ]
   },
   {
     "id": "fit-smoothie-green",
@@ -5401,7 +5583,11 @@
         "en": "Green Detox, 350 ml glass, made to order. Antalya, Casa Mia."
       }
     },
-    "nutritionGrams": 315
+    "nutritionGrams": 315,
+    "categoryIds": [
+      "fit",
+      "ready"
+    ]
   },
   {
     "id": "fit-smoothie-tropical",
@@ -5485,7 +5671,11 @@
         "en": "Tropical Cloud, 350 ml glass, made to order. Antalya, Casa Mia."
       }
     },
-    "nutritionGrams": 330
+    "nutritionGrams": 330,
+    "categoryIds": [
+      "fit",
+      "ready"
+    ]
   },
   {
     "id": "fit-smoothie-strawberry",
@@ -5569,7 +5759,11 @@
         "en": "Strawberry Cream, 350 ml glass, made to order. Antalya, Casa Mia."
       }
     },
-    "nutritionGrams": 360
+    "nutritionGrams": 360,
+    "categoryIds": [
+      "fit",
+      "ready"
+    ]
   },
   {
     "id": "soup-kharcho",
@@ -5643,14 +5837,17 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "ready",
+      "soups"
+    ]
   },
   {
     "id": "fit-candy",
     "categoryId": "fit",
     "order": 700,
     "fitShelf": "candy",
-    "madeToOrder": false,
     "name": {
       "ru": "NutriBalls",
       "ua": "NutriBalls",
@@ -5726,7 +5923,11 @@
         "tr": "NutriBalls, yaklaşık 10 g, şekersiz. Kuruyemiş, kuru meyve, susam ve hindistan cevizi. Antalya, Casa Mia.",
         "en": "NutriBalls candy, about 10 g, no sugar. Nuts, dried fruit, sesame and coconut. Antalya, Casa Mia."
       }
-    }
+    },
+    "categoryIds": [
+      "fit",
+      "ready"
+    ]
   },
   {
     "id": "soup-chicken-meatballs",
@@ -5800,14 +6001,17 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "ready",
+      "soups"
+    ]
   },
   {
     "id": "fit-candy-box",
     "categoryId": "fit",
     "order": 710,
     "fitShelf": "candy",
-    "madeToOrder": false,
     "name": {
       "ru": "NutriBalls Box",
       "ua": "NutriBalls Box",
@@ -5882,7 +6086,11 @@
         "tr": "5 adet şekersiz NutriBalls seti, yaklaşık 50 g. Antalya, Casa Mia.",
         "en": "A set of 5 sugar-free NutriBalls, about 50 g. Delivery in Antalya, Casa Mia."
       }
-    }
+    },
+    "categoryIds": [
+      "fit",
+      "ready"
+    ]
   },
   {
     "id": "soup-solyanka",
@@ -5956,7 +6164,11 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "ready",
+      "soups"
+    ]
   },
   {
     "id": "product-1789221227986",
@@ -6030,11 +6242,14 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "frozen"
+    ]
   },
   {
     "id": "product-1789470095259",
-    "categoryId": "frozen",
+    "categoryId": "ready",
     "order": 750,
     "name": {
       "ru": "Творог домашний 4%",
@@ -6104,7 +6319,12 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "fit",
+      "frozen",
+      "ready"
+    ]
   },
   {
     "id": "product-1791717012890",
@@ -6178,7 +6398,11 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "frozen",
+      "ready"
+    ]
   },
   {
     "id": "product-1791719428343",
@@ -6252,11 +6476,15 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "frozen",
+      "ready"
+    ]
   },
   {
     "id": "product-1791815249096",
-    "categoryId": "frozen",
+    "categoryId": "ready",
     "order": 780,
     "name": {
       "ru": "Лосось слабосолёный",
@@ -6326,11 +6554,15 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "fit",
+      "ready"
+    ]
   },
   {
     "id": "salmon-norway",
-    "categoryId": "frozen",
+    "categoryId": "ready",
     "order": 790,
     "name": {
       "ru": "Сёмга норвежская слабосолёная",
@@ -6400,14 +6632,16 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "ready"
+    ]
   },
   {
     "id": "fit-sauce-dijon",
     "categoryId": "fit",
     "order": 800,
     "fitShelf": "dressing",
-    "madeToOrder": false,
     "name": {
       "ru": "Dijon & Lemon — заправка для салата",
       "ua": "Dijon & Lemon — заправка для салату",
@@ -6481,7 +6715,10 @@
       "protein": 0.8,
       "fat": 63.3,
       "carbs": 1.5
-    }
+    },
+    "categoryIds": [
+      "fit"
+    ]
   },
   {
     "id": "fit-sauce-basil",
