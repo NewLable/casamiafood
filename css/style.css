@@ -968,6 +968,7 @@ textarea {
   margin-bottom: 1.5rem;
 }
 
+.hscroll-prev,
 .hscroll-next {
   display: none;
 }
@@ -3436,19 +3437,19 @@ body.cart-open .cart-toasts {
   }
 
   .hscroll-frame.is-overflow:not(.at-start):not(.at-end) > .filters {
-    -webkit-mask-image: linear-gradient(to right, transparent, #000 1.15rem, #000 calc(100% - 2.6rem), transparent);
-    mask-image: linear-gradient(to right, transparent, #000 1.15rem, #000 calc(100% - 2.6rem), transparent);
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 2.6rem, #000 calc(100% - 2.6rem), transparent);
+    mask-image: linear-gradient(to right, transparent, #000 2.6rem, #000 calc(100% - 2.6rem), transparent);
   }
 
   .hscroll-frame.is-overflow.at-end:not(.at-start) > .filters {
-    -webkit-mask-image: linear-gradient(to right, transparent, #000 1.15rem, #000 100%);
-    mask-image: linear-gradient(to right, transparent, #000 1.15rem, #000 100%);
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 2.6rem, #000 100%);
+    mask-image: linear-gradient(to right, transparent, #000 2.6rem, #000 100%);
   }
 
+  .hscroll-prev,
   .hscroll-next {
     position: absolute;
     top: 0.05rem;
-    right: 0;
     z-index: 2;
     width: 32px;
     height: 40px;
@@ -3462,6 +3463,15 @@ body.cart-open .cart-toasts {
     cursor: pointer;
   }
 
+  .hscroll-prev {
+    left: 0;
+  }
+
+  .hscroll-next {
+    right: 0;
+  }
+
+  .hscroll-frame.is-overflow:not(.at-start) .hscroll-prev,
   .hscroll-frame.is-overflow:not(.at-end) .hscroll-next {
     display: grid;
   }

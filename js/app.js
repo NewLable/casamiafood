@@ -884,13 +884,20 @@ const CasaMia = (() => {
     el.before(frame);
     frame.append(el);
 
+    const icon = (path) => `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="${path}"/></svg>`;
+    const prev = document.createElement("button");
     const next = document.createElement("button");
+    prev.type = "button";
     next.type = "button";
+    prev.className = "hscroll-prev";
     next.className = "hscroll-next";
+    prev.tabIndex = -1;
     next.tabIndex = -1;
+    prev.setAttribute("aria-hidden", "true");
     next.setAttribute("aria-hidden", "true");
-    next.innerHTML = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>`;
-    frame.append(next);
+    prev.innerHTML = icon("m15 6-6 6 6 6");
+    next.innerHTML = icon("m9 6 6 6-6 6");
+    frame.append(prev, next);
 
     const paint = () => {
       const hidden = el.hidden || el.getClientRects().length === 0;
@@ -901,20 +908,57 @@ const CasaMia = (() => {
       frame.classList.toggle("at-end", !overflow || el.scrollLeft >= max - 2);
     };
 
-    el.addEventListener("scroll", paint, { passive: true });
-    next.addEventListener("click", () => {
+    const step = (direction) => {
       const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       el.scrollBy({
-        left: Math.max(140, Math.round(el.clientWidth * 0.72)),
+        left: direction * Math.max(140, Math.round(el.clientWidth * 0.72)),
         behavior: reduce ? "auto" : "smooth"
       });
-    });
+    };
+
+    el.addEventListener("scroll", paint, { passive: true });
+    prev.addEventListener("click", () => step(-1));
+    next.addEventListener("click", () => step(1));
     el.addEventListener("wheel", (event) => {
-      if (el.scrollWidth <= el.clientWidth + 2) return;
-      if (Math.abs(event.deltaX) >= Math.abs(event.deltaY) || !event.deltaY) return;
-      el.scrollLeft += event.deltaY;
+      const max = el.scrollWidth - el.clientWidth;
+      if (max <= 2) return;
+      const delta = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY;
+      if (!delta) return;
+      const nextLeft = Math.min(max, Math.max(0, el.scrollLeft + delta));
+      if (nextLeft === el.scrollLeft) return;
+      el.scrollLeft = nextLeft;
       event.preventDefault();
     }, { passive: false });
+
+    let drag = null;
+    el.addEventListener("pointerdown", (event) => {
+      if (event.pointerType !== "mouse" || event.button !== 0) return;
+      drag = { id: event.pointerId, x: event.clientX, left: el.scrollLeft, moved: false };
+    });
+    el.addEventListener("pointermove", (event) => {
+      if (!drag || event.pointerId !== drag.id) return;
+      const dx = event.clientX - drag.x;
+      if (!drag.moved && Math.abs(dx) < 4) return;
+      if (!drag.moved) {
+        drag.moved = true;
+        el.setPointerCapture?.(event.pointerId);
+      }
+      el.scrollLeft = drag.left - dx;
+    });
+    const endDrag = (event) => {
+      if (!drag || event.pointerId !== drag.id) return;
+      const moved = drag.moved;
+      drag = null;
+      if (!moved) return;
+      const stopClick = (clickEvent) => {
+        clickEvent.preventDefault();
+        clickEvent.stopPropagation();
+      };
+      el.addEventListener("click", stopClick, true);
+      window.setTimeout(() => el.removeEventListener("click", stopClick, true), 0);
+    };
+    el.addEventListener("pointerup", endDrag);
+    el.addEventListener("pointercancel", endDrag);
 
     const observer = new MutationObserver(paint);
     observer.observe(el, { childList: true, attributes: true, attributeFilter: ["hidden"] });
