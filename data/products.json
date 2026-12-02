@@ -154,7 +154,7 @@
   },
   {
     "id": "ready-gnocchetti-shrimp",
-    "categoryId": "ready",
+    "categoryId": "pasta",
     "order": -21,
     "name": {
       "ru": "Gnocchetti с креветками и брокколи",
@@ -206,7 +206,7 @@
     ],
     "thumbnail": "images/products/ready-gnocchetti-shrimp-plate.webp",
     "badges": {
-      "hit": false,
+      "hit": true,
       "new": true,
       "sale": false
     },
@@ -227,8 +227,10 @@
       }
     },
     "categoryIds": [
+      "pasta",
       "ready"
-    ]
+    ],
+    "hitOrder": 50
   },
   {
     "id": "product-1792246662016",
@@ -835,7 +837,7 @@
         "en": ""
       }
     },
-    "hitOrder": 80
+    "hitOrder": 90
   },
   {
     "id": "vareniki-potato",
@@ -1431,7 +1433,7 @@
         "en": ""
       }
     },
-    "hitOrder": 100
+    "hitOrder": 110
   },
   {
     "id": "cabbage-chicken-beef",
@@ -1654,7 +1656,7 @@
         "en": ""
       }
     },
-    "hitOrder": 90
+    "hitOrder": 100
   },
   {
     "id": "meatballs-chicken",
@@ -1951,7 +1953,7 @@
         "en": ""
       }
     },
-    "hitOrder": 50,
+    "hitOrder": 70,
     "categoryIds": [
       "pancakes",
       "frozen",
@@ -2031,7 +2033,7 @@
         "en": ""
       }
     },
-    "hitOrder": 110,
+    "hitOrder": 120,
     "categoryIds": [
       "pancakes",
       "frozen",
@@ -2348,7 +2350,7 @@
         "en": ""
       }
     },
-    "hitOrder": 120,
+    "hitOrder": 130,
     "categoryIds": [
       "salads",
       "ready"
@@ -2584,7 +2586,7 @@
         "en": ""
       }
     },
-    "hitOrder": 70,
+    "hitOrder": 80,
     "categoryIds": [
       "salads",
       "ready"
