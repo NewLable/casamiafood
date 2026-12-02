@@ -187,7 +187,7 @@
       "en": "Serve straight away."
     },
     "price": 600,
-    "priceUnit": "piece",
+    "priceUnit": "kg",
     "weight": 450,
     "weightUnit": "g",
     "quantityType": "piece",
@@ -200,11 +200,9 @@
       "en": "portion"
     },
     "images": [
-      "images/products/ready-gnocchetti-shrimp-ref-1.webp",
-      "images/products/ready-gnocchetti-shrimp-ref-2.webp",
-      "images/products/ready-gnocchetti-shrimp-ref-3.webp"
+      "images/products/ready-gnocchetti-shrimp.webp"
     ],
-    "thumbnail": "images/products/ready-gnocchetti-shrimp-ref-1.webp",
+    "thumbnail": "images/products/ready-gnocchetti-shrimp-thumb.webp",
     "badges": {
       "hit": false,
       "new": true,
@@ -225,7 +223,10 @@
         "tr": "",
         "en": ""
       }
-    }
+    },
+    "categoryIds": [
+      "ready"
+    ]
   },
   {
     "id": "product-1792246662016",
