@@ -103,7 +103,8 @@
     const res = await fetch(`${API}${path}`, {
       method,
       headers: headers(t),
-      body: body ? JSON.stringify(body) : undefined
+      body: body ? JSON.stringify(body) : undefined,
+      cache: "no-store"
     });
 
     let data = null;

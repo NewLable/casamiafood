@@ -1768,6 +1768,7 @@ async function checkGithubOnStart() {
   const result = await CasaMiaGitHub.verify(cfg);
   state.connected = result.ok;
   setGhStatus(result.ok ? "ok" : "bad", result.ok ? `✅ Подключено. ${result.name}` : `❌ ${result.reason}`);
+  if (result.ok) await syncSiteVersion();
   refreshChrome();
   if (result.ok) loadCommits();
 }
@@ -1792,6 +1793,7 @@ async function saveGithubConnection(e) {
   state.connected = result.ok;
   if (result.ok) {
     setGhStatus("ok", `✅ Подключено. ${result.name}`);
+    await syncSiteVersion();
     toast("GitHub подключён", "ok");
     loadCommits();
   } else {
@@ -1868,14 +1870,37 @@ function paintVersion() {
   if (label) label.textContent = `Версия ${state.siteVersion || "—"}`;
 }
 
+async function readRepoVersion() {
+  const file = await CasaMiaGitHub.getFile("data/version.json");
+  if (!file?.content) return null;
+  const data = JSON.parse(decodeGithubText(file));
+  const version = Number(data.version);
+  return Number.isFinite(version) ? version : null;
+}
+
+/* The page first reads the published copy. That copy updates only after
+   GitHub Pages finishes a deploy, so a reload can show an older number
+   than the one just written. Once GitHub is connected, the pill follows
+   the repository and never steps backwards to a lagging publish. */
+async function syncSiteVersion() {
+  if (!CasaMiaGitHub.hasConnection()) return;
+  try {
+    const remote = await readRepoVersion();
+    if (remote == null) return;
+    if (remote >= (Number(state.siteVersion) || 0)) {
+      state.siteVersion = remote;
+      paintVersion();
+    }
+  } catch {
+    /* keep the version loaded with the page */
+  }
+}
+
 async function nextSiteVersion() {
   let remote = Number(state.siteVersion) || 0;
   try {
-    const file = await CasaMiaGitHub.getFile("data/version.json");
-    if (file?.content) {
-      const data = JSON.parse(decodeGithubText(file));
-      remote = Math.max(remote, Number(data.version) || 0);
-    }
+    const repo = await readRepoVersion();
+    if (repo != null) remote = Math.max(remote, repo);
   } catch {
     /* keep the version loaded with the admin */
   }
