@@ -1,86 +1,5 @@
 [
   {
-    "id": "pancakes-cottage-cherry",
-    "categoryId": "pancakes",
-    "order": -1,
-    "name": {
-      "ru": "Блинчики с творогом и вишней",
-      "ua": "Млинці з сиром і вишнею",
-      "tr": "Lorlu vişneli krep",
-      "en": "Cottage cheese and cherry pancakes"
-    },
-    "description": {
-      "ru": "Нежные блинчики с творогом 4% и сочной вишней, с лёгким ароматом ванили. Мягкая творожная начинка и яркая ягодная кислинка — домашний сладкий завтрак или десерт.",
-      "ua": "Ніжні млинці з сиром 4% і соковитою вишнею, з легким ароматом ванілі. М’яка сирна начинка і яскрава ягідна кислинка — домашній солодкий сніданок або десерт.",
-      "tr": "%4 yağlı lor peyniri ve vişneyle hazırlanan, hafif vanilya aromalı yumuşacık krepler. Kremamsı lor dolgusu ve vişnenin canlı ekşiliğiyle ev yapımı tatlı bir kahvaltı veya tatlı.",
-      "en": "Delicate pancakes filled with 4% cottage cheese and juicy cherries, with a light hint of vanilla. A soft cheese filling and bright berry tartness make this a homemade sweet breakfast or dessert."
-    },
-    "ingredients": {
-      "ru": "Молоко, пшеничная мука, яйца, творог 4%, вишня, сахар, соль, подсолнечное масло, ванилин.",
-      "ua": "Молоко, пшеничне борошно, яйця, сир 4%, вишня, цукор, сіль, соняшникова олія, ванілін.",
-      "tr": "Süt, buğday unu, yumurta, %4 yağlı lor peyniri, vişne, şeker, tuz, ayçiçek yağı, vanilin.",
-      "en": "Milk, wheat flour, eggs, 4% cottage cheese, cherries, sugar, salt, sunflower oil, vanillin."
-    },
-    "cook": {
-      "ru": "Разогрейте на сковороде на слабом огне под крышкой или в микроволновой печи до нужной температуры.",
-      "ua": "Розігрійте на сковороді на слабкому вогні під кришкою або в мікрохвильовій печі до потрібної температури.",
-      "tr": "Tavada kısık ateşte kapağı kapalı olarak veya mikrodalgada istediğiniz sıcaklığa gelene kadar ısıtın.",
-      "en": "Reheat in a covered pan over low heat or in the microwave until warmed through."
-    },
-    "serveWith": {
-      "ru": "Подавайте тёплыми. По желанию посыпьте сахарной пудрой или добавьте сметану.",
-      "ua": "Подавайте теплими. За бажанням посипте цукровою пудрою або додайте сметану.",
-      "tr": "Ilık servis edin. Dilerseniz pudra şekeri serpin veya yanında ekşi krema sunun.",
-      "en": "Serve warm. Dust with icing sugar or add sour cream if you like."
-    },
-    "price": 600,
-    "priceUnit": "kg",
-    "weight": 1000,
-    "weightUnit": "g",
-    "images": [
-      "images/cards-test/card-blini-cherry.webp",
-      "images/products/blini-cherry-2.webp",
-      "images/products/blini-cherry-3.webp",
-      "images/products/blini-cherry-4.webp"
-    ],
-    "thumbnail": "images/cards-test/card-blini-cherry.webp",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "quantityType": "kg",
-    "step": 0.5,
-    "min": 1,
-    "unit": {
-      "ru": "кг",
-      "ua": "кг",
-      "tr": "kg",
-      "en": "kg"
-    },
-    "seo": {
-      "title": {
-        "ru": "",
-        "ua": "",
-        "tr": "",
-        "en": ""
-      },
-      "description": {
-        "ru": "",
-        "ua": "",
-        "tr": "",
-        "en": ""
-      }
-    },
-    "categoryIds": [
-      "pancakes",
-      "frozen",
-      "ready"
-    ]
-  },
-  {
     "id": "product-1792937480089",
     "categoryId": "frozen",
     "order": -40,
@@ -542,6 +461,87 @@
         "en": ""
       }
     }
+  },
+  {
+    "id": "pancakes-cottage-cherry",
+    "categoryId": "pancakes",
+    "order": -1,
+    "name": {
+      "ru": "Блинчики с творогом и вишней",
+      "ua": "Млинці з сиром і вишнею",
+      "tr": "Lorlu vişneli krep",
+      "en": "Cottage cheese and cherry pancakes"
+    },
+    "description": {
+      "ru": "Нежные блинчики с творогом 4% и сочной вишней, с лёгким ароматом ванили. Мягкая творожная начинка и яркая ягодная кислинка — домашний сладкий завтрак или десерт.",
+      "ua": "Ніжні млинці з сиром 4% і соковитою вишнею, з легким ароматом ванілі. М’яка сирна начинка і яскрава ягідна кислинка — домашній солодкий сніданок або десерт.",
+      "tr": "%4 yağlı lor peyniri ve vişneyle hazırlanan, hafif vanilya aromalı yumuşacık krepler. Kremamsı lor dolgusu ve vişnenin canlı ekşiliğiyle ev yapımı tatlı bir kahvaltı veya tatlı.",
+      "en": "Delicate pancakes filled with 4% cottage cheese and juicy cherries, with a light hint of vanilla. A soft cheese filling and bright berry tartness make this a homemade sweet breakfast or dessert."
+    },
+    "ingredients": {
+      "ru": "Молоко, пшеничная мука, яйца, творог 4%, вишня, сахар, соль, подсолнечное масло, ванилин.",
+      "ua": "Молоко, пшеничне борошно, яйця, сир 4%, вишня, цукор, сіль, соняшникова олія, ванілін.",
+      "tr": "Süt, buğday unu, yumurta, %4 yağlı lor peyniri, vişne, şeker, tuz, ayçiçek yağı, vanilin.",
+      "en": "Milk, wheat flour, eggs, 4% cottage cheese, cherries, sugar, salt, sunflower oil, vanillin."
+    },
+    "cook": {
+      "ru": "Разогрейте на сковороде на слабом огне под крышкой или в микроволновой печи до нужной температуры.",
+      "ua": "Розігрійте на сковороді на слабкому вогні під кришкою або в мікрохвильовій печі до потрібної температури.",
+      "tr": "Tavada kısık ateşte kapağı kapalı olarak veya mikrodalgada istediğiniz sıcaklığa gelene kadar ısıtın.",
+      "en": "Reheat in a covered pan over low heat or in the microwave until warmed through."
+    },
+    "serveWith": {
+      "ru": "Подавайте тёплыми. По желанию посыпьте сахарной пудрой или добавьте сметану.",
+      "ua": "Подавайте теплими. За бажанням посипте цукровою пудрою або додайте сметану.",
+      "tr": "Ilık servis edin. Dilerseniz pudra şekeri serpin veya yanında ekşi krema sunun.",
+      "en": "Serve warm. Dust with icing sugar or add sour cream if you like."
+    },
+    "price": 650,
+    "priceUnit": "kg",
+    "weight": 1000,
+    "weightUnit": "g",
+    "images": [
+      "images/cards-test/card-blini-cherry.webp",
+      "images/products/blini-cherry-2.webp",
+      "images/products/blini-cherry-3.webp",
+      "images/products/blini-cherry-4.webp"
+    ],
+    "thumbnail": "images/cards-test/card-blini-cherry.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "quantityType": "kg",
+    "step": 0.5,
+    "min": 1,
+    "unit": {
+      "ru": "кг",
+      "ua": "кг",
+      "tr": "kg",
+      "en": "kg"
+    },
+    "seo": {
+      "title": {
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
+      }
+    },
+    "categoryIds": [
+      "pancakes",
+      "frozen",
+      "ready"
+    ]
   },
   {
     "id": "product-1792235225449",
@@ -2851,6 +2851,100 @@
     }
   },
   {
+    "id": "fit-glow",
+    "categoryId": "fit",
+    "order": 410,
+    "fitShelf": "salad",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Салат Glow & Balance",
+      "ua": "Салат Glow & Balance",
+      "tr": "Salata Glow & Balance",
+      "en": "Salad Glow & Balance"
+    },
+    "description": {
+      "ru": "Сбалансированный боул с киноа, запечённым перцем и цукини, черри и петрушкой. Порция 450 г, боул 1000 мл. В комплекте заправка Citronnette.",
+      "ua": "Збалансований боул з кіноа, запеченим перцем і цукіні, чері та петрушкою. Порція 450 г, боул 1000 мл. У комплекті заправка Citronnette.",
+      "tr": "Kinoa, fırın biber ve kabak, çeri domates ve maydanozlu dengeli kase. 450 g, 1000 ml kase. Citronnette sosu dahil.",
+      "en": "A balanced bowl of quinoa, roasted pepper and zucchini, cherry tomatoes and parsley. 450 g in a 1000 ml bowl. Citronnette included."
+    },
+    "ingredients": {
+      "ru": "Киноа, запечённый болгарский перец, запечённый цукини, помидоры черри, петрушка",
+      "ua": "Кіноа, запечений болгарський перець, запечений цукіні, помідори чері, петрушка",
+      "tr": "Kinoa, fırın kırmızı biber, fırın kabak, çeri domates, maydanoz",
+      "en": "Quinoa, roasted bell pepper, roasted zucchini, cherry tomatoes, parsley"
+    },
+    "cook": {
+      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
+      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
+      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
+      "en": "Before serving, add the included sauce and mix well."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "includedDressing": {
+      "ru": "Citronnette",
+      "ua": "Citronnette",
+      "tr": "Citronnette",
+      "en": "Citronnette"
+    },
+    "price": 400,
+    "priceUnit": "pack",
+    "weight": 450,
+    "weightUnit": "g",
+    "nutrition": {
+      "kcal": 66.4,
+      "protein": 2.3,
+      "fat": 1,
+      "carbs": 12.1
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "порция",
+      "ua": "порція",
+      "tr": "porsiyon",
+      "en": "portion"
+    },
+    "images": [
+      "images/fit/fit-glow-1.webp",
+      "images/fit/fit-glow-2.webp",
+      "images/fit/fit-glow-3.webp"
+    ],
+    "thumbnail": "",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Glow & Balance — FIT салат | Casa Mia",
+        "ua": "Glow & Balance — FIT салат | Casa Mia",
+        "tr": "Glow & Balance FIT salata | Casa Mia",
+        "en": "Glow & Balance FIT salad | Casa Mia"
+      },
+      "description": {
+        "ru": "FIT-боул Glow & Balance, 450 г, киноа и запечённые овощи. Под заказ. Доставка в Анталии, Casa Mia.",
+        "ua": "FIT-боул Glow & Balance, 450 г, кіноа і запечені овочі. Під замовлення. Доставка в Анталії, Casa Mia.",
+        "tr": "Glow & Balance FIT kase, 450 g, kinoa ve fırın sebze. Siparişe özel. Antalya, Casa Mia.",
+        "en": "Glow & Balance FIT bowl, 450 g, quinoa and roasted vegetables. Made to order. Antalya, Casa Mia."
+      }
+    },
+    "categoryIds": [
+      "fit",
+      "salads",
+      "ready"
+    ]
+  },
+  {
     "id": "pasta-fettuccine",
     "categoryId": "pasta",
     "order": 410,
@@ -2949,178 +3043,6 @@
     }
   },
   {
-    "id": "fit-glow",
-    "categoryId": "fit",
-    "order": 410,
-    "fitShelf": "salad",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Салат Glow & Balance",
-      "ua": "Салат Glow & Balance",
-      "tr": "Salata Glow & Balance",
-      "en": "Salad Glow & Balance"
-    },
-    "description": {
-      "ru": "Сбалансированный боул с киноа, запечённым перцем и цукини, черри и петрушкой. Порция 450 г, боул 1000 мл. В комплекте заправка Citronnette.",
-      "ua": "Збалансований боул з кіноа, запеченим перцем і цукіні, чері та петрушкою. Порція 450 г, боул 1000 мл. У комплекті заправка Citronnette.",
-      "tr": "Kinoa, fırın biber ve kabak, çeri domates ve maydanozlu dengeli kase. 450 g, 1000 ml kase. Citronnette sosu dahil.",
-      "en": "A balanced bowl of quinoa, roasted pepper and zucchini, cherry tomatoes and parsley. 450 g in a 1000 ml bowl. Citronnette included."
-    },
-    "ingredients": {
-      "ru": "Киноа, запечённый болгарский перец, запечённый цукини, помидоры черри, петрушка",
-      "ua": "Кіноа, запечений болгарський перець, запечений цукіні, помідори чері, петрушка",
-      "tr": "Kinoa, fırın kırmızı biber, fırın kabak, çeri domates, maydanoz",
-      "en": "Quinoa, roasted bell pepper, roasted zucchini, cherry tomatoes, parsley"
-    },
-    "cook": {
-      "ru": "Перед употреблением добавить соус из комплекта, хорошо перемешать.",
-      "ua": "Перед вживанням додати соус із комплекту, добре перемішати.",
-      "tr": "Tüketmeden önce setin sosunu ekleyip iyice karıştırın.",
-      "en": "Before serving, add the included sauce and mix well."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "includedDressing": {
-      "ru": "Citronnette",
-      "ua": "Citronnette",
-      "tr": "Citronnette",
-      "en": "Citronnette"
-    },
-    "price": 400,
-    "priceUnit": "pack",
-    "weight": 450,
-    "weightUnit": "g",
-    "nutrition": {
-      "kcal": 66.4,
-      "protein": 2.3,
-      "fat": 1,
-      "carbs": 12.1
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "порция",
-      "ua": "порція",
-      "tr": "porsiyon",
-      "en": "portion"
-    },
-    "images": [
-      "images/fit/fit-glow-1.webp",
-      "images/fit/fit-glow-2.webp",
-      "images/fit/fit-glow-3.webp"
-    ],
-    "thumbnail": "",
-    "badges": {
-      "hit": false,
-      "new": true,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Glow & Balance — FIT салат | Casa Mia",
-        "ua": "Glow & Balance — FIT салат | Casa Mia",
-        "tr": "Glow & Balance FIT salata | Casa Mia",
-        "en": "Glow & Balance FIT salad | Casa Mia"
-      },
-      "description": {
-        "ru": "FIT-боул Glow & Balance, 450 г, киноа и запечённые овощи. Под заказ. Доставка в Анталии, Casa Mia.",
-        "ua": "FIT-боул Glow & Balance, 450 г, кіноа і запечені овочі. Під замовлення. Доставка в Анталії, Casa Mia.",
-        "tr": "Glow & Balance FIT kase, 450 g, kinoa ve fırın sebze. Siparişe özel. Antalya, Casa Mia.",
-        "en": "Glow & Balance FIT bowl, 450 g, quinoa and roasted vegetables. Made to order. Antalya, Casa Mia."
-      }
-    },
-    "categoryIds": [
-      "fit",
-      "salads",
-      "ready"
-    ]
-  },
-  {
-    "id": "sauce-tomato-basil",
-    "categoryId": "pasta",
-    "order": 420,
-    "name": {
-      "ru": "Соус томатный с базиликом",
-      "ua": "Томатний соус із базиліком",
-      "tr": "Fesleğenli domates sosu",
-      "en": "Tomato sauce with basil"
-    },
-    "description": {
-      "ru": "Домашний • к пасте и голубцам",
-      "ua": "Домашній • до пасти й голубців",
-      "tr": "Ev yapımı • makarna ve sarmaya",
-      "en": "Homemade • for pasta and cabbage rolls"
-    },
-    "ingredients": {
-      "ru": "Помидоры, базилик, лук, чеснок, растительное масло, соль, сахар, специи",
-      "ua": "Помідори, базилік, цибуля, часник, олія, сіль, цукор, спеції",
-      "tr": "Domates, fesleğen, soğan, sarımsak, sıvı yağ, tuz, şeker, baharat",
-      "en": "Tomatoes, basil, onion, garlic, oil, salt, sugar, spices"
-    },
-    "cook": {
-      "ru": "Разогреть и подать к пасте, голубцам или фаршированному перцу.",
-      "ua": "Розігріти й подати до пасти, голубців або фаршированого перцю.",
-      "tr": "Isıtıp makarna, lahana sarması veya dolma biberle servis edin.",
-      "en": "Heat and serve with pasta, cabbage rolls or stuffed peppers."
-    },
-    "serveWith": {
-      "ru": "Со спагетти, феттучини или голубцами",
-      "ua": "Зі спагеті, феттучині або голубцями",
-      "tr": "Spagetti, fettuccine veya lahana sarması ile",
-      "en": "With spaghetti, fettuccine or cabbage rolls"
-    },
-    "price": 200,
-    "priceUnit": "pack",
-    "weight": 250,
-    "weightUnit": "g",
-    "quantityType": "package",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "уп.",
-      "ua": "уп.",
-      "tr": "paket",
-      "en": "pack"
-    },
-    "images": [
-      "images/cards-test/card-sauce.webp",
-      "images/products/sauce-tomato-basil.webp"
-    ],
-    "badges": {
-      "hit": false,
-      "new": false,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "thumbnail": "images/cards-test/card-sauce.webp",
-    "seo": {
-      "title": {
-        "ru": "",
-        "ua": "",
-        "tr": "",
-        "en": ""
-      },
-      "description": {
-        "ru": "",
-        "ua": "",
-        "tr": "",
-        "en": ""
-      }
-    },
-    "categoryIds": [
-      "pasta",
-      "ready"
-    ]
-  },
-  {
     "id": "fit-bordo",
     "categoryId": "fit",
     "order": 420,
@@ -3211,6 +3133,84 @@
     "categoryIds": [
       "fit",
       "salads",
+      "ready"
+    ]
+  },
+  {
+    "id": "sauce-tomato-basil",
+    "categoryId": "pasta",
+    "order": 420,
+    "name": {
+      "ru": "Соус томатный с базиликом",
+      "ua": "Томатний соус із базиліком",
+      "tr": "Fesleğenli domates sosu",
+      "en": "Tomato sauce with basil"
+    },
+    "description": {
+      "ru": "Домашний • к пасте и голубцам",
+      "ua": "Домашній • до пасти й голубців",
+      "tr": "Ev yapımı • makarna ve sarmaya",
+      "en": "Homemade • for pasta and cabbage rolls"
+    },
+    "ingredients": {
+      "ru": "Помидоры, базилик, лук, чеснок, растительное масло, соль, сахар, специи",
+      "ua": "Помідори, базилік, цибуля, часник, олія, сіль, цукор, спеції",
+      "tr": "Domates, fesleğen, soğan, sarımsak, sıvı yağ, tuz, şeker, baharat",
+      "en": "Tomatoes, basil, onion, garlic, oil, salt, sugar, spices"
+    },
+    "cook": {
+      "ru": "Разогреть и подать к пасте, голубцам или фаршированному перцу.",
+      "ua": "Розігріти й подати до пасти, голубців або фаршированого перцю.",
+      "tr": "Isıtıp makarna, lahana sarması veya dolma biberle servis edin.",
+      "en": "Heat and serve with pasta, cabbage rolls or stuffed peppers."
+    },
+    "serveWith": {
+      "ru": "Со спагетти, феттучини или голубцами",
+      "ua": "Зі спагеті, феттучині або голубцями",
+      "tr": "Spagetti, fettuccine veya lahana sarması ile",
+      "en": "With spaghetti, fettuccine or cabbage rolls"
+    },
+    "price": 200,
+    "priceUnit": "pack",
+    "weight": 250,
+    "weightUnit": "g",
+    "quantityType": "package",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "уп.",
+      "ua": "уп.",
+      "tr": "paket",
+      "en": "pack"
+    },
+    "images": [
+      "images/cards-test/card-sauce.webp",
+      "images/products/sauce-tomato-basil.webp"
+    ],
+    "badges": {
+      "hit": false,
+      "new": false,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "thumbnail": "images/cards-test/card-sauce.webp",
+    "seo": {
+      "title": {
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
+      }
+    },
+    "categoryIds": [
+      "pasta",
       "ready"
     ]
   },
@@ -3780,93 +3780,6 @@
     ]
   },
   {
-    "id": "fit-smoothie",
-    "categoryId": "fit",
-    "order": 490,
-    "fitShelf": "smoothie",
-    "madeToOrder": true,
-    "name": {
-      "ru": "Стакан смузи",
-      "ua": "Склянка смузі",
-      "tr": "Smoothie bardağı",
-      "en": "Smoothie glass"
-    },
-    "description": {
-      "ru": "Под заказ, стакан 350 г. Пример вкуса: манго, шпинат, банан и лимон.",
-      "ua": "Під замовлення, склянка 350 г. Приклад смаку: манго, шпинат, банан і лимон.",
-      "tr": "Siparişe özel, 350 g bardak. Örnek tat: mango, ıspanak, muz ve limon.",
-      "en": "Made to order, 350 g glass. Sample flavor: mango, spinach, banana and lemon."
-    },
-    "ingredients": {
-      "ru": "Манго, шпинат, банан, лимон",
-      "ua": "Манго, шпинат, банан, лимон",
-      "tr": "Mango, ıspanak, muz, limon",
-      "en": "Mango, spinach, banana, lemon"
-    },
-    "cook": {
-      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
-      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
-      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
-      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
-    },
-    "serveWith": {
-      "ru": "",
-      "ua": "",
-      "tr": "",
-      "en": ""
-    },
-    "price": 250,
-    "priceUnit": "pack",
-    "weight": 350,
-    "weightUnit": "g",
-    "nutrition": {
-      "kcal": 60,
-      "protein": 1,
-      "fat": 1,
-      "carbs": 12
-    },
-    "quantityType": "piece",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "стакан",
-      "ua": "склянка",
-      "tr": "bardak",
-      "en": "glass"
-    },
-    "images": [
-      "images/fit/fit-glass-1.webp",
-      "images/fit/fit-glass-2.webp",
-      "images/fit/fit-glass-3.webp"
-    ],
-    "thumbnail": "",
-    "badges": {
-      "hit": false,
-      "new": false,
-      "sale": false
-    },
-    "available": false,
-    "inStock": true,
-    "seo": {
-      "title": {
-        "ru": "Смузи под заказ — FIT | Casa Mia",
-        "ua": "Смузі під замовлення — FIT | Casa Mia",
-        "tr": "Siparişe özel smoothie | Casa Mia",
-        "en": "Made-to-order smoothie | Casa Mia"
-      },
-      "description": {
-        "ru": "Смузи Casa Mia, стакан 350 г, готовим только под заказ из свежих продуктов. Доставка в Анталии.",
-        "ua": "Смузі Casa Mia, склянка 350 г, готуємо тільки під замовлення зі свіжих продуктів. Доставка в Анталії.",
-        "tr": "Casa Mia smoothie, 350 g bardak, sadece taze ürünlerden siparişe özel. Antalya teslimatı.",
-        "en": "Casa Mia smoothie, 350 g glass, made to order from fresh ingredients. Delivery in Antalya."
-      }
-    },
-    "categoryIds": [
-      "fit",
-      "ready"
-    ]
-  },
-  {
     "id": "fit-shrimp",
     "categoryId": "fit",
     "order": 490,
@@ -3957,6 +3870,93 @@
     "categoryIds": [
       "fit",
       "salads",
+      "ready"
+    ]
+  },
+  {
+    "id": "fit-smoothie",
+    "categoryId": "fit",
+    "order": 490,
+    "fitShelf": "smoothie",
+    "madeToOrder": true,
+    "name": {
+      "ru": "Стакан смузи",
+      "ua": "Склянка смузі",
+      "tr": "Smoothie bardağı",
+      "en": "Smoothie glass"
+    },
+    "description": {
+      "ru": "Под заказ, стакан 350 г. Пример вкуса: манго, шпинат, банан и лимон.",
+      "ua": "Під замовлення, склянка 350 г. Приклад смаку: манго, шпинат, банан і лимон.",
+      "tr": "Siparişe özel, 350 g bardak. Örnek tat: mango, ıspanak, muz ve limon.",
+      "en": "Made to order, 350 g glass. Sample flavor: mango, spinach, banana and lemon."
+    },
+    "ingredients": {
+      "ru": "Манго, шпинат, банан, лимон",
+      "ua": "Манго, шпинат, банан, лимон",
+      "tr": "Mango, ıspanak, muz, limon",
+      "en": "Mango, spinach, banana, lemon"
+    },
+    "cook": {
+      "ru": "Готовим в день заказа из свежих продуктов. Ничего не храним.",
+      "ua": "Готуємо в день замовлення зі свіжих продуктів. Нічого не зберігаємо.",
+      "tr": "Sipariş günü taze ürünlerden hazırlarız. Stokta tutmayız.",
+      "en": "Cooked on the day of the order from fresh ingredients. Nothing is kept in stock."
+    },
+    "serveWith": {
+      "ru": "",
+      "ua": "",
+      "tr": "",
+      "en": ""
+    },
+    "price": 250,
+    "priceUnit": "pack",
+    "weight": 350,
+    "weightUnit": "g",
+    "nutrition": {
+      "kcal": 60,
+      "protein": 1,
+      "fat": 1,
+      "carbs": 12
+    },
+    "quantityType": "piece",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "стакан",
+      "ua": "склянка",
+      "tr": "bardak",
+      "en": "glass"
+    },
+    "images": [
+      "images/fit/fit-glass-1.webp",
+      "images/fit/fit-glass-2.webp",
+      "images/fit/fit-glass-3.webp"
+    ],
+    "thumbnail": "",
+    "badges": {
+      "hit": false,
+      "new": false,
+      "sale": false
+    },
+    "available": false,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "Смузи под заказ — FIT | Casa Mia",
+        "ua": "Смузі під замовлення — FIT | Casa Mia",
+        "tr": "Siparişe özel smoothie | Casa Mia",
+        "en": "Made-to-order smoothie | Casa Mia"
+      },
+      "description": {
+        "ru": "Смузи Casa Mia, стакан 350 г, готовим только под заказ из свежих продуктов. Доставка в Анталии.",
+        "ua": "Смузі Casa Mia, склянка 350 г, готуємо тільки під замовлення зі свіжих продуктів. Доставка в Анталії.",
+        "tr": "Casa Mia smoothie, 350 g bardak, sadece taze ürünlerden siparişe özel. Antalya teslimatı.",
+        "en": "Casa Mia smoothie, 350 g glass, made to order from fresh ingredients. Delivery in Antalya."
+      }
+    },
+    "categoryIds": [
+      "fit",
       "ready"
     ]
   },
@@ -4158,84 +4158,6 @@
     ]
   },
   {
-    "id": "tiramisu",
-    "categoryId": "bakery",
-    "order": 510,
-    "name": {
-      "ru": "Тирамису",
-      "ua": "Тірамісу",
-      "tr": "Tiramisu",
-      "en": "Tiramisu"
-    },
-    "description": {
-      "ru": "Коробочка • домашний десерт",
-      "ua": "Коробочка • домашній десерт",
-      "tr": "Kutu • ev tatlısı",
-      "en": "Boxed • homemade dessert"
-    },
-    "ingredients": {
-      "ru": "Маскарпоне, яйца, сахар, кофе, какао, печенье савоярди",
-      "ua": "Маскарпоне, яйця, цукор, кава, какао, печиво савоярді",
-      "tr": "Mascarpone, yumurta, şeker, kahve, kakao, savoiardi",
-      "en": "Mascarpone, eggs, sugar, coffee, cocoa, savoiardi"
-    },
-    "cook": {
-      "ru": "Готов к подаче. Хранить в холодильнике.",
-      "ua": "Готовий до подачі. Зберігати в холодильнику.",
-      "tr": "Hazır. Buzdolabında saklayın.",
-      "en": "Ready to serve. Keep refrigerated."
-    },
-    "serveWith": {
-      "ru": "Охлаждённым",
-      "ua": "Охолодженим",
-      "tr": "Soğuk servis edin",
-      "en": "Chilled"
-    },
-    "price": 550,
-    "priceUnit": "pack",
-    "weight": 1,
-    "weightUnit": "box",
-    "quantityType": "package",
-    "step": 1,
-    "min": 1,
-    "unit": {
-      "ru": "уп.",
-      "ua": "уп.",
-      "tr": "paket",
-      "en": "pack"
-    },
-    "images": [
-      "images/cards-test/card-tiramisu.webp",
-      "images/products/tiramisu.webp"
-    ],
-    "badges": {
-      "hit": false,
-      "new": false,
-      "sale": false
-    },
-    "available": true,
-    "inStock": true,
-    "thumbnail": "images/cards-test/card-tiramisu.webp",
-    "seo": {
-      "title": {
-        "ru": "",
-        "ua": "",
-        "tr": "",
-        "en": ""
-      },
-      "description": {
-        "ru": "",
-        "ua": "",
-        "tr": "",
-        "en": ""
-      }
-    },
-    "categoryIds": [
-      "bakery",
-      "ready"
-    ]
-  },
-  {
     "id": "fit-avocado-chicken",
     "categoryId": "fit",
     "order": 510,
@@ -4330,64 +4252,64 @@
     ]
   },
   {
-    "id": "syrniki",
+    "id": "tiramisu",
     "categoryId": "bakery",
-    "order": 520,
+    "order": 510,
     "name": {
-      "ru": "Сырники ванильные",
-      "ua": "Сирники ванільні",
-      "tr": "Vanilyalı lor pankeki",
-      "en": "Vanilla syrniki"
+      "ru": "Тирамису",
+      "ua": "Тірамісу",
+      "tr": "Tiramisu",
+      "en": "Tiramisu"
     },
     "description": {
-      "ru": "Домашние сырники в форме ромашки. Порция 500 г: белые лепестки, жёлтая серединка и мягкий ванильный вкус.",
-      "ua": "Домашні сирники у формі ромашки. Порція 500 г: білі пелюстки, жовта серединка і м’який ванільний смак.",
-      "tr": "Papatya şeklinde ev yapımı lor pankeki. 500 g porsiyon: beyaz yapraklar, sarı orta ve yumuşak vanilya tadı.",
-      "en": "Homemade daisy-shaped cottage-cheese cakes. A 500 g portion: white petals, a yellow centre and a soft vanilla taste."
+      "ru": "Коробочка • домашний десерт",
+      "ua": "Коробочка • домашній десерт",
+      "tr": "Kutu • ev tatlısı",
+      "en": "Boxed • homemade dessert"
     },
     "ingredients": {
-      "ru": "Творог 4%, желтки, рисовая мука, сахар, соль, ванилин",
-      "ua": "Сир 4%, жовтки, рисове борошно, цукор, сіль, ванілін",
-      "tr": "%4 lor peyniri, yumurta sarısı, pirinç unu, şeker, tuz, vanilin",
-      "en": "4% cottage cheese, egg yolks, rice flour, sugar, salt, vanillin"
+      "ru": "Маскарпоне, яйца, сахар, кофе, какао, печенье савоярди",
+      "ua": "Маскарпоне, яйця, цукор, кава, какао, печиво савоярді",
+      "tr": "Mascarpone, yumurta, şeker, kahve, kakao, savoiardi",
+      "en": "Mascarpone, eggs, sugar, coffee, cocoa, savoiardi"
     },
     "cook": {
-      "ru": "Разогреть на сковороде на слабом огне 4–6 минут.",
-      "ua": "Розігріти на сковороді на слабкому вогні 4–6 хвилин.",
-      "tr": "Tavada kısık ateşte 4–6 dakika ısıtın.",
-      "en": "Warm in a pan over low heat for 4–6 minutes."
+      "ru": "Готов к подаче. Хранить в холодильнике.",
+      "ua": "Готовий до подачі. Зберігати в холодильнику.",
+      "tr": "Hazır. Buzdolabında saklayın.",
+      "en": "Ready to serve. Keep refrigerated."
     },
     "serveWith": {
-      "ru": "Со сметаной",
-      "ua": "Зі сметаною",
-      "tr": "Ekşi krema ile",
-      "en": "With sour cream"
+      "ru": "Охлаждённым",
+      "ua": "Охолодженим",
+      "tr": "Soğuk servis edin",
+      "en": "Chilled"
     },
-    "price": 450,
+    "price": 550,
     "priceUnit": "pack",
-    "weight": 500,
-    "weightUnit": "g",
+    "weight": 1,
+    "weightUnit": "box",
     "quantityType": "package",
     "step": 1,
     "min": 1,
     "unit": {
-      "ru": "порция",
-      "ua": "порція",
-      "tr": "porsiyon",
-      "en": "portion"
+      "ru": "уп.",
+      "ua": "уп.",
+      "tr": "paket",
+      "en": "pack"
     },
     "images": [
-      "images/cards-test/card-syrniki-vanilla.webp",
-      "images/cards-test/card-syrniki-vanilla-2.webp"
+      "images/cards-test/card-tiramisu.webp",
+      "images/products/tiramisu.webp"
     ],
-    "thumbnail": "images/cards-test/card-syrniki-vanilla.webp",
     "badges": {
-      "hit": true,
-      "new": true,
+      "hit": false,
+      "new": false,
       "sale": false
     },
     "available": true,
     "inStock": true,
+    "thumbnail": "images/cards-test/card-tiramisu.webp",
     "seo": {
       "title": {
         "ru": "",
@@ -4402,9 +4324,7 @@
         "en": ""
       }
     },
-    "hitOrder": 20,
     "categoryIds": [
-      "frozen",
       "bakery",
       "ready"
     ]
@@ -4504,26 +4424,26 @@
     ]
   },
   {
-    "id": "syrniki-matcha",
+    "id": "syrniki",
     "categoryId": "bakery",
-    "order": 530,
+    "order": 520,
     "name": {
-      "ru": "Сырники с голубой матчей",
-      "ua": "Сирники з блакитною матчею",
-      "tr": "Mavi matchalı lor pankeki",
-      "en": "Blue matcha syrniki"
+      "ru": "Сырники ванильные",
+      "ua": "Сирники ванільні",
+      "tr": "Vanilyalı lor pankeki",
+      "en": "Vanilla syrniki"
     },
     "description": {
-      "ru": "Сырники в форме ромашки с голубой матчей. Порция 500 г: нежный голубой цвет и необычный вкус печенья — сладкий, ванильный, без травяной горечи чая.",
-      "ua": "Сирники у формі ромашки з блакитною матчею. Порція 500 г: ніжний блакитний колір і незвичний смак печива — солодкий, ванільний, без трав’яної гіркоти чаю.",
-      "tr": "Mavi matchalı, papatya şeklinde lor pankeki. 500 g porsiyon: uçuk mavi renk ve alışılmadık bisküvi tadı — tatlı, vanilyalı, çay acılığı yok.",
-      "en": "Daisy-shaped cottage-cheese cakes with blue matcha. A 500 g portion: a pale blue colour and an unusual biscuit taste — sweet and vanilla, without the grassy bitterness of tea."
+      "ru": "Домашние сырники в форме ромашки. Порция 500 г: белые лепестки, жёлтая серединка и мягкий ванильный вкус.",
+      "ua": "Домашні сирники у формі ромашки. Порція 500 г: білі пелюстки, жовта серединка і м’який ванільний смак.",
+      "tr": "Papatya şeklinde ev yapımı lor pankeki. 500 g porsiyon: beyaz yapraklar, sarı orta ve yumuşak vanilya tadı.",
+      "en": "Homemade daisy-shaped cottage-cheese cakes. A 500 g portion: white petals, a yellow centre and a soft vanilla taste."
     },
     "ingredients": {
-      "ru": "Творог 4%, желтки, рисовая мука, сахар, соль, ванилин, голубая матча",
-      "ua": "Сир 4%, жовтки, рисове борошно, цукор, сіль, ванілін, блакитна матча",
-      "tr": "%4 lor peyniri, yumurta sarısı, pirinç unu, şeker, tuz, vanilin, mavi matcha",
-      "en": "4% cottage cheese, egg yolks, rice flour, sugar, salt, vanillin, blue matcha"
+      "ru": "Творог 4%, желтки, рисовая мука, сахар, соль, ванилин",
+      "ua": "Сир 4%, жовтки, рисове борошно, цукор, сіль, ванілін",
+      "tr": "%4 lor peyniri, yumurta sarısı, pirinç unu, şeker, tuz, vanilin",
+      "en": "4% cottage cheese, egg yolks, rice flour, sugar, salt, vanillin"
     },
     "cook": {
       "ru": "Разогреть на сковороде на слабом огне 4–6 минут.",
@@ -4537,7 +4457,7 @@
       "tr": "Ekşi krema ile",
       "en": "With sour cream"
     },
-    "price": 550,
+    "price": 450,
     "priceUnit": "pack",
     "weight": 500,
     "weightUnit": "g",
@@ -4551,12 +4471,12 @@
       "en": "portion"
     },
     "images": [
-      "images/cards-test/card-syrniki-matcha.webp",
-      "images/cards-test/card-syrniki-matcha-2.webp"
+      "images/cards-test/card-syrniki-vanilla.webp",
+      "images/cards-test/card-syrniki-vanilla-2.webp"
     ],
-    "thumbnail": "images/cards-test/card-syrniki-matcha.webp",
+    "thumbnail": "images/cards-test/card-syrniki-vanilla.webp",
     "badges": {
-      "hit": false,
+      "hit": true,
       "new": true,
       "sale": false
     },
@@ -4576,6 +4496,7 @@
         "en": ""
       }
     },
+    "hitOrder": 20,
     "categoryIds": [
       "frozen",
       "bakery",
@@ -4673,6 +4594,85 @@
     "categoryIds": [
       "fit",
       "salads",
+      "ready"
+    ]
+  },
+  {
+    "id": "syrniki-matcha",
+    "categoryId": "bakery",
+    "order": 530,
+    "name": {
+      "ru": "Сырники с голубой матчей",
+      "ua": "Сирники з блакитною матчею",
+      "tr": "Mavi matchalı lor pankeki",
+      "en": "Blue matcha syrniki"
+    },
+    "description": {
+      "ru": "Сырники в форме ромашки с голубой матчей. Порция 500 г: нежный голубой цвет и необычный вкус печенья — сладкий, ванильный, без травяной горечи чая.",
+      "ua": "Сирники у формі ромашки з блакитною матчею. Порція 500 г: ніжний блакитний колір і незвичний смак печива — солодкий, ванільний, без трав’яної гіркоти чаю.",
+      "tr": "Mavi matchalı, papatya şeklinde lor pankeki. 500 g porsiyon: uçuk mavi renk ve alışılmadık bisküvi tadı — tatlı, vanilyalı, çay acılığı yok.",
+      "en": "Daisy-shaped cottage-cheese cakes with blue matcha. A 500 g portion: a pale blue colour and an unusual biscuit taste — sweet and vanilla, without the grassy bitterness of tea."
+    },
+    "ingredients": {
+      "ru": "Творог 4%, желтки, рисовая мука, сахар, соль, ванилин, голубая матча",
+      "ua": "Сир 4%, жовтки, рисове борошно, цукор, сіль, ванілін, блакитна матча",
+      "tr": "%4 lor peyniri, yumurta sarısı, pirinç unu, şeker, tuz, vanilin, mavi matcha",
+      "en": "4% cottage cheese, egg yolks, rice flour, sugar, salt, vanillin, blue matcha"
+    },
+    "cook": {
+      "ru": "Разогреть на сковороде на слабом огне 4–6 минут.",
+      "ua": "Розігріти на сковороді на слабкому вогні 4–6 хвилин.",
+      "tr": "Tavada kısık ateşte 4–6 dakika ısıtın.",
+      "en": "Warm in a pan over low heat for 4–6 minutes."
+    },
+    "serveWith": {
+      "ru": "Со сметаной",
+      "ua": "Зі сметаною",
+      "tr": "Ekşi krema ile",
+      "en": "With sour cream"
+    },
+    "price": 550,
+    "priceUnit": "pack",
+    "weight": 500,
+    "weightUnit": "g",
+    "quantityType": "package",
+    "step": 1,
+    "min": 1,
+    "unit": {
+      "ru": "порция",
+      "ua": "порція",
+      "tr": "porsiyon",
+      "en": "portion"
+    },
+    "images": [
+      "images/cards-test/card-syrniki-matcha.webp",
+      "images/cards-test/card-syrniki-matcha-2.webp"
+    ],
+    "thumbnail": "images/cards-test/card-syrniki-matcha.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "seo": {
+      "title": {
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
+      }
+    },
+    "categoryIds": [
+      "frozen",
+      "bakery",
       "ready"
     ]
   },
