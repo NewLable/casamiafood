@@ -709,6 +709,10 @@ const CasaMiaCart = (() => {
     return "";
   }
 
+  function emptyBasketSvg() {
+    return `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 9h17l-1.5 11H5L3.5 9z"/><path d="M8 9V6.8a4 4 0 0 1 8 0V9"/><path d="M3.5 13.2h17"/></svg>`;
+  }
+
   function checkoutIcon(name) {
     if (name === "wa") {
       return `<svg class="cart-btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.2 17.7L2 22l4.4-1.1A11 11 0 1 0 20.5 3.5z"/></svg>`;
@@ -739,11 +743,14 @@ const CasaMiaCart = (() => {
     const count = itemCount(lines);
     const sum = subtotal(lines);
     document.body.classList.toggle("has-cart", lines.length > 0);
+    fab.hidden = false;
     if (!lines.length) {
-      fab.hidden = true;
+      fab.classList.add("is-empty");
+      fab.innerHTML = `<span class="cart-fab-icon" aria-hidden="true">${emptyBasketSvg()}</span>`;
+      fab.setAttribute("aria-label", t("basket.open"));
       return;
     }
-    fab.hidden = false;
+    fab.classList.remove("is-empty");
     fab.innerHTML = `<span class="cart-fab-icon" aria-hidden="true">🧺</span><span>${t("basket.fab", { count: formatQtyNumber(count), sum: formatMoney(sum) })}</span>`;
     fab.setAttribute("aria-label", t("basket.open"));
   }

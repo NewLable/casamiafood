@@ -1024,9 +1024,24 @@ const CasaMia = (() => {
       if (docked) {
         anchor.style.height = `${searchH}px`;
         search.style.top = `${Math.round(top)}px`;
+        if (window.innerWidth >= 768) {
+          const grid = menu.querySelector("#product-grid, #fit-grid");
+          const container = search.closest(".container");
+          const candidate = grid && grid.getBoundingClientRect().width > 0 ? grid : container;
+          const box = (candidate || { getBoundingClientRect: () => slot }).getBoundingClientRect();
+          if (box.width > 0) {
+            search.style.setProperty("--dock-left", `${Math.round(box.left)}px`);
+            search.style.setProperty("--dock-width", `${Math.round(box.width)}px`);
+          }
+        } else {
+          search.style.removeProperty("--dock-left");
+          search.style.removeProperty("--dock-width");
+        }
       } else {
         anchor.style.height = "";
         search.style.top = "";
+        search.style.removeProperty("--dock-left");
+        search.style.removeProperty("--dock-width");
       }
       const inView = slot.bottom > top + 4 && slot.top < window.innerHeight - 8;
       button.hidden = docked || inView;

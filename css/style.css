@@ -803,6 +803,17 @@ textarea {
   box-shadow: 0 10px 24px rgba(42, 36, 32, 0.08);
 }
 
+@media (min-width: 768px) {
+  .catalog-search.is-docked {
+    left: var(--dock-left, 1rem);
+    right: auto;
+    width: var(--dock-width, min(1120px, calc(100vw - 2rem)));
+    max-width: calc(100vw - 2rem);
+    border-radius: 999px;
+    border: 1px solid var(--line);
+  }
+}
+
 .catalog-search {
   position: relative;
   flex: 1 1 auto;
@@ -1986,6 +1997,20 @@ body.has-cart .site-footer {
 
 .cart-fab-icon {
   font-size: 1.1rem;
+}
+
+.cart-fab.is-empty {
+  width: 3.35rem;
+  height: 3.35rem;
+  padding: 0;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.cart-fab.is-empty .cart-fab-icon {
+  display: grid;
+  place-items: center;
+  line-height: 0;
 }
 
 .cart-fab.is-bounce {

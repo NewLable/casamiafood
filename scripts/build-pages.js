@@ -34,7 +34,7 @@ function shell({ lang, head, main, jsonld, attrs, logo, extraScripts }) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   ${head}
-  <link rel="stylesheet" href="/css/style.css?v=57">
+  <link rel="stylesheet" href="/css/style.css?v=59">
   <script src="/js/fresh.js?v=2"></script>
   <link rel="icon" href="/images/brand/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/images/brand/apple-touch.png">
@@ -63,8 +63,8 @@ function shell({ lang, head, main, jsonld, attrs, logo, extraScripts }) {
   </footer>
   <script src="/js/seo.js?v=2"></script>
   <script src="/js/pricing.js?v=2"></script>
-  <script src="/js/app.js?v=37"></script>
-  <script src="/js/cart.js?v=22"></script>
+  <script src="/js/app.js?v=40"></script>
+  <script src="/js/cart.js?v=24"></script>
   <script src="/js/product.js?v=9"></script>
   ${extraScripts || ""}
 </body>

@@ -1,5 +1,86 @@
 [
   {
+    "id": "pancakes-cottage-cherry",
+    "categoryId": "pancakes",
+    "order": -1,
+    "name": {
+      "ru": "Блинчики с творогом и вишней",
+      "ua": "Млинці з сиром і вишнею",
+      "tr": "Lorlu vişneli krep",
+      "en": "Cottage cheese and cherry pancakes"
+    },
+    "description": {
+      "ru": "Нежные блинчики с творогом 4% и сочной вишней, с лёгким ароматом ванили. Мягкая творожная начинка и яркая ягодная кислинка — домашний сладкий завтрак или десерт.",
+      "ua": "Ніжні млинці з сиром 4% і соковитою вишнею, з легким ароматом ванілі. М’яка сирна начинка і яскрава ягідна кислинка — домашній солодкий сніданок або десерт.",
+      "tr": "%4 yağlı lor peyniri ve vişneyle hazırlanan, hafif vanilya aromalı yumuşacık krepler. Kremamsı lor dolgusu ve vişnenin canlı ekşiliğiyle ev yapımı tatlı bir kahvaltı veya tatlı.",
+      "en": "Delicate pancakes filled with 4% cottage cheese and juicy cherries, with a light hint of vanilla. A soft cheese filling and bright berry tartness make this a homemade sweet breakfast or dessert."
+    },
+    "ingredients": {
+      "ru": "Молоко, пшеничная мука, яйца, творог 4%, вишня, сахар, соль, подсолнечное масло, ванилин.",
+      "ua": "Молоко, пшеничне борошно, яйця, сир 4%, вишня, цукор, сіль, соняшникова олія, ванілін.",
+      "tr": "Süt, buğday unu, yumurta, %4 yağlı lor peyniri, vişne, şeker, tuz, ayçiçek yağı, vanilin.",
+      "en": "Milk, wheat flour, eggs, 4% cottage cheese, cherries, sugar, salt, sunflower oil, vanillin."
+    },
+    "cook": {
+      "ru": "Разогрейте на сковороде на слабом огне под крышкой или в микроволновой печи до нужной температуры.",
+      "ua": "Розігрійте на сковороді на слабкому вогні під кришкою або в мікрохвильовій печі до потрібної температури.",
+      "tr": "Tavada kısık ateşte kapağı kapalı olarak veya mikrodalgada istediğiniz sıcaklığa gelene kadar ısıtın.",
+      "en": "Reheat in a covered pan over low heat or in the microwave until warmed through."
+    },
+    "serveWith": {
+      "ru": "Подавайте тёплыми. По желанию посыпьте сахарной пудрой или добавьте сметану.",
+      "ua": "Подавайте теплими. За бажанням посипте цукровою пудрою або додайте сметану.",
+      "tr": "Ilık servis edin. Dilerseniz pudra şekeri serpin veya yanında ekşi krema sunun.",
+      "en": "Serve warm. Dust with icing sugar or add sour cream if you like."
+    },
+    "price": 600,
+    "priceUnit": "kg",
+    "weight": 1000,
+    "weightUnit": "g",
+    "images": [
+      "images/cards-test/card-blini-cherry.webp",
+      "images/products/blini-cherry-2.webp",
+      "images/products/blini-cherry-3.webp",
+      "images/products/blini-cherry-4.webp"
+    ],
+    "thumbnail": "images/cards-test/card-blini-cherry.webp",
+    "badges": {
+      "hit": false,
+      "new": true,
+      "sale": false
+    },
+    "available": true,
+    "inStock": true,
+    "quantityType": "kg",
+    "step": 0.5,
+    "min": 1,
+    "unit": {
+      "ru": "кг",
+      "ua": "кг",
+      "tr": "kg",
+      "en": "kg"
+    },
+    "seo": {
+      "title": {
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "ua": "",
+        "tr": "",
+        "en": ""
+      }
+    },
+    "categoryIds": [
+      "pancakes",
+      "frozen",
+      "ready"
+    ]
+  },
+  {
     "id": "product-1792937480089",
     "categoryId": "frozen",
     "order": -40,
@@ -1898,10 +1979,10 @@
       "en": "Delicate filling • handmade"
     },
     "ingredients": {
-      "ru": "Блинное тесто, курица, сливочный сыр, лук, соль, специи",
-      "ua": "Млинцеве тісто, курка, вершковий сир, цибуля, сіль, спеції",
-      "tr": "Krep hamuru, tavuk, krem peynir, soğan, tuz, baharat",
-      "en": "Pancake batter, chicken, cream cheese, onion, salt, spices"
+      "ru": "Молоко, пшеничная мука, яйца, сахар, соль, подсолнечное масло, курица, сливочный сыр, лук, специи",
+      "ua": "Молоко, пшеничне борошно, яйця, цукор, сіль, соняшникова олія, курка, вершковий сир, цибуля, спеції",
+      "tr": "Süt, buğday unu, yumurta, şeker, tuz, ayçiçek yağı, tavuk, krem peynir, soğan, baharat",
+      "en": "Milk, wheat flour, eggs, sugar, salt, sunflower oil, chicken, cream cheese, onion, spices"
     },
     "cook": {
       "ru": "Разогреть на сковороде 5–7 минут или в духовке.",
@@ -1978,10 +2059,10 @@
       "en": "Hearty filling"
     },
     "ingredients": {
-      "ru": "Блинное тесто, курица, грибы, сыр, лук, соль, специи",
-      "ua": "Млинцеве тісто, курка, гриби, сир, цибуля, сіль, спеції",
-      "tr": "Krep hamuru, tavuk, mantar, peynir, soğan, tuz, baharat",
-      "en": "Pancake batter, chicken, mushrooms, cheese, onion, salt, spices"
+      "ru": "Молоко, пшеничная мука, яйца, сахар, соль, подсолнечное масло, курица, грибы, сыр, лук, специи",
+      "ua": "Молоко, пшеничне борошно, яйця, цукор, сіль, соняшникова олія, курка, гриби, сир, цибуля, спеції",
+      "tr": "Süt, buğday unu, yumurta, şeker, tuz, ayçiçek yağı, tavuk, mantar, peynir, soğan, baharat",
+      "en": "Milk, wheat flour, eggs, sugar, salt, sunflower oil, chicken, mushrooms, cheese, onion, spices"
     },
     "cook": {
       "ru": "Разогреть на сковороде 5–7 минут или в духовке.",
@@ -2058,10 +2139,10 @@
       "en": "Sweet classic"
     },
     "ingredients": {
-      "ru": "Блинное тесто, творог, изюм, сахар, ваниль",
-      "ua": "Млинцеве тісто, сир, родзинки, цукор, ваніль",
-      "tr": "Krep hamuru, lor, kuru üzüm, şeker, vanilya",
-      "en": "Pancake batter, cottage cheese, raisins, sugar, vanilla"
+      "ru": "Молоко, пшеничная мука, яйца, сахар, соль, подсолнечное масло, творог, изюм, ваниль",
+      "ua": "Молоко, пшеничне борошно, яйця, цукор, сіль, соняшникова олія, сир, родзинки, ваніль",
+      "tr": "Süt, buğday unu, yumurta, şeker, tuz, ayçiçek yağı, lor, kuru üzüm, vanilya",
+      "en": "Milk, wheat flour, eggs, sugar, salt, sunflower oil, cottage cheese, raisins, vanilla"
     },
     "cook": {
       "ru": "Разогреть на сковороде 4–6 минут.",
@@ -2137,10 +2218,10 @@
       "en": "Fragrant sweet filling"
     },
     "ingredients": {
-      "ru": "Блинное тесто, яблоки, корица, сахар, масло",
-      "ua": "Млинцеве тісто, яблука, кориця, цукор, масло",
-      "tr": "Krep hamuru, elma, tarçın, şeker, yağ",
-      "en": "Pancake batter, apples, cinnamon, sugar, butter"
+      "ru": "Молоко, пшеничная мука, яйца, сахар, соль, подсолнечное масло, яблоки, корица",
+      "ua": "Молоко, пшеничне борошно, яйця, цукор, сіль, соняшникова олія, яблука, кориця",
+      "tr": "Süt, buğday unu, yumurta, şeker, tuz, ayçiçek yağı, elma, tarçın",
+      "en": "Milk, wheat flour, eggs, sugar, salt, sunflower oil, apples, cinnamon"
     },
     "cook": {
       "ru": "Разогреть на сковороде 4–6 минут.",
@@ -2216,10 +2297,10 @@
       "en": "Thin pancakes with turkey and spinach. Homemade filling, rolled by hand."
     },
     "ingredients": {
-      "ru": "Блинное тесто, индейка, шпинат, лук, соль, специи",
-      "ua": "Млинцеве тісто, індичка, шпинат, цибуля, сіль, спеції",
-      "tr": "Krep hamuru, hindi eti, ıspanak, soğan, tuz, baharat",
-      "en": "Pancake batter, turkey, spinach, onion, salt, spices"
+      "ru": "Молоко, пшеничная мука, яйца, сахар, соль, подсолнечное масло, индейка, шпинат, лук, специи",
+      "ua": "Молоко, пшеничне борошно, яйця, цукор, сіль, соняшникова олія, індичка, шпинат, цибуля, спеції",
+      "tr": "Süt, buğday unu, yumurta, şeker, tuz, ayçiçek yağı, hindi eti, ıspanak, soğan, baharat",
+      "en": "Milk, wheat flour, eggs, sugar, salt, sunflower oil, turkey, spinach, onion, spices"
     },
     "cook": {
       "ru": "Разогреть на сковороде 5–7 минут или в духовке.",
@@ -2874,10 +2955,10 @@
     "fitShelf": "salad",
     "madeToOrder": true,
     "name": {
-      "ru": "Glow & Balance",
-      "ua": "Glow & Balance",
-      "tr": "Glow & Balance",
-      "en": "Glow & Balance"
+      "ru": "Салат Glow & Balance",
+      "ua": "Салат Glow & Balance",
+      "tr": "Salata Glow & Balance",
+      "en": "Salad Glow & Balance"
     },
     "description": {
       "ru": "Сбалансированный боул с киноа, запечённым перцем и цукини, черри и петрушкой. Порция 450 г, боул 1000 мл. В комплекте заправка Citronnette.",
@@ -3046,10 +3127,10 @@
     "fitShelf": "salad",
     "madeToOrder": true,
     "name": {
-      "ru": "Beetroot & Feta",
-      "ua": "Beetroot & Feta",
-      "tr": "Beetroot & Feta",
-      "en": "Beetroot & Feta"
+      "ru": "Салат Beetroot & Feta",
+      "ua": "Салат Beetroot & Feta",
+      "tr": "Salata Beetroot & Feta",
+      "en": "Salad Beetroot & Feta"
     },
     "description": {
       "ru": "Запечённая свёкла, фета, руккола, черри и кедровые орехи. Порция 450 г, боул 1000 мл. В комплекте заправка Balsamic Light.",
@@ -3140,10 +3221,10 @@
     "fitShelf": "salad",
     "madeToOrder": true,
     "name": {
-      "ru": "Tuna Fit",
-      "ua": "Tuna Fit",
-      "tr": "Tuna Fit",
-      "en": "Tuna Fit"
+      "ru": "Салат Tuna Fit",
+      "ua": "Салат Tuna Fit",
+      "tr": "Salata Tuna Fit",
+      "en": "Salad Tuna Fit"
     },
     "description": {
       "ru": "Тунец в собственном соку, перепелиные яйца, огурец, черри, салат и красный лук. Порция 500 г, боул 1000 мл. В комплекте заправка Dijon & Lemon.",
@@ -3234,10 +3315,10 @@
     "fitShelf": "salad",
     "madeToOrder": true,
     "name": {
-      "ru": "Power & Fresh",
-      "ua": "Power & Fresh",
-      "tr": "Power & Fresh",
-      "en": "Power & Fresh"
+      "ru": "Салат Power & Fresh",
+      "ua": "Салат Power & Fresh",
+      "tr": "Salata Power & Fresh",
+      "en": "Salad Power & Fresh"
     },
     "description": {
       "ru": "Филе индейки на гриле, авокадо, огурец, черри и микс салата. Порция 550 г, боул 1000 мл. В комплекте заправка Citronnette.",
@@ -3328,10 +3409,10 @@
     "fitShelf": "salad",
     "madeToOrder": true,
     "name": {
-      "ru": "Classic Caesar",
-      "ua": "Класичний Цезар",
-      "tr": "Klasik Sezar",
-      "en": "Classic Caesar"
+      "ru": "Салат Classic Caesar",
+      "ua": "Салат Класичний Цезар",
+      "tr": "Salata Klasik Sezar",
+      "en": "Salad Classic Caesar"
     },
     "description": {
       "ru": "Айсберг, куриная грудка, черри, пармезан и крутоны из французского багета. Порция 500 г, боул 1000 мл. В комплекте заправка Light Caesar.",
@@ -3422,10 +3503,10 @@
     "fitShelf": "salad",
     "madeToOrder": true,
     "name": {
-      "ru": "Citrus Shrimp",
-      "ua": "Citrus Shrimp",
-      "tr": "Citrus Shrimp",
-      "en": "Citrus Shrimp"
+      "ru": "Салат Citrus Shrimp",
+      "ua": "Салат Citrus Shrimp",
+      "tr": "Salata Citrus Shrimp",
+      "en": "Salad Citrus Shrimp"
     },
     "description": {
       "ru": "Креветки, дольки апельсина, микс зелени и черри. Порция 450 г, боул 1000 мл. В комплекте заправка Citrus Honey.",
@@ -3516,10 +3597,10 @@
     "fitShelf": "salad",
     "madeToOrder": true,
     "name": {
-      "ru": "Pumpkin & Feta",
-      "ua": "Pumpkin & Feta",
-      "tr": "Pumpkin & Feta",
-      "en": "Pumpkin & Feta"
+      "ru": "Салат Pumpkin & Feta",
+      "ua": "Салат Pumpkin & Feta",
+      "tr": "Salata Pumpkin & Feta",
+      "en": "Salad Pumpkin & Feta"
     },
     "description": {
       "ru": "Запечённая тыква и фиолетовая морковь, фета, руккола, грецкий и кедровый орех. Порция 450 г, боул 1000 мл. В комплекте заправка Basil & Lemon.",
@@ -3610,10 +3691,10 @@
     "fitShelf": "salad",
     "madeToOrder": true,
     "name": {
-      "ru": "Green Mediterranean",
-      "ua": "Green Mediterranean",
-      "tr": "Green Mediterranean",
-      "en": "Green Mediterranean"
+      "ru": "Салат Green Mediterranean",
+      "ua": "Салат Green Mediterranean",
+      "tr": "Salata Green Mediterranean",
+      "en": "Salad Green Mediterranean"
     },
     "description": {
       "ru": "Брокколи, авокадо, запечённые перец, морковь и цукини, фета и тыквенные семечки. Порция 600 г, боул 1000 мл. В комплекте заправка Basil & Lemon.",
@@ -3792,10 +3873,10 @@
     "fitShelf": "salad",
     "madeToOrder": true,
     "name": {
-      "ru": "Shrimp Caesar",
-      "ua": "Shrimp Caesar",
-      "tr": "Shrimp Caesar",
-      "en": "Shrimp Caesar"
+      "ru": "Салат Shrimp Caesar",
+      "ua": "Салат Shrimp Caesar",
+      "tr": "Salata Shrimp Caesar",
+      "en": "Salad Shrimp Caesar"
     },
     "description": {
       "ru": "Отварные креветки, айсберг, черри, пармезан и крутоны из французского багета. Порция 450 г, боул 1000 мл. В комплекте заправка Light Caesar.",
@@ -3989,10 +4070,10 @@
     "fitShelf": "salad",
     "madeToOrder": true,
     "name": {
-      "ru": "Roasted Vinaigrette",
-      "ua": "Roasted Vinaigrette",
-      "tr": "Roasted Vinaigrette",
-      "en": "Roasted Vinaigrette"
+      "ru": "Салат Roasted Vinaigrette",
+      "ua": "Салат Roasted Vinaigrette",
+      "tr": "Salata Roasted Vinaigrette",
+      "en": "Salad Roasted Vinaigrette"
     },
     "description": {
       "ru": "Запечённые картофель, свёкла и морковь, квашеная капуста, солёные огурцы и лук. Уже заправлен оливковым маслом. Порция 500 г.",
@@ -4161,10 +4242,10 @@
     "fitShelf": "salad",
     "madeToOrder": true,
     "name": {
-      "ru": "Avocado Chicken Bowl",
-      "ua": "Avocado Chicken Bowl",
-      "tr": "Avocado Chicken Bowl",
-      "en": "Avocado Chicken Bowl"
+      "ru": "Салат Avocado Chicken Bowl",
+      "ua": "Салат Avocado Chicken Bowl",
+      "tr": "Salata Avocado Chicken Bowl",
+      "en": "Salad Avocado Chicken Bowl"
     },
     "description": {
       "ru": "Куриная грудка, авокадо, нут, огурец, черри и микс салата. Порция 500 г, боул 1000 мл. В комплекте заправка Dijon & Lemon.",
@@ -4335,10 +4416,10 @@
     "fitShelf": "salad",
     "madeToOrder": true,
     "name": {
-      "ru": "Greek Fresh",
-      "ua": "Greek Fresh",
-      "tr": "Greek Fresh",
-      "en": "Greek Fresh"
+      "ru": "Салат Greek Fresh",
+      "ua": "Салат Greek Fresh",
+      "tr": "Salata Greek Fresh",
+      "en": "Salad Greek Fresh"
     },
     "description": {
       "ru": "Огурец, томаты, болгарский перец, красный лук, фета, оливки каламата и каперсы на миксе зелени. Порция 450 г, боул 1000 мл. В комплекте заправка Citronnette.",
@@ -4508,10 +4589,10 @@
     "fitShelf": "salad",
     "madeToOrder": true,
     "name": {
-      "ru": "Plant Power",
-      "ua": "Plant Power",
-      "tr": "Plant Power",
-      "en": "Plant Power"
+      "ru": "Салат Plant Power",
+      "ua": "Салат Plant Power",
+      "tr": "Salata Plant Power",
+      "en": "Salad Plant Power"
     },
     "description": {
       "ru": "Нут, киноа, авокадо, огурец, черри, петрушка и микс зелени. Порция 450 г, боул 1000 мл. В комплекте заправка Basil & Lemon.",
@@ -4602,10 +4683,10 @@
     "fitShelf": "salad",
     "madeToOrder": true,
     "name": {
-      "ru": "Salmon & Greens",
-      "ua": "Salmon & Greens",
-      "tr": "Salmon & Greens",
-      "en": "Salmon & Greens"
+      "ru": "Салат Salmon & Greens",
+      "ua": "Салат Salmon & Greens",
+      "tr": "Salata Salmon & Greens",
+      "en": "Salad Salmon & Greens"
     },
     "description": {
       "ru": "Филе лосося, авокадо, огурец, черри, микс зелени и кунжут. Порция 500 г, боул 1000 мл. В комплекте заправка Sesame Umami.",
