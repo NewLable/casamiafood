@@ -2257,10 +2257,6 @@ body.has-cart .site-footer {
   font-size: 1.15rem;
   font-family: var(--font-display);
   line-height: 1.25;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
 }
 
 .cart-line-price {
@@ -2782,7 +2778,6 @@ body.cart-open .cart-toasts {
 
   .cart-line-main h3 {
     font-size: 1.05rem;
-    -webkit-line-clamp: 3;
   }
 
   .cart-line-price {

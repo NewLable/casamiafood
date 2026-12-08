@@ -344,7 +344,7 @@ const CasaMiaCart = (() => {
 
   function lineName(line) {
     if (!line.product) return line.id;
-    let name = CasaMia.localized(line.product.name);
+    let name = CasaMia.localized(line.product.cartName) || CasaMia.localized(line.product.name);
     if (line.variant) name += ` (${CasaMia.localized(line.variant.label)})`;
     return name;
   }
