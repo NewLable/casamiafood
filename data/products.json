@@ -2929,7 +2929,7 @@
       "new": false,
       "sale": false
     },
-    "available": true,
+    "available": false,
     "inStock": true,
     "thumbnail": "images/cards-test/card-spaghetti-v3.webp",
     "seo": {
@@ -3121,7 +3121,7 @@
       "new": false,
       "sale": false
     },
-    "available": true,
+    "available": false,
     "inStock": true,
     "thumbnail": "images/cards-test/card-fettuccine.webp",
     "seo": {
@@ -5010,7 +5010,7 @@
       "new": true,
       "sale": false
     },
-    "available": true,
+    "available": false,
     "inStock": true,
     "seo": {
       "title": {
@@ -5175,7 +5175,7 @@
       "new": true,
       "sale": false
     },
-    "available": true,
+    "available": false,
     "inStock": true,
     "seo": {
       "title": {
@@ -5340,7 +5340,7 @@
       "new": true,
       "sale": false
     },
-    "available": true,
+    "available": false,
     "inStock": true,
     "seo": {
       "title": {
@@ -5505,7 +5505,7 @@
       "new": true,
       "sale": false
     },
-    "available": true,
+    "available": false,
     "inStock": true,
     "seo": {
       "title": {
@@ -5681,7 +5681,7 @@
       "new": true,
       "sale": false
     },
-    "available": true,
+    "available": false,
     "inStock": true,
     "seo": {
       "title": {
@@ -5769,7 +5769,7 @@
       "new": true,
       "sale": false
     },
-    "available": true,
+    "available": false,
     "inStock": true,
     "seo": {
       "title": {
@@ -5857,7 +5857,7 @@
       "new": true,
       "sale": false
     },
-    "available": true,
+    "available": false,
     "inStock": true,
     "seo": {
       "title": {
@@ -5945,7 +5945,7 @@
       "new": true,
       "sale": false
     },
-    "available": true,
+    "available": false,
     "inStock": true,
     "seo": {
       "title": {
